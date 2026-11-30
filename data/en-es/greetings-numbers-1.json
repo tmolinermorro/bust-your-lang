@@ -1,0 +1,81 @@
+{
+  "title": "Greetings and numbers",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "one",
+          "uno"
+        ],
+        [
+          "two",
+          "dos"
+        ],
+        [
+          "three",
+          "tres"
+        ],
+        [
+          "four",
+          "cuatro"
+        ],
+        [
+          "five",
+          "cinco"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hello",
+          "hola"
+        ],
+        [
+          "goodbye",
+          "adiós"
+        ],
+        [
+          "yes",
+          "sí"
+        ],
+        [
+          "no",
+          "no"
+        ],
+        [
+          "thank you",
+          "gracias"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Two cats",
+      "answer": [
+        "Dos gatos"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tengo ___ gatos",
+      "hint": "three",
+      "answer": [
+        "tres"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "What does “adiós” mean?",
+      "options": [
+        "goodbye",
+        "hello",
+        "thanks",
+        "please"
+      ],
+      "answer": 0
+    }
+  ]
+}

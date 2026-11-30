@@ -28,6 +28,28 @@
       "from": "es"
     },
     {
+      "id": "da-es",
+      "label": "Dansk → Español",
+      "from": "da",
+      "lessons": [
+        {
+          "file": "da-es/basics-1.json",
+          "title": "Basics 1",
+          "kind": "Vocabulary"
+        },
+        {
+          "file": "da-es/greetings-numbers-1.json",
+          "title": "Hilsner og tal",
+          "kind": "Vocabulary"
+        },
+        {
+          "file": "da-es/refranes-1.json",
+          "title": "Ordsprog og refranes",
+          "kind": "Proverbs"
+        }
+      ]
+    },
+    {
       "id": "en-da",
       "label": "English → Dansk",
       "lessons": [
@@ -51,6 +73,11 @@
         {
           "file": "en-es/basics-1.json",
           "title": "Basics 1",
+          "kind": "Vocabulary"
+        },
+        {
+          "file": "en-es/greetings-numbers-1.json",
+          "title": "Greetings and numbers",
           "kind": "Vocabulary"
         },
         {

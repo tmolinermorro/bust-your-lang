@@ -1,0 +1,95 @@
+{
+  "title": "Ordsprog og refranes",
+  "exercises": [
+    {
+      "type": "choice",
+      "label": "Vælg det tilsvarende spanske ordsprog",
+      "prompt": "«Bedre en fugl i hånden end ti på taget»",
+      "options": [
+        "Más vale pájaro en mano que ciento volando",
+        "No es oro todo lo que reluce",
+        "Cuando el gato no está, los ratones bailan",
+        "No hay humo sin fuego"
+      ],
+      "answer": 0,
+      "note": "Ordret på spansk: bedre en fugl i hånden end hundrede flyvende."
+    },
+    {
+      "type": "choice",
+      "label": "Vælg det tilsvarende spanske ordsprog",
+      "prompt": "«Det er ikke guld alt, hvad der glimrer»",
+      "options": [
+        "No es oro todo lo que reluce",
+        "Más vale pájaro en mano que ciento volando",
+        "Cuando el gato no está, los ratones bailan",
+        "No hay humo sin fuego"
+      ],
+      "answer": 0,
+      "note": "Næsten identisk på dansk og spansk."
+    },
+    {
+      "type": "choice",
+      "label": "Vælg det tilsvarende spanske ordsprog",
+      "prompt": "«Når katten er ude, danser musene på bordet»",
+      "options": [
+        "Cuando el gato no está, los ratones bailan",
+        "Más vale pájaro en mano que ciento volando",
+        "No es oro todo lo que reluce",
+        "No hay humo sin fuego"
+      ],
+      "answer": 0,
+      "note": "Ordret på spansk: når katten ikke er der, danser musene."
+    },
+    {
+      "type": "choice",
+      "label": "Vælg det tilsvarende spanske ordsprog",
+      "prompt": "«Der er ingen røg uden ild»",
+      "options": [
+        "No hay humo sin fuego",
+        "Más vale pájaro en mano que ciento volando",
+        "No es oro todo lo que reluce",
+        "Cuando el gato no está, los ratones bailan"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg det tilsvarende spanske ordsprog",
+      "prompt": "«Hvor der er vilje, er der vej»",
+      "options": [
+        "Querer es poder",
+        "Más vale pájaro en mano que ciento volando",
+        "No es oro todo lo que reluce",
+        "Cuando el gato no está, los ratones bailan"
+      ],
+      "answer": 0,
+      "note": "Ordret på spansk: at ville er at kunne."
+    },
+    {
+      "type": "fill",
+      "sentence": "Más vale pájaro en mano que ciento ___",
+      "hint": "… end hundrede flyvende",
+      "answer": [
+        "volando"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "No hay humo sin ___",
+      "hint": "Ingen røg uden …",
+      "answer": [
+        "fuego"
+      ],
+      "note": "fuego = ild."
+    },
+    {
+      "type": "fill",
+      "sentence": "Querer es ___",
+      "hint": "At ville er at …",
+      "answer": [
+        "poder"
+      ],
+      "note": "poder = at kunne."
+    }
+  ]
+}

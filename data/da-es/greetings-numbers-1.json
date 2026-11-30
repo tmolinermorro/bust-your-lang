@@ -1,0 +1,81 @@
+{
+  "title": "Hilsner og tal",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "en",
+          "uno"
+        ],
+        [
+          "to",
+          "dos"
+        ],
+        [
+          "tre",
+          "tres"
+        ],
+        [
+          "fire",
+          "cuatro"
+        ],
+        [
+          "fem",
+          "cinco"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hej",
+          "hola"
+        ],
+        [
+          "farvel",
+          "adiós"
+        ],
+        [
+          "ja",
+          "sí"
+        ],
+        [
+          "nej",
+          "no"
+        ],
+        [
+          "tak",
+          "gracias"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "To katte",
+      "answer": [
+        "Dos gatos"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tengo ___ gatos",
+      "hint": "tre",
+      "answer": [
+        "tres"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "Hvad betyder “adiós”?",
+      "options": [
+        "farvel",
+        "hej",
+        "tak",
+        "undskyld"
+      ],
+      "answer": 0
+    }
+  ]
+}

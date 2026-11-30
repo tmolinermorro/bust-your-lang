@@ -45,3 +45,11 @@ Edit `data/music.json`. Each pair has a list of items:
 - `index.html`: neutral style (original).
 - `loud/index.html`: loud style (fuchsia, yellow, cyan). It reuses `app.js` and `data/` through `<base href="../">`, so new material shows up in both. Progress and mode are shared, since both pages live on the same site.
 - Each page has a link at the bottom to switch to the other.
+
+## Language pairs and interface language
+
+Each pair in `data/index.json` has a `from` field (`en`, `es` or `da`) that sets the interface language. Current pairs: Español → Dansk, Dansk → Español, English → Dansk, English → Español.
+
+## Adventure mode (RPG)
+
+Each lesson is a battle against an original monster (named and drawn per lesson, in the interface language). A correct answer hits the monster; a wrong one costs HP (3 mistakes and you are defeated). Hints cost MP (3 per battle). The Trance gauge fills with correct answers and with damage taken; when full, the next correct answer deals triple damage and heals you. Victory gives EXP, coins and a rank (S, A or B). The look lives in `rpg.css` and applies on both the neutral and the loud page.

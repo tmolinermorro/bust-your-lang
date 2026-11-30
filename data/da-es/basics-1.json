@@ -1,0 +1,88 @@
+{
+  "title": "Basics 1",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hund",
+          "perro"
+        ],
+        [
+          "hus",
+          "casa"
+        ],
+        [
+          "kat",
+          "gato"
+        ],
+        [
+          "vand",
+          "agua"
+        ],
+        [
+          "brød",
+          "pan"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Jeg har en hund",
+      "answer": [
+        "Tengo un perro",
+        "Yo tengo un perro"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Huset er stort",
+      "answer": [
+        "La casa es grande"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Godmorgen",
+      "answer": [
+        "Buenos días"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Yo ___ un perro",
+      "hint": "at have (tener)",
+      "answer": [
+        "tengo"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Yo ___ café",
+      "hint": "at drikke (beber)",
+      "answer": [
+        "bebo"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Nosotros ___ contentos",
+      "hint": "at være (ser)",
+      "answer": [
+        "somos"
+      ],
+      "note": "Spansk har to verber for “at være”: ser (egenskaber) og estar (sted og tilstand)."
+    },
+    {
+      "type": "choice",
+      "prompt": "Hvordan siger man “tak” på spansk?",
+      "options": [
+        "gracias",
+        "hola",
+        "sí",
+        "no"
+      ],
+      "answer": 0
+    }
+  ]
+}
