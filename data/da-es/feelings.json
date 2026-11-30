@@ -1,0 +1,141 @@
+{
+  "title": "Tal om følelser",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "glad",
+          "alegre"
+        ],
+        [
+          "ked af det",
+          "triste"
+        ],
+        [
+          "vred",
+          "enfadado"
+        ],
+        [
+          "nervøs",
+          "nervioso"
+        ],
+        [
+          "stolt",
+          "orgulloso"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "træt",
+          "cansado"
+        ],
+        [
+          "stresset",
+          "estresado"
+        ],
+        [
+          "rolig",
+          "tranquilo"
+        ],
+        [
+          "jaloux",
+          "celoso"
+        ],
+        [
+          "ensom",
+          "solo"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Jeg er virkelig ked af det",
+      "answer": [
+        "Lo siento mucho"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Jeg savner dig",
+      "answer": [
+        "Te echo de menos"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Estoy muy ___ de ti",
+      "hint": "stolt",
+      "answer": [
+        "orgulloso",
+        "orgullosa"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Hoy estoy muy ___",
+      "hint": "træt",
+      "answer": [
+        "cansado",
+        "cansada"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Estoy ___ por el examen",
+      "hint": "nervøs",
+      "answer": [
+        "nervioso",
+        "nerviosa"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Necesito un ___",
+      "hint": "kram",
+      "answer": [
+        "abrazo"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Hvordan har du det i dag?",
+      "options": [
+        "¿Cómo te sientes hoy?",
+        "Estoy un poco triste",
+        "Me alegro mucho por ti",
+        "Estoy orgulloso de ti"
+      ],
+      "answer": 0,
+      "note": "På dansk bruger man “have det” om, hvordan man har det: Jeg har det godt."
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Jeg er lidt ked af det",
+      "options": [
+        "Estoy un poco triste",
+        "¿Cómo te sientes hoy?",
+        "Me alegro mucho por ti",
+        "Estoy orgulloso de ti"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Jeg er rigtig glad på dine vegne",
+      "options": [
+        "Me alegro mucho por ti",
+        "¿Cómo te sientes hoy?",
+        "Estoy un poco triste",
+        "Estoy orgulloso de ti"
+      ],
+      "answer": 0
+    }
+  ]
+}

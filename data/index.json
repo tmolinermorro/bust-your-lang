@@ -23,6 +23,31 @@
           "file": "es-da/ordsprog-1.json",
           "title": "Refranes y ordsprog 2",
           "kind": "Proverbs"
+        },
+        {
+          "file": "es-da/climbing.json",
+          "title": "Escalada",
+          "kind": "Topic"
+        },
+        {
+          "file": "es-da/mountain.json",
+          "title": "Montaña",
+          "kind": "Topic"
+        },
+        {
+          "file": "es-da/music.json",
+          "title": "Música y acústica",
+          "kind": "Topic"
+        },
+        {
+          "file": "es-da/feelings.json",
+          "title": "Hablar de sentimientos",
+          "kind": "Topic"
+        },
+        {
+          "file": "es-da/flirt.json",
+          "title": "Flirtear con humor",
+          "kind": "Topic"
         }
       ],
       "from": "es"
@@ -46,6 +71,31 @@
           "file": "da-es/refranes-1.json",
           "title": "Ordsprog og refranes",
           "kind": "Proverbs"
+        },
+        {
+          "file": "da-es/climbing.json",
+          "title": "Klatring",
+          "kind": "Topic"
+        },
+        {
+          "file": "da-es/mountain.json",
+          "title": "Bjerge",
+          "kind": "Topic"
+        },
+        {
+          "file": "da-es/music.json",
+          "title": "Musik og akustik",
+          "kind": "Topic"
+        },
+        {
+          "file": "da-es/feelings.json",
+          "title": "Tal om følelser",
+          "kind": "Topic"
+        },
+        {
+          "file": "da-es/flirt.json",
+          "title": "Flirt med humor",
+          "kind": "Topic"
         }
       ]
     },
@@ -62,6 +112,31 @@
           "file": "en-da/ordsprog-1.json",
           "title": "Ordsprog 1",
           "kind": "Proverbs"
+        },
+        {
+          "file": "en-da/climbing.json",
+          "title": "Climbing",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-da/mountain.json",
+          "title": "Mountains",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-da/music.json",
+          "title": "Music and acoustics",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-da/feelings.json",
+          "title": "Talking about feelings",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-da/flirt.json",
+          "title": "Flirting with humor",
+          "kind": "Topic"
         }
       ],
       "from": "en"
@@ -84,6 +159,31 @@
           "file": "en-es/refranes-1.json",
           "title": "Refranes 1",
           "kind": "Proverbs"
+        },
+        {
+          "file": "en-es/climbing.json",
+          "title": "Climbing",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-es/mountain.json",
+          "title": "Mountains",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-es/music.json",
+          "title": "Music and acoustics",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-es/feelings.json",
+          "title": "Talking about feelings",
+          "kind": "Topic"
+        },
+        {
+          "file": "en-es/flirt.json",
+          "title": "Flirting with humor",
+          "kind": "Topic"
         }
       ],
       "from": "en"

@@ -1,0 +1,138 @@
+{
+  "title": "Bjerge",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "tinde",
+          "cima"
+        ],
+        [
+          "dal",
+          "valle"
+        ],
+        [
+          "sti",
+          "sendero"
+        ],
+        [
+          "bjerghytte",
+          "refugio"
+        ],
+        [
+          "skråning",
+          "ladera"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "gletsjer",
+          "glaciar"
+        ],
+        [
+          "tåge",
+          "niebla"
+        ],
+        [
+          "rygsæk",
+          "mochila"
+        ],
+        [
+          "kompas",
+          "brújula"
+        ],
+        [
+          "kort",
+          "mapa"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Sikke en smuk udsigt",
+      "answer": [
+        "Qué vistas más bonitas"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Vi søger ly for vinden",
+      "answer": [
+        "Nos refugiamos del viento"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Mi ___ pesa demasiado",
+      "hint": "rygsæk",
+      "answer": [
+        "mochila"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Hay mucha ___ en el valle",
+      "hint": "tåge",
+      "answer": [
+        "niebla"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Sin ___ no sé dónde estamos",
+      "hint": "kompas",
+      "answer": [
+        "brújula"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Cruzamos un ___",
+      "hint": "gletsjer",
+      "answer": [
+        "glaciar"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Hvor langt er der til toppen?",
+      "options": [
+        "¿Cuánto falta para la cima?",
+        "Cuidado, el sendero está resbaladizo",
+        "Hay tanta niebla que no se ve nada",
+        "Nos refugiamos del viento"
+      ],
+      "answer": 0,
+      "note": "“Tinde” er en spids bjergtop; “toppen” er blot det højeste sted."
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Pas på, stien er glat",
+      "options": [
+        "Cuidado, el sendero está resbaladizo",
+        "¿Cuánto falta para la cima?",
+        "Hay tanta niebla que no se ve nada",
+        "Nos refugiamos del viento"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Der er så meget tåge, at man ikke kan se noget",
+      "options": [
+        "Hay tanta niebla que no se ve nada",
+        "¿Cuánto falta para la cima?",
+        "Cuidado, el sendero está resbaladizo",
+        "Nos refugiamos del viento"
+      ],
+      "answer": 0
+    }
+  ]
+}

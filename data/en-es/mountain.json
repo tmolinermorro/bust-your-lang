@@ -1,0 +1,138 @@
+{
+  "title": "Mountains",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "summit",
+          "cima"
+        ],
+        [
+          "valley",
+          "valle"
+        ],
+        [
+          "trail",
+          "sendero"
+        ],
+        [
+          "mountain hut",
+          "refugio"
+        ],
+        [
+          "slope",
+          "ladera"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "glacier",
+          "glaciar"
+        ],
+        [
+          "fog",
+          "niebla"
+        ],
+        [
+          "backpack",
+          "mochila"
+        ],
+        [
+          "compass",
+          "brújula"
+        ],
+        [
+          "map",
+          "mapa"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "What a beautiful view",
+      "answer": [
+        "Qué vistas más bonitas"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "We take shelter from the wind",
+      "answer": [
+        "Nos refugiamos del viento"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Mi ___ pesa demasiado",
+      "hint": "backpack",
+      "answer": [
+        "mochila"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Hay mucha ___ en el valle",
+      "hint": "fog",
+      "answer": [
+        "niebla"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Sin ___ no sé dónde estamos",
+      "hint": "compass",
+      "answer": [
+        "brújula"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Cruzamos un ___",
+      "hint": "glacier",
+      "answer": [
+        "glaciar"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "How far is it to the summit?",
+      "options": [
+        "¿Cuánto falta para la cima?",
+        "Cuidado, el sendero está resbaladizo",
+        "Hay tanta niebla que no se ve nada",
+        "Nos refugiamos del viento"
+      ],
+      "answer": 0,
+      "note": "In Danish, “tinde” is a sharp peak; “toppen” is simply the highest point."
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Careful, the trail is slippery",
+      "options": [
+        "Cuidado, el sendero está resbaladizo",
+        "¿Cuánto falta para la cima?",
+        "Hay tanta niebla que no se ve nada",
+        "Nos refugiamos del viento"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "The fog is so thick you cannot see anything",
+      "options": [
+        "Hay tanta niebla que no se ve nada",
+        "¿Cuánto falta para la cima?",
+        "Cuidado, el sendero está resbaladizo",
+        "Nos refugiamos del viento"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Escalada",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "cuerda",
+          "tov"
+        ],
+        [
+          "arnés",
+          "sele"
+        ],
+        [
+          "mosquetón",
+          "karabin"
+        ],
+        [
+          "presa",
+          "greb"
+        ],
+        [
+          "vía",
+          "rute"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "magnesio",
+          "kalk"
+        ],
+        [
+          "casco",
+          "hjelm"
+        ],
+        [
+          "desplome",
+          "overhæng"
+        ],
+        [
+          "fisura",
+          "revne"
+        ],
+        [
+          "zapatillas de escalada",
+          "klatresko"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Cuidado con la caída",
+      "answer": [
+        "Pas på faldet"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Me tiemblan las piernas",
+      "answer": [
+        "Mine ben ryster"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg tager min ___ på, før jeg klatrer",
+      "hint": "arnés",
+      "answer": [
+        "sele"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Mine hænder er glatte, jeg har brug for ___",
+      "hint": "magnesio",
+      "answer": [
+        "kalk"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har altid min ___ på",
+      "hint": "casco",
+      "answer": [
+        "hjelm"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Det her ___ er meget langt",
+      "hint": "cuerda",
+      "answer": [
+        "tov"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "¿Me aseguras?",
+      "options": [
+        "Vil du sikre mig?",
+        "Det her greb er meget lille",
+        "Ruten starter i overhænget",
+        "Jeg har brug for mere kalk"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Esta presa es muy pequeña",
+      "options": [
+        "Det her greb er meget lille",
+        "Vil du sikre mig?",
+        "Ruten starter i overhænget",
+        "Jeg har brug for mere kalk"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "La vía empieza en el desplome",
+      "options": [
+        "Ruten starter i overhænget",
+        "Vil du sikre mig?",
+        "Det her greb er meget lille",
+        "Jeg har brug for mere kalk"
+      ],
+      "answer": 0
+    }
+  ]
+}

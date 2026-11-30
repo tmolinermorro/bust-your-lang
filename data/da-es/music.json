@@ -1,0 +1,137 @@
+{
+  "title": "Musik og akustik",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "rytme",
+          "ritmo"
+        ],
+        [
+          "melodi",
+          "melodía"
+        ],
+        [
+          "akkord",
+          "acorde"
+        ],
+        [
+          "guitar",
+          "guitarra"
+        ],
+        [
+          "lydstyrke",
+          "volumen"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "ekko",
+          "eco"
+        ],
+        [
+          "efterklang",
+          "reverberación"
+        ],
+        [
+          "højttaler",
+          "altavoz"
+        ],
+        [
+          "hovedtelefoner",
+          "auriculares"
+        ],
+        [
+          "at stemme",
+          "afinar"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Skru lidt op for lyden",
+      "answer": [
+        "Sube un poco el volumen"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Der er meget ekko i lokalet",
+      "answer": [
+        "La sala tiene mucho eco"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Toco la ___ cada noche",
+      "hint": "guitar",
+      "answer": [
+        "guitarra"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "En la cueva hay mucho ___",
+      "hint": "ekko",
+      "answer": [
+        "eco"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "He comprado un ___ nuevo",
+      "hint": "højttaler",
+      "answer": [
+        "altavoz"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "No puedo dormir con tanto ___",
+      "hint": "støj",
+      "answer": [
+        "ruido"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Jeg elsker den her melodi",
+      "options": [
+        "Me encanta esta melodía",
+        "Sube un poco el volumen",
+        "La sala tiene mucho eco",
+        "La guitarra está desafinada"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Guitaren er ustemt",
+      "options": [
+        "La guitarra está desafinada",
+        "Sube un poco el volumen",
+        "La sala tiene mucho eco",
+        "Me encanta esta melodía"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Jeg kan ikke høre noget med al den støj",
+      "options": [
+        "No oigo nada con tanto ruido",
+        "Sube un poco el volumen",
+        "La sala tiene mucho eco",
+        "Me encanta esta melodía"
+      ],
+      "answer": 0
+    }
+  ]
+}

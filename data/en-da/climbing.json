@@ -1,0 +1,137 @@
+{
+  "title": "Climbing",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "rope",
+          "tov"
+        ],
+        [
+          "harness",
+          "sele"
+        ],
+        [
+          "carabiner",
+          "karabin"
+        ],
+        [
+          "hold",
+          "greb"
+        ],
+        [
+          "route",
+          "rute"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "chalk",
+          "kalk"
+        ],
+        [
+          "helmet",
+          "hjelm"
+        ],
+        [
+          "overhang",
+          "overhæng"
+        ],
+        [
+          "crack",
+          "revne"
+        ],
+        [
+          "climbing shoes",
+          "klatresko"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Watch out for the fall",
+      "answer": [
+        "Pas på faldet"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "My legs are shaking",
+      "answer": [
+        "Mine ben ryster"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg tager min ___ på, før jeg klatrer",
+      "hint": "harness",
+      "answer": [
+        "sele"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Mine hænder er glatte, jeg har brug for ___",
+      "hint": "chalk",
+      "answer": [
+        "kalk"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har altid min ___ på",
+      "hint": "helmet",
+      "answer": [
+        "hjelm"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Det her ___ er meget langt",
+      "hint": "rope",
+      "answer": [
+        "tov"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Will you belay me?",
+      "options": [
+        "Vil du sikre mig?",
+        "Det her greb er meget lille",
+        "Ruten starter i overhænget",
+        "Jeg har brug for mere kalk"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "This hold is very small",
+      "options": [
+        "Det her greb er meget lille",
+        "Vil du sikre mig?",
+        "Ruten starter i overhænget",
+        "Jeg har brug for mere kalk"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "The route starts in the overhang",
+      "options": [
+        "Ruten starter i overhænget",
+        "Vil du sikre mig?",
+        "Det her greb er meget lille",
+        "Jeg har brug for mere kalk"
+      ],
+      "answer": 0
+    }
+  ]
+}

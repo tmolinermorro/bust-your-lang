@@ -30,13 +30,13 @@ const STR = {
         modeNormal: 'Modo normal', modeNormalD: 'Práctica sencilla: sin vidas ni puntos', mode: 'Modo', change: 'cambiar' }
 };
 Object.assign(STR.en, {
-  modeRpg: 'Adventure mode (RPG)', modeRpgD: 'Battle monsters with your words: HP, trance, hints and coins',
+  Topic: 'Topic', modeRpg: 'Adventure mode (RPG)', modeRpgD: 'Battle monsters with your words: HP, trance, hints and coins',
   rpgHero: 'Hero', exp: 'EXP', coins: 'Coins', hp: 'HP', mp: 'MP', limit: 'Trance', hint: 'Hint', flee: 'Flee', dmg: 'damage',
   rpgHit: 'Hit!', rpgMiss: 'Missed! You take a hit.', rpgTrance: 'TRANCE! Your next hit deals triple damage and heals you.',
   rpgAppears: '{n} appears!', rpgVictory: 'Victory!', rpgDefeat: 'Defeated', rpgDefeatSub: 'You keep your EXP. Rest up and try again.', rank: 'Rank'
 });
 Object.assign(STR.es, {
-  modeRpg: 'Modo aventura (RPG)', modeRpgD: 'Combate monstruos con tus palabras: HP, trance, pistas y monedas',
+  Topic: 'Tema', modeRpg: 'Modo aventura (RPG)', modeRpgD: 'Combate monstruos con tus palabras: HP, trance, pistas y monedas',
   rpgHero: 'Héroe', exp: 'EXP', coins: 'Monedas', hp: 'HP', mp: 'MP', limit: 'Trance', hint: 'Pista', flee: 'Huir', dmg: 'de daño',
   rpgHit: '¡Golpe!', rpgMiss: 'Fallaste. Recibes un golpe.', rpgTrance: '¡TRANCE! Tu próximo golpe hace daño triple y te cura.',
   rpgAppears: '¡Aparece {n}!', rpgVictory: '¡Victoria!', rpgDefeat: 'Derrota', rpgDefeatSub: 'Conservas la EXP. Descansa y vuelve a intentarlo.', rank: 'Rango'
@@ -53,7 +53,7 @@ STR.da = {
   ach_first: 'Første lektion', ach_perfect: 'Perfekt lektion', ach_combo5: 'Kombo på 5', ach_streak3: '3 dage i træk', ach_xp100: '100 XP',
   modeTitle: 'Hvordan vil du lære?', modeGame: 'Spiltilstand', modeGameD: 'XP, niveauer, liv, daglig række og musikbonus',
   modeNormal: 'Normal tilstand', modeNormalD: 'Almindelig øvelse: ingen liv, ingen point', mode: 'Tilstand', change: 'skift',
-  modeRpg: 'Eventyrtilstand (RPG)', modeRpgD: 'Bekæmp monstre med dine ord: HP, trance, hints og mønter',
+  Topic: 'Emne', modeRpg: 'Eventyrtilstand (RPG)', modeRpgD: 'Bekæmp monstre med dine ord: HP, trance, hints og mønter',
   rpgHero: 'Helt', exp: 'EXP', coins: 'Mønter', hp: 'HP', mp: 'MP', limit: 'Trance', hint: 'Hint', flee: 'Flygt', dmg: 'skade',
   rpgHit: 'Træf!', rpgMiss: 'Forbi! Du tager et slag.', rpgTrance: 'TRANCE! Dit næste slag giver tredobbelt skade og heler dig.',
   rpgAppears: '{n} dukker op!', rpgVictory: 'Sejr!', rpgDefeat: 'Besejret', rpgDefeatSub: 'Du beholder din EXP. Hvil dig og prøv igen.', rank: 'Rang'
@@ -217,22 +217,31 @@ async function openLesson(pair, meta) {
 /* ---------- adventure (RPG) mode: original monsters, sprites drawn as inline SVG ---------- */
 
 const FOES = {
-  en: ['Jelly Blob', 'Dust Wraith', 'Ink Bat', 'Moss Blob', 'Lantern Wisp', 'Dusk Bat'],
-  es: ['Gelatina Errante', 'Espectro del Polvo', 'Murciélago de Tinta', 'Limo de Musgo', 'Fuego Fatuo', 'Murciélago del Ocaso'],
-  da: ['Vandrende Gele', 'Støvspøgelse', 'Blæk-flagermus', 'Mosslim', 'Lygtemand', 'Skumrings-flagermus']
+  en: ['Jelly Blob', 'Sleepy Ghost', 'Moss Cap', 'Lantern Wisp', 'Storm Puff', 'Pebble Drake', 'Gem Golem', 'Moon Owl'],
+  es: ['Gelatina Errante', 'Fantasmita Dormilón', 'Setita de Musgo', 'Fuego Fatuo', 'Nubecilla de Tormenta', 'Dragoncito Guijarro', 'Gólem de Gema', 'Búho Lunar'],
+  da: ['Vandrende Gele', 'Søvnigt Spøgelse', 'Mosshat', 'Lygtemand', 'Stormsky', 'Småsten-drage', 'Ædelstens-golem', 'Måneugle']
 };
-const FOE_COLORS = ['#7bd88f', '#7bb8ff', '#ffb86b', '#d38cff', '#ff7b9a', '#e6d75a'];
-const EYES = '<circle cx="46" cy="52" r="8" fill="#fff"/><circle cx="74" cy="52" r="8" fill="#fff"/><circle cx="48" cy="54" r="4" fill="#1b1b3a"/><circle cx="76" cy="54" r="4" fill="#1b1b3a"/>';
+const BOSSES = { en: 'King Jelly', es: 'Rey Gelatina', da: 'Kong Gele' };
+const eye = (x, y, r = 8) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x + 1}" cy="${y + 1.5}" r="${r * .62}" fill="#241a3a"/><circle cx="${x - 1.5}" cy="${y - 1}" r="${r * .25}" fill="#fff"/>`;
+const blush = (x, y) => `<ellipse cx="${x}" cy="${y}" rx="6" ry="3.6" fill="#ff8fb0" opacity=".55"/>`;
+const ground = (w = 36) => `<ellipse cx="60" cy="94" rx="${w}" ry="5.5" fill="rgba(0,0,0,.35)"/>`;
+const smile = (x, y, w = 10) => `<path d="M${x - w / 2} ${y}q${w / 2} ${w * .6} ${w} 0" stroke="#241a3a" stroke-width="3.2" fill="none" stroke-linecap="round"/>`;
+const slime = (c, dark, crown) => `<svg viewBox="0 0 120 100">${ground(42)}<path d="M12 88C6 44 34 12 60 12s54 32 48 76c-14 5-82 5-96 0z" fill="${c}"/><path d="M20 80c22 6 58 6 80 0" stroke="${dark}" stroke-width="5" fill="none" opacity=".45"/><path d="M26 38C32 26 42 20 52 18" stroke="rgba(255,255,255,.6)" stroke-width="6" fill="none" stroke-linecap="round"/>${crown ? '<path d="M38 24l5-15 9 10 8-15 8 15 9-10 5 15z" fill="#ffd66b" stroke="#b8860b" stroke-width="2"/><circle cx="60" cy="14" r="3" fill="#ff5c8a"/>' : '<path d="M60 14c0-8 4-13 11-14-1 8-5 13-11 14z" fill="#3aa357"/>'}${eye(46, 56)}${eye(74, 56)}${blush(33, 70)}${blush(87, 70)}${smile(60, 72, 14)}</svg>`;
 const SPRITES = [
-  c => `<svg viewBox="0 0 120 100"><ellipse cx="60" cy="92" rx="40" ry="6" fill="rgba(0,0,0,.35)"/><path d="M14 86C8 40 38 8 60 8s52 32 46 78z" fill="${c}"/><path d="M28 36C34 22 46 16 56 16" stroke="rgba(255,255,255,.55)" stroke-width="6" fill="none" stroke-linecap="round"/>${EYES}<path d="M48 72q12 9 24 0" stroke="#1b1b3a" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`,
-  c => `<svg viewBox="0 0 120 100"><ellipse cx="60" cy="94" rx="30" ry="5" fill="rgba(0,0,0,.3)"/><path d="M20 88V46C20 20 40 6 60 6s40 14 40 40v42l-12-10-14 10-14-10-14 10-14-10z" fill="${c}" opacity=".92"/>${EYES}<ellipse cx="60" cy="72" rx="7" ry="9" fill="#1b1b3a"/></svg>`,
-  c => `<svg viewBox="0 0 120 100"><ellipse cx="60" cy="94" rx="26" ry="5" fill="rgba(0,0,0,.3)"/><path d="M60 40C44 14 18 18 4 34c14-2 20 10 24 20 8-8 20-8 32 6zM60 40c16-26 42-22 56-6-14-2-20 10-24 20-8-8-20-8-32 6z" fill="${c}"/><ellipse cx="60" cy="58" rx="20" ry="26" fill="${c}"/><path d="M46 36l-6-14 14 8zM74 36l6-14-14 8z" fill="${c}"/><circle cx="52" cy="54" r="5" fill="#fff"/><circle cx="68" cy="54" r="5" fill="#fff"/><circle cx="53" cy="55" r="2.5" fill="#c0132b"/><circle cx="69" cy="55" r="2.5" fill="#c0132b"/><path d="M54 70l3 6 3-6 3 6 3-6" stroke="#fff" stroke-width="2.5" fill="none"/></svg>`
+  () => slime('#7bd88f', '#3f9d5a'),
+  () => `<svg viewBox="0 0 120 100">${ground(30)}<path d="M22 90V50C22 26 40 12 60 12s38 14 38 38v40l-11-9-13 9-14-9-13 9-13-9z" fill="#d6dcff"/><path d="M36 30C42 8 66 0 88 16l-5 9C68 15 52 17 40 31z" fill="#ff8fb0"/><circle cx="90" cy="15" r="6" fill="#fff"/><path d="M38 54q6-7 12 0M70 54q6-7 12 0" stroke="#241a3a" stroke-width="3.6" fill="none" stroke-linecap="round"/>${blush(36, 66)}${blush(84, 66)}<ellipse cx="60" cy="70" rx="4.5" ry="5.5" fill="#241a3a"/><text x="98" y="38" font-size="15" fill="#fff" font-family="Georgia,serif">z</text><text x="106" y="26" font-size="11" fill="#fff" font-family="Georgia,serif">z</text></svg>`,
+  () => `<svg viewBox="0 0 120 100">${ground(34)}<path d="M42 94c-3-20 1-32 18-32s21 12 18 32z" fill="#fff1d6"/><path d="M8 62C10 30 34 10 60 10s50 20 52 52c0 7-6 9-13 9H21c-7 0-13-2-13-9z" fill="#ff7b9a"/><circle cx="32" cy="38" r="7" fill="#fff" opacity=".9"/><circle cx="64" cy="26" r="6" fill="#fff" opacity=".9"/><circle cx="90" cy="46" r="8" fill="#fff" opacity=".9"/><circle cx="52" cy="52" r="4" fill="#fff" opacity=".9"/>${eye(52, 78, 5.5)}${eye(68, 78, 5.5)}${blush(44, 87)}${blush(76, 87)}${smile(60, 87, 7)}</svg>`,
+  () => `<svg viewBox="0 0 120 100">${ground(30)}<path d="M60 4C74 24 98 40 98 66c0 19-17 28-38 28S22 85 22 66c0-16 12-26 22-40 4 8 8 10 10 10-4-12 0-24 6-32z" fill="#ffb347"/><path d="M60 40c10 14 24 22 24 38 0 10-10 16-24 16S36 88 36 78c0-14 14-22 24-38z" fill="#ffe08a"/>${eye(48, 70, 7)}${eye(72, 70, 7)}${blush(38, 82)}${blush(82, 82)}${smile(60, 82, 8)}<circle cx="60" cy="5" r="3.5" fill="none" stroke="#a66b00" stroke-width="2"/></svg>`,
+  () => `<svg viewBox="0 0 120 100">${ground(40)}<g fill="#d3e8ff"><circle cx="36" cy="60" r="22"/><circle cx="62" cy="46" r="27"/><circle cx="86" cy="60" r="22"/><rect x="28" y="60" width="66" height="26" rx="13"/></g><path d="M30 56c6-14 20-20 32-18" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>${eye(50, 60, 6.5)}${eye(72, 60, 6.5)}${blush(40, 72)}${blush(82, 72)}${smile(61, 72, 8)}<path d="M92 72l-9 15h8l-5 13 15-19h-9l6-9z" fill="#ffe35c" stroke="#e0a800" stroke-width="1.5"/></svg>`,
+  () => `<svg viewBox="0 0 120 100">${ground(36)}<path d="M30 58C12 42 6 60 14 72c7-3 13-5 20-3zM90 58c18-16 24 2 16 14-7-3-13-5-20-3z" fill="#7cc0f0"/><path d="M90 82c16 4 24-8 18-18" stroke="#8fd4a0" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="62" rx="33" ry="29" fill="#8fd4a0"/><ellipse cx="60" cy="74" rx="21" ry="16" fill="#ffeab0"/><path d="M40 40l-7-18 15 11zM80 40l7-18-15 11z" fill="#ffd66b"/><circle cx="40" cy="60" r="3" fill="#6fbf86"/><circle cx="82" cy="66" r="3.5" fill="#6fbf86"/>${eye(48, 56, 7)}${eye(72, 56, 7)}${blush(36, 68)}${blush(84, 68)}<circle cx="57" cy="66" r="1.4" fill="#4d9a64"/><circle cx="63" cy="66" r="1.4" fill="#4d9a64"/>${smile(60, 70, 9)}</svg>`,
+  () => `<svg viewBox="0 0 120 100">${ground(36)}<rect x="12" y="56" width="16" height="24" rx="8" fill="#9c88f0"/><rect x="92" y="56" width="16" height="24" rx="8" fill="#9c88f0"/><rect x="28" y="84" width="22" height="10" rx="5" fill="#8a76e0"/><rect x="70" y="84" width="22" height="10" rx="5" fill="#8a76e0"/><rect x="24" y="30" width="72" height="62" rx="18" fill="#b9a7ff"/><path d="M36 32l8-22 8 22zM54 30l8-27 8 27zM72 32l8-18 8 18z" fill="#7ee7ff" stroke="#3fb8d6" stroke-width="1.5"/><rect x="34" y="46" width="52" height="34" rx="12" fill="#ddd3ff"/>${eye(48, 60, 6.5)}${eye(72, 60, 6.5)}${blush(40, 72)}${blush(80, 72)}${smile(60, 71, 8)}</svg>`,
+  () => `<svg viewBox="0 0 120 100">${ground(30)}<path d="M26 62c-9 10-7 24 6 28zM94 62c9 10 7 24-6 28z" fill="#4655bd"/><ellipse cx="60" cy="60" rx="34" ry="32" fill="#5b6bd6"/><path d="M28 42l6-22 15 15zM92 42l-6-22-15 15z" fill="#5b6bd6"/><ellipse cx="60" cy="72" rx="21" ry="19" fill="#d3d9ff"/><path d="M52 74q8 5 16 0M54 82q6 4 12 0" stroke="#aab3f0" stroke-width="2.5" fill="none" stroke-linecap="round"/>${eye(45, 52, 11)}${eye(75, 52, 11)}<path d="M54 60l6 9 6-9z" fill="#ffc94d"/><path d="M60 30a9 9 0 1 0 7 13 7 7 0 1 1-7-13z" fill="#ffe9a3"/><rect x="48" y="90" width="9" height="5" rx="2.5" fill="#ffb347"/><rect x="63" y="90" width="9" height="5" rx="2.5" fill="#ffb347"/></svg>`
 ];
-function enemyFor(seed) {
+function enemyFor(seed, boss) {
   let h = 0; for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const n = h % FOE_COLORS.length, sprite = el('div', { class: 'sprite', 'aria-hidden': 'true' });
-  sprite.innerHTML = SPRITES[n % SPRITES.length](FOE_COLORS[n]);
-  return { name: (FOES[L] || FOES.en)[n], sprite };
+  const n = h % SPRITES.length, sprite = el('div', { class: 'sprite' + (boss ? ' boss' : ''), 'aria-hidden': 'true' });
+  sprite.innerHTML = boss ? slime('#c58bff', '#7a3fc4', true) : SPRITES[n]();
+  return { name: boss ? (BOSSES[L] || BOSSES.en) : (FOES[L] || FOES.en)[n], sprite };
 }
 function giveHint(ex, box, q) {
   if (ex.type === 'choice') {
@@ -250,7 +259,7 @@ function run(pair, meta, lesson) {
   const mode = store.get().mode, rpg = mode === 'rpg', game = isGame(mode);
   let i = 0, score = 0, hearts = 3, combo = 0, maxCombo = 0, gained = 0, mistakes = 0, answered = 0;
   let mp = 3, limit = 0, trance = false;
-  const foe = rpg ? enemyFor(meta.file) : null;
+  const foe = rpg ? enemyFor(meta.file, meta.kind === 'Proverbs') : null;
   const bar = el('div', { class: rpg ? 'win hero' : 'hud' });
   const foeBox = el('div', { class: 'win foe' });
   const foeLog = el('p', { class: 'log' }, rpg ? t('rpgAppears').replace('{n}', foe.name) : '');

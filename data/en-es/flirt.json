@@ -1,0 +1,138 @@
+{
+  "title": "Flirting with humor",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "smile",
+          "sonrisa"
+        ],
+        [
+          "eyes",
+          "ojos"
+        ],
+        [
+          "hug",
+          "abrazo"
+        ],
+        [
+          "kiss",
+          "beso"
+        ],
+        [
+          "compliment",
+          "cumplido"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "joke",
+          "chiste"
+        ],
+        [
+          "laughter",
+          "risa"
+        ],
+        [
+          "wink",
+          "guiño"
+        ],
+        [
+          "to flirt",
+          "flirtear"
+        ],
+        [
+          "butterflies in the stomach",
+          "mariposas en el estómago"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "You make me laugh",
+      "answer": [
+        "Me haces reír mucho"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "May I invite you for a coffee?",
+      "answer": [
+        "¿Puedo invitarte a un café?"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tienes una ___ preciosa",
+      "hint": "smile",
+      "answer": [
+        "sonrisa"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Me pierdo en tus ___",
+      "hint": "eyes",
+      "answer": [
+        "ojos"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Ha sido un ___ muy bonito",
+      "hint": "compliment",
+      "answer": [
+        "cumplido"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Me gustaría darte un ___",
+      "hint": "hug",
+      "answer": [
+        "abrazo"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Do you have a map? I am getting lost in your eyes",
+      "options": [
+        "¿Tienes un mapa? Me estoy perdiendo en tus ojos",
+        "¿Crees en el amor a primera vista o tengo que volver a pasar?",
+        "¿Eres wifi? Siento una conexión",
+        "¿Compartimos un rollo de canela? Te prometo la mitad más grande"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Are you wifi? I feel a connection",
+      "options": [
+        "¿Eres wifi? Siento una conexión",
+        "¿Tienes un mapa? Me estoy perdiendo en tus ojos",
+        "¿Crees en el amor a primera vista o tengo que volver a pasar?",
+        "¿Compartimos un rollo de canela? Te prometo la mitad más grande"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Yes, but only if you have the password",
+      "options": [
+        "Sí, pero solo si tienes la contraseña",
+        "¿Tienes un mapa? Me estoy perdiendo en tus ojos",
+        "¿Crees en el amor a primera vista o tengo que volver a pasar?",
+        "¿Eres wifi? Siento una conexión"
+      ],
+      "answer": 0,
+      "note": "A funny comeback to “Are you wifi?”. And a friendly “no thanks” is also a fine answer."
+    }
+  ]
+}

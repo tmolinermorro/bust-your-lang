@@ -1,0 +1,137 @@
+{
+  "title": "Klatring",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "tov",
+          "cuerda"
+        ],
+        [
+          "sele",
+          "arnés"
+        ],
+        [
+          "karabin",
+          "mosquetón"
+        ],
+        [
+          "greb",
+          "presa"
+        ],
+        [
+          "rute",
+          "vía"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "kalk",
+          "magnesio"
+        ],
+        [
+          "hjelm",
+          "casco"
+        ],
+        [
+          "overhæng",
+          "desplome"
+        ],
+        [
+          "revne",
+          "fisura"
+        ],
+        [
+          "klatresko",
+          "zapatillas de escalada"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Vil du sikre mig?",
+      "answer": [
+        "¿Me aseguras?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Pas på faldet",
+      "answer": [
+        "Cuidado con la caída"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Me pongo el ___ antes de subir",
+      "hint": "sele",
+      "answer": [
+        "arnés"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tengo las manos resbaladizas, necesito ___",
+      "hint": "kalk",
+      "answer": [
+        "magnesio"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Siempre llevo el ___ puesto",
+      "hint": "hjelm",
+      "answer": [
+        "casco"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Esta ___ es muy larga",
+      "hint": "tov",
+      "answer": [
+        "cuerda"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Det her greb er meget lille",
+      "options": [
+        "Esta presa es muy pequeña",
+        "¿Me aseguras?",
+        "La vía empieza en el desplome",
+        "Necesito más magnesio"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Ruten starter i overhænget",
+      "options": [
+        "La vía empieza en el desplome",
+        "¿Me aseguras?",
+        "Esta presa es muy pequeña",
+        "Necesito más magnesio"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Jeg har brug for mere kalk",
+      "options": [
+        "Necesito más magnesio",
+        "¿Me aseguras?",
+        "Esta presa es muy pequeña",
+        "La vía empieza en el desplome"
+      ],
+      "answer": 0
+    }
+  ]
+}

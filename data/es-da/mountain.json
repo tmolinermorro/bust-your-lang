@@ -1,0 +1,138 @@
+{
+  "title": "Montaña",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "cima",
+          "tinde"
+        ],
+        [
+          "valle",
+          "dal"
+        ],
+        [
+          "sendero",
+          "sti"
+        ],
+        [
+          "refugio",
+          "bjerghytte"
+        ],
+        [
+          "ladera",
+          "skråning"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "glaciar",
+          "gletsjer"
+        ],
+        [
+          "niebla",
+          "tåge"
+        ],
+        [
+          "mochila",
+          "rygsæk"
+        ],
+        [
+          "brújula",
+          "kompas"
+        ],
+        [
+          "mapa",
+          "kort"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Qué vistas más bonitas",
+      "answer": [
+        "Sikke en smuk udsigt"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Cuidado, el sendero está resbaladizo",
+      "answer": [
+        "Pas på, stien er glat"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Min ___ vejer for meget",
+      "hint": "mochila",
+      "answer": [
+        "rygsæk"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Der er meget ___ i dalen",
+      "hint": "niebla",
+      "answer": [
+        "tåge"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Uden ___ ved jeg ikke, hvor vi er",
+      "hint": "brújula",
+      "answer": [
+        "kompas"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vi krydser en ___",
+      "hint": "glaciar",
+      "answer": [
+        "gletsjer"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "¿Cuánto falta para la cima?",
+      "options": [
+        "Hvor langt er der til toppen?",
+        "Pas på, stien er glat",
+        "Der er så meget tåge, at man ikke kan se noget",
+        "Vi søger ly for vinden"
+      ],
+      "answer": 0,
+      "note": "En danés, “tinde” es una cima afilada; “toppen” es simplemente la parte más alta."
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Hay tanta niebla que no se ve nada",
+      "options": [
+        "Der er så meget tåge, at man ikke kan se noget",
+        "Hvor langt er der til toppen?",
+        "Pas på, stien er glat",
+        "Vi søger ly for vinden"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Nos refugiamos del viento",
+      "options": [
+        "Vi søger ly for vinden",
+        "Hvor langt er der til toppen?",
+        "Pas på, stien er glat",
+        "Der er så meget tåge, at man ikke kan se noget"
+      ],
+      "answer": 0
+    }
+  ]
+}

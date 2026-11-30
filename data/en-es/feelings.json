@@ -1,0 +1,141 @@
+{
+  "title": "Talking about feelings",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "happy",
+          "alegre"
+        ],
+        [
+          "sad",
+          "triste"
+        ],
+        [
+          "angry",
+          "enfadado"
+        ],
+        [
+          "nervous",
+          "nervioso"
+        ],
+        [
+          "proud",
+          "orgulloso"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "tired",
+          "cansado"
+        ],
+        [
+          "stressed",
+          "estresado"
+        ],
+        [
+          "calm",
+          "tranquilo"
+        ],
+        [
+          "jealous",
+          "celoso"
+        ],
+        [
+          "lonely",
+          "solo"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "I am really sorry",
+      "answer": [
+        "Lo siento mucho"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "I miss you",
+      "answer": [
+        "Te echo de menos"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Estoy muy ___ de ti",
+      "hint": "proud",
+      "answer": [
+        "orgulloso",
+        "orgullosa"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Hoy estoy muy ___",
+      "hint": "tired",
+      "answer": [
+        "cansado",
+        "cansada"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Estoy ___ por el examen",
+      "hint": "nervous",
+      "answer": [
+        "nervioso",
+        "nerviosa"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Necesito un ___",
+      "hint": "hug",
+      "answer": [
+        "abrazo"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "How are you feeling today?",
+      "options": [
+        "¿Cómo te sientes hoy?",
+        "Estoy un poco triste",
+        "Me alegro mucho por ti",
+        "Estoy orgulloso de ti"
+      ],
+      "answer": 0,
+      "note": "Danish uses “have it” for how you feel: Jeg har det godt = I am doing well."
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I am a little sad",
+      "options": [
+        "Estoy un poco triste",
+        "¿Cómo te sientes hoy?",
+        "Me alegro mucho por ti",
+        "Estoy orgulloso de ti"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I am really happy for you",
+      "options": [
+        "Me alegro mucho por ti",
+        "¿Cómo te sientes hoy?",
+        "Estoy un poco triste",
+        "Estoy orgulloso de ti"
+      ],
+      "answer": 0
+    }
+  ]
+}

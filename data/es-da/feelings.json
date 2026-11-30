@@ -1,0 +1,138 @@
+{
+  "title": "Hablar de sentimientos",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "alegre",
+          "glad"
+        ],
+        [
+          "triste",
+          "ked af det"
+        ],
+        [
+          "enfadado",
+          "vred"
+        ],
+        [
+          "nervioso",
+          "nervøs"
+        ],
+        [
+          "orgulloso",
+          "stolt"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "cansado",
+          "træt"
+        ],
+        [
+          "estresado",
+          "stresset"
+        ],
+        [
+          "tranquilo",
+          "rolig"
+        ],
+        [
+          "celoso",
+          "jaloux"
+        ],
+        [
+          "solo",
+          "ensom"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Te echo de menos",
+      "answer": [
+        "Jeg savner dig"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Estoy orgulloso de ti",
+      "answer": [
+        "Jeg er stolt af dig"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg er så ___ af dig",
+      "hint": "orgulloso",
+      "answer": [
+        "stolt"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "I dag er jeg meget ___",
+      "hint": "cansado",
+      "answer": [
+        "træt"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg er ___ før eksamen",
+      "hint": "nervioso",
+      "answer": [
+        "nervøs"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har brug for et ___",
+      "hint": "abrazo",
+      "answer": [
+        "kram"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "¿Cómo te sientes hoy?",
+      "options": [
+        "Hvordan har du det i dag?",
+        "Jeg er lidt ked af det",
+        "Jeg er rigtig glad på dine vegne",
+        "Jeg er stolt af dig"
+      ],
+      "answer": 0,
+      "note": "En danés se usa “have det” (tener) para hablar de cómo estás: Jeg har det godt = Estoy bien."
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Estoy un poco triste",
+      "options": [
+        "Jeg er lidt ked af det",
+        "Hvordan har du det i dag?",
+        "Jeg er rigtig glad på dine vegne",
+        "Jeg er stolt af dig"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Me alegro mucho por ti",
+      "options": [
+        "Jeg er rigtig glad på dine vegne",
+        "Hvordan har du det i dag?",
+        "Jeg er lidt ked af det",
+        "Jeg er stolt af dig"
+      ],
+      "answer": 0
+    }
+  ]
+}

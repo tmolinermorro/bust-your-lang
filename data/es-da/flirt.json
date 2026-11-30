@@ -1,0 +1,138 @@
+{
+  "title": "Flirtear con humor",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "sonrisa",
+          "smil"
+        ],
+        [
+          "ojos",
+          "øjne"
+        ],
+        [
+          "abrazo",
+          "kram"
+        ],
+        [
+          "beso",
+          "kys"
+        ],
+        [
+          "cumplido",
+          "kompliment"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "chiste",
+          "vittighed"
+        ],
+        [
+          "risa",
+          "latter"
+        ],
+        [
+          "guiño",
+          "blink"
+        ],
+        [
+          "flirtear",
+          "at flirte"
+        ],
+        [
+          "mariposas en el estómago",
+          "sommerfugle i maven"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Jaja, vale, esa ha sido buena",
+      "answer": [
+        "Haha, okay, den var god"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Me haces reír mucho",
+      "answer": [
+        "Du får mig til at grine"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Du har et dejligt ___",
+      "hint": "sonrisa",
+      "answer": [
+        "smil"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg fortaber mig i dine ___",
+      "hint": "ojos",
+      "answer": [
+        "øjne"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Det var et sødt ___",
+      "hint": "cumplido",
+      "answer": [
+        "kompliment"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg vil gerne give dig et ___",
+      "hint": "abrazo",
+      "answer": [
+        "kram"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "¿Tienes un mapa? Me estoy perdiendo en tus ojos",
+      "options": [
+        "Har du et kort? Jeg fortaber mig i dine øjne",
+        "Tror du på kærlighed ved første blik, eller skal jeg gå forbi igen?",
+        "Er du wifi? Jeg kan mærke en forbindelse",
+        "Skal vi dele en kanelsnegl? Jeg lover dig den største halvdel"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "¿Eres wifi? Siento una conexión",
+      "options": [
+        "Er du wifi? Jeg kan mærke en forbindelse",
+        "Har du et kort? Jeg fortaber mig i dine øjne",
+        "Tror du på kærlighed ved første blik, eller skal jeg gå forbi igen?",
+        "Skal vi dele en kanelsnegl? Jeg lover dig den største halvdel"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Sí, pero solo si tienes la contraseña",
+      "options": [
+        "Ja, men kun hvis du har adgangskoden",
+        "Har du et kort? Jeg fortaber mig i dine øjne",
+        "Tror du på kærlighed ved første blik, eller skal jeg gå forbi igen?",
+        "Er du wifi? Jeg kan mærke en forbindelse"
+      ],
+      "answer": 0,
+      "note": "Respuesta graciosa a “¿Eres wifi?”. Si no hay química, un “vale, gracias” también es una buena respuesta."
+    }
+  ]
+}

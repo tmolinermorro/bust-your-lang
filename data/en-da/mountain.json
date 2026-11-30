@@ -1,0 +1,138 @@
+{
+  "title": "Mountains",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "summit",
+          "tinde"
+        ],
+        [
+          "valley",
+          "dal"
+        ],
+        [
+          "trail",
+          "sti"
+        ],
+        [
+          "mountain hut",
+          "bjerghytte"
+        ],
+        [
+          "slope",
+          "skråning"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "glacier",
+          "gletsjer"
+        ],
+        [
+          "fog",
+          "tåge"
+        ],
+        [
+          "backpack",
+          "rygsæk"
+        ],
+        [
+          "compass",
+          "kompas"
+        ],
+        [
+          "map",
+          "kort"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "What a beautiful view",
+      "answer": [
+        "Sikke en smuk udsigt"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Careful, the trail is slippery",
+      "answer": [
+        "Pas på, stien er glat"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Min ___ vejer for meget",
+      "hint": "backpack",
+      "answer": [
+        "rygsæk"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Der er meget ___ i dalen",
+      "hint": "fog",
+      "answer": [
+        "tåge"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Uden ___ ved jeg ikke, hvor vi er",
+      "hint": "compass",
+      "answer": [
+        "kompas"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vi krydser en ___",
+      "hint": "glacier",
+      "answer": [
+        "gletsjer"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "How far is it to the summit?",
+      "options": [
+        "Hvor langt er der til toppen?",
+        "Pas på, stien er glat",
+        "Der er så meget tåge, at man ikke kan se noget",
+        "Vi søger ly for vinden"
+      ],
+      "answer": 0,
+      "note": "In Danish, “tinde” is a sharp peak; “toppen” is simply the highest point."
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "The fog is so thick you cannot see anything",
+      "options": [
+        "Der er så meget tåge, at man ikke kan se noget",
+        "Hvor langt er der til toppen?",
+        "Pas på, stien er glat",
+        "Vi søger ly for vinden"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "We take shelter from the wind",
+      "options": [
+        "Vi søger ly for vinden",
+        "Hvor langt er der til toppen?",
+        "Pas på, stien er glat",
+        "Der er så meget tåge, at man ikke kan se noget"
+      ],
+      "answer": 0
+    }
+  ]
+}

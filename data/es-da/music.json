@@ -1,0 +1,138 @@
+{
+  "title": "Música y acústica",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "ritmo",
+          "rytme"
+        ],
+        [
+          "melodía",
+          "melodi"
+        ],
+        [
+          "acorde",
+          "akkord"
+        ],
+        [
+          "guitarra",
+          "guitar"
+        ],
+        [
+          "volumen",
+          "lydstyrke"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "eco",
+          "ekko"
+        ],
+        [
+          "reverberación",
+          "efterklang"
+        ],
+        [
+          "altavoz",
+          "højttaler"
+        ],
+        [
+          "auriculares",
+          "hovedtelefoner"
+        ],
+        [
+          "afinar",
+          "at stemme"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "La guitarra está desafinada",
+      "answer": [
+        "Guitaren er ustemt"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "El silencio también es música",
+      "answer": [
+        "Stilhed er også musik"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg spiller ___ hver aften",
+      "hint": "guitarra",
+      "answer": [
+        "guitar"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "I hulen er der meget ___",
+      "hint": "eco",
+      "answer": [
+        "ekko"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har købt en ny ___",
+      "hint": "altavoz",
+      "answer": [
+        "højttaler"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg kan ikke sove med al den ___",
+      "hint": "ruido",
+      "answer": [
+        "støj"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Sube un poco el volumen",
+      "options": [
+        "Skru lidt op for lyden",
+        "Der er meget ekko i lokalet",
+        "Jeg elsker den her melodi",
+        "Guitaren er ustemt"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "La sala tiene mucho eco",
+      "options": [
+        "Der er meget ekko i lokalet",
+        "Skru lidt op for lyden",
+        "Jeg elsker den her melodi",
+        "Guitaren er ustemt"
+      ],
+      "answer": 0,
+      "note": "“Efterklang” (reverberación) es también el nombre de una banda danesa."
+    },
+    {
+      "type": "choice",
+      "label": "Elige la traducción",
+      "prompt": "Me encanta esta melodía",
+      "options": [
+        "Jeg elsker den her melodi",
+        "Skru lidt op for lyden",
+        "Der er meget ekko i lokalet",
+        "Guitaren er ustemt"
+      ],
+      "answer": 0
+    }
+  ]
+}

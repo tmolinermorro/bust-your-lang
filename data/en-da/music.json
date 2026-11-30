@@ -1,0 +1,138 @@
+{
+  "title": "Music and acoustics",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "rhythm",
+          "rytme"
+        ],
+        [
+          "melody",
+          "melodi"
+        ],
+        [
+          "chord",
+          "akkord"
+        ],
+        [
+          "guitar",
+          "guitar"
+        ],
+        [
+          "volume",
+          "lydstyrke"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "echo",
+          "ekko"
+        ],
+        [
+          "reverb",
+          "efterklang"
+        ],
+        [
+          "speaker",
+          "højttaler"
+        ],
+        [
+          "headphones",
+          "hovedtelefoner"
+        ],
+        [
+          "to tune",
+          "at stemme"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "The guitar is out of tune",
+      "answer": [
+        "Guitaren er ustemt"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Silence is music too",
+      "answer": [
+        "Stilhed er også musik"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg spiller ___ hver aften",
+      "hint": "guitar",
+      "answer": [
+        "guitar"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "I hulen er der meget ___",
+      "hint": "echo",
+      "answer": [
+        "ekko"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har købt en ny ___",
+      "hint": "speaker",
+      "answer": [
+        "højttaler"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg kan ikke sove med al den ___",
+      "hint": "noise",
+      "answer": [
+        "støj"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Turn the volume up a little",
+      "options": [
+        "Skru lidt op for lyden",
+        "Der er meget ekko i lokalet",
+        "Jeg elsker den her melodi",
+        "Guitaren er ustemt"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "The room has a lot of echo",
+      "options": [
+        "Der er meget ekko i lokalet",
+        "Skru lidt op for lyden",
+        "Jeg elsker den her melodi",
+        "Guitaren er ustemt"
+      ],
+      "answer": 0,
+      "note": "“Efterklang” means reverb, and it is also the name of a Danish band."
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I love this melody",
+      "options": [
+        "Jeg elsker den her melodi",
+        "Skru lidt op for lyden",
+        "Der er meget ekko i lokalet",
+        "Guitaren er ustemt"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "title": "Flirting with humor",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "smile",
+          "smil"
+        ],
+        [
+          "eyes",
+          "øjne"
+        ],
+        [
+          "hug",
+          "kram"
+        ],
+        [
+          "kiss",
+          "kys"
+        ],
+        [
+          "compliment",
+          "kompliment"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "joke",
+          "vittighed"
+        ],
+        [
+          "laughter",
+          "latter"
+        ],
+        [
+          "wink",
+          "blink"
+        ],
+        [
+          "to flirt",
+          "at flirte"
+        ],
+        [
+          "butterflies in the stomach",
+          "sommerfugle i maven"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Haha, okay, that was a good one",
+      "answer": [
+        "Haha, okay, den var god"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "You make me laugh",
+      "answer": [
+        "Du får mig til at grine"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Du har et dejligt ___",
+      "hint": "smile",
+      "answer": [
+        "smil"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg fortaber mig i dine ___",
+      "hint": "eyes",
+      "answer": [
+        "øjne"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Det var et sødt ___",
+      "hint": "compliment",
+      "answer": [
+        "kompliment"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg vil gerne give dig et ___",
+      "hint": "hug",
+      "answer": [
+        "kram"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Do you have a map? I am getting lost in your eyes",
+      "options": [
+        "Har du et kort? Jeg fortaber mig i dine øjne",
+        "Tror du på kærlighed ved første blik, eller skal jeg gå forbi igen?",
+        "Er du wifi? Jeg kan mærke en forbindelse",
+        "Skal vi dele en kanelsnegl? Jeg lover dig den største halvdel"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Are you wifi? I feel a connection",
+      "options": [
+        "Er du wifi? Jeg kan mærke en forbindelse",
+        "Har du et kort? Jeg fortaber mig i dine øjne",
+        "Tror du på kærlighed ved første blik, eller skal jeg gå forbi igen?",
+        "Skal vi dele en kanelsnegl? Jeg lover dig den største halvdel"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "Yes, but only if you have the password",
+      "options": [
+        "Ja, men kun hvis du har adgangskoden",
+        "Har du et kort? Jeg fortaber mig i dine øjne",
+        "Tror du på kærlighed ved første blik, eller skal jeg gå forbi igen?",
+        "Er du wifi? Jeg kan mærke en forbindelse"
+      ],
+      "answer": 0,
+      "note": "A funny comeback to “Are you wifi?”. And a friendly “no thanks” is also a fine answer."
+    }
+  ]
+}

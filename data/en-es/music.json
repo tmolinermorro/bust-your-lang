@@ -1,0 +1,137 @@
+{
+  "title": "Music and acoustics",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "rhythm",
+          "ritmo"
+        ],
+        [
+          "melody",
+          "melodía"
+        ],
+        [
+          "chord",
+          "acorde"
+        ],
+        [
+          "guitar",
+          "guitarra"
+        ],
+        [
+          "volume",
+          "volumen"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "echo",
+          "eco"
+        ],
+        [
+          "reverb",
+          "reverberación"
+        ],
+        [
+          "speaker",
+          "altavoz"
+        ],
+        [
+          "headphones",
+          "auriculares"
+        ],
+        [
+          "to tune",
+          "afinar"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Turn the volume up a little",
+      "answer": [
+        "Sube un poco el volumen"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "The room has a lot of echo",
+      "answer": [
+        "La sala tiene mucho eco"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Toco la ___ cada noche",
+      "hint": "guitar",
+      "answer": [
+        "guitarra"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "En la cueva hay mucho ___",
+      "hint": "echo",
+      "answer": [
+        "eco"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "He comprado un ___ nuevo",
+      "hint": "speaker",
+      "answer": [
+        "altavoz"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "No puedo dormir con tanto ___",
+      "hint": "noise",
+      "answer": [
+        "ruido"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I love this melody",
+      "options": [
+        "Me encanta esta melodía",
+        "Sube un poco el volumen",
+        "La sala tiene mucho eco",
+        "La guitarra está desafinada"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "The guitar is out of tune",
+      "options": [
+        "La guitarra está desafinada",
+        "Sube un poco el volumen",
+        "La sala tiene mucho eco",
+        "Me encanta esta melodía"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I cannot hear anything with all this noise",
+      "options": [
+        "No oigo nada con tanto ruido",
+        "Sube un poco el volumen",
+        "La sala tiene mucho eco",
+        "Me encanta esta melodía"
+      ],
+      "answer": 0
+    }
+  ]
+}

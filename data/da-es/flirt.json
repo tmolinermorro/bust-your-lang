@@ -1,0 +1,138 @@
+{
+  "title": "Flirt med humor",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "smil",
+          "sonrisa"
+        ],
+        [
+          "øjne",
+          "ojos"
+        ],
+        [
+          "kram",
+          "abrazo"
+        ],
+        [
+          "kys",
+          "beso"
+        ],
+        [
+          "kompliment",
+          "cumplido"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "vittighed",
+          "chiste"
+        ],
+        [
+          "latter",
+          "risa"
+        ],
+        [
+          "blink",
+          "guiño"
+        ],
+        [
+          "at flirte",
+          "flirtear"
+        ],
+        [
+          "sommerfugle i maven",
+          "mariposas en el estómago"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Du får mig til at grine",
+      "answer": [
+        "Me haces reír mucho"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Må jeg invitere dig på en kop kaffe?",
+      "answer": [
+        "¿Puedo invitarte a un café?"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tienes una ___ preciosa",
+      "hint": "smil",
+      "answer": [
+        "sonrisa"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Me pierdo en tus ___",
+      "hint": "øjne",
+      "answer": [
+        "ojos"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Ha sido un ___ muy bonito",
+      "hint": "kompliment",
+      "answer": [
+        "cumplido"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Me gustaría darte un ___",
+      "hint": "kram",
+      "answer": [
+        "abrazo"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Har du et kort? Jeg fortaber mig i dine øjne",
+      "options": [
+        "¿Tienes un mapa? Me estoy perdiendo en tus ojos",
+        "¿Crees en el amor a primera vista o tengo que volver a pasar?",
+        "¿Eres wifi? Siento una conexión",
+        "¿Compartimos un rollo de canela? Te prometo la mitad más grande"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Er du wifi? Jeg kan mærke en forbindelse",
+      "options": [
+        "¿Eres wifi? Siento una conexión",
+        "¿Tienes un mapa? Me estoy perdiendo en tus ojos",
+        "¿Crees en el amor a primera vista o tengo que volver a pasar?",
+        "¿Compartimos un rollo de canela? Te prometo la mitad más grande"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Vælg oversættelsen",
+      "prompt": "Ja, men kun hvis du har adgangskoden",
+      "options": [
+        "Sí, pero solo si tienes la contraseña",
+        "¿Tienes un mapa? Me estoy perdiendo en tus ojos",
+        "¿Crees en el amor a primera vista o tengo que volver a pasar?",
+        "¿Eres wifi? Siento una conexión"
+      ],
+      "answer": 0,
+      "note": "Et sjovt svar på “Er du wifi?”. Og et venligt “nej tak” er også et fint svar."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "title": "Talking about feelings",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "happy",
+          "glad"
+        ],
+        [
+          "sad",
+          "ked af det"
+        ],
+        [
+          "angry",
+          "vred"
+        ],
+        [
+          "nervous",
+          "nervøs"
+        ],
+        [
+          "proud",
+          "stolt"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "tired",
+          "træt"
+        ],
+        [
+          "stressed",
+          "stresset"
+        ],
+        [
+          "calm",
+          "rolig"
+        ],
+        [
+          "jealous",
+          "jaloux"
+        ],
+        [
+          "lonely",
+          "ensom"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "I miss you",
+      "answer": [
+        "Jeg savner dig"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "I am proud of you",
+      "answer": [
+        "Jeg er stolt af dig"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg er så ___ af dig",
+      "hint": "proud",
+      "answer": [
+        "stolt"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "I dag er jeg meget ___",
+      "hint": "tired",
+      "answer": [
+        "træt"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg er ___ før eksamen",
+      "hint": "nervous",
+      "answer": [
+        "nervøs"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har brug for et ___",
+      "hint": "hug",
+      "answer": [
+        "kram"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "How are you feeling today?",
+      "options": [
+        "Hvordan har du det i dag?",
+        "Jeg er lidt ked af det",
+        "Jeg er rigtig glad på dine vegne",
+        "Jeg er stolt af dig"
+      ],
+      "answer": 0,
+      "note": "Danish uses “have it” for how you feel: Jeg har det godt = I am doing well."
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I am a little sad",
+      "options": [
+        "Jeg er lidt ked af det",
+        "Hvordan har du det i dag?",
+        "Jeg er rigtig glad på dine vegne",
+        "Jeg er stolt af dig"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I am really happy for you",
+      "options": [
+        "Jeg er rigtig glad på dine vegne",
+        "Hvordan har du det i dag?",
+        "Jeg er lidt ked af det",
+        "Jeg er stolt af dig"
+      ],
+      "answer": 0
+    }
+  ]
+}

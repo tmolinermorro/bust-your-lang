@@ -1,0 +1,137 @@
+{
+  "title": "Climbing",
+  "exercises": [
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "rope",
+          "cuerda"
+        ],
+        [
+          "harness",
+          "arnés"
+        ],
+        [
+          "carabiner",
+          "mosquetón"
+        ],
+        [
+          "hold",
+          "presa"
+        ],
+        [
+          "route",
+          "vía"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "chalk",
+          "magnesio"
+        ],
+        [
+          "helmet",
+          "casco"
+        ],
+        [
+          "overhang",
+          "desplome"
+        ],
+        [
+          "crack",
+          "fisura"
+        ],
+        [
+          "climbing shoes",
+          "zapatillas de escalada"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Will you belay me?",
+      "answer": [
+        "¿Me aseguras?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Watch out for the fall",
+      "answer": [
+        "Cuidado con la caída"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Me pongo el ___ antes de subir",
+      "hint": "harness",
+      "answer": [
+        "arnés"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tengo las manos resbaladizas, necesito ___",
+      "hint": "chalk",
+      "answer": [
+        "magnesio"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Siempre llevo el ___ puesto",
+      "hint": "helmet",
+      "answer": [
+        "casco"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Esta ___ es muy larga",
+      "hint": "rope",
+      "answer": [
+        "cuerda"
+      ]
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "This hold is very small",
+      "options": [
+        "Esta presa es muy pequeña",
+        "¿Me aseguras?",
+        "La vía empieza en el desplome",
+        "Necesito más magnesio"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "The route starts in the overhang",
+      "options": [
+        "La vía empieza en el desplome",
+        "¿Me aseguras?",
+        "Esta presa es muy pequeña",
+        "Necesito más magnesio"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "label": "Choose the translation",
+      "prompt": "I need more chalk",
+      "options": [
+        "Necesito más magnesio",
+        "¿Me aseguras?",
+        "Esta presa es muy pequeña",
+        "La vía empieza en el desplome"
+      ],
+      "answer": 0
+    }
+  ]
+}
