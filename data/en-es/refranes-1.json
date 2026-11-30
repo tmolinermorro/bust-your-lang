@@ -1,0 +1,11 @@
+{
+  "title": "Refranes 1",
+  "exercises": [
+    { "type": "choice", "prompt": "“A caballo regalado no le mires el diente”", "options": ["Don’t criticize a gift","Horses are valuable","Always check the teeth","Never accept gifts"], "answer": 0, "note": "Literal: to a gifted horse, don’t look at its tooth. English: don’t look a gift horse in the mouth." },
+    { "type": "choice", "prompt": "“Más vale pájaro en mano que ciento volando”", "options": ["A sure thing beats a bigger risk","Birds are hard to catch","Hands are for holding","Take every chance you get"], "answer": 0, "note": "Literal: better a bird in the hand than a hundred flying. English: a bird in the hand is worth two in the bush." },
+    { "type": "fill", "sentence": "Más vale pájaro en mano que ciento ___", "hint": "… than a hundred flying", "answer": ["volando"] },
+    { "type": "choice", "prompt": "“No hay mal que por bien no venga”", "options": ["Every cloud has a silver lining","Bad things never end","Good always comes first","Nothing is ever bad"], "answer": 0, "note": "Literal: there is no evil that doesn’t come for good." },
+    { "type": "fill", "sentence": "No hay mal que por bien no ___", "hint": "venir, present subjunctive (él)", "answer": ["venga"] },
+    { "type": "choice", "prompt": "“En boca cerrada no entran moscas”", "options": ["Silence keeps you out of trouble","Keep food covered","Flies love open mouths","Always speak up"], "answer": 0, "note": "Literal: flies don’t enter a closed mouth." }
+  ]
+}

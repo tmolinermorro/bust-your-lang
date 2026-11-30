@@ -1,0 +1,10 @@
+{
+  "title": "Refranes y ordsprog 1",
+  "exercises": [
+    { "type": "match", "pairs": [["Más vale tarde que nunca","Bedre sent end aldrig"],["No hay humo sin fuego","Der er ingen røg uden ild"],["El que madruga, Dios le ayuda","Morgenstund har guld i mund"],["Cuando el gato no está, los ratones bailan","Når katten er ude, danser musene på bordet"]], "note": "Dos idiomas, la misma sabiduría. Literal de «Morgenstund har guld i mund»: la hora de la mañana tiene oro en la boca." },
+    { "type": "fill", "sentence": "Bedre ___ end aldrig", "hint": "Más vale tarde que nunca", "answer": ["sent"] },
+    { "type": "choice", "prompt": "¿Cuál es el equivalente danés de «No hay mal que por bien no venga»?", "options": ["Der er ikke noget så skidt, at det ikke er godt for noget","Bedre sent end aldrig","Morgenstund har guld i mund","Når katten er ude, danser musene på bordet"], "answer": 0, "note": "Literal: no hay nada tan malo que no sea bueno para algo." },
+    { "type": "fill", "sentence": "Bedre en fugl i ___ end ti på taget", "hint": "Más vale pájaro en mano que ciento volando", "answer": ["hånden"], "note": "Literal: mejor un pájaro en la mano que diez en el tejado." },
+    { "type": "fill", "sentence": "Man skal ikke se en given hest i ___", "hint": "A caballo regalado no le mires el diente", "answer": ["munden"], "note": "Literal: no hay que mirar en la boca a un caballo regalado." }
+  ]
+}

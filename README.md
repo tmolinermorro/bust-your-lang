@@ -1,0 +1,47 @@
+# Bust Your Lang
+
+Static language-learning app. Host it on GitHub Pages (Settings > Pages > deploy from the main branch, root folder).
+
+To try it locally: `python3 -m http.server`, then open http://localhost:8000
+
+## Add material
+
+1. Create `data/<pair>/<lesson>.json` (for example `data/en-da/food-1.json`).
+2. List it in `data/index.json` under its pair. To add a new pair, add a new entry to `pairs`.
+
+## Exercise types
+
+- `match`: `{ "type": "match", "pairs": [["dog","hund"], ...] }`
+- `translate`: `{ "type": "translate", "prompt": "...", "answer": ["accepted answer", "another"] }`
+- `fill`: `{ "type": "fill", "sentence": "Jeg ___ en hund", "hint": "...", "answer": ["har"] }`
+- `choice`: `{ "type": "choice", "prompt": "...", "options": [...], "answer": 0 }` (index of the correct option)
+
+Any exercise can carry a `note`, shown after answering (good for literal translations of proverbs).
+
+## Add an exercise type
+
+Add one function to `types` in `app.js`. It receives the exercise, a container and a `finish(ok, answerText, note)` callback.
+
+## Interface language
+
+Each pair in `data/index.json` has a `"from"` field (`en` or `es`) that sets the interface language for that pair. Add another language by adding an entry to `STR` in `app.js`.
+
+## Game rules
+
+- 10 XP per correct answer, with a combo multiplier (x1.5 from the 4th correct in a row, up to x3). Lesson bonus: +20 XP, +10 more for a perfect lesson.
+- 3 lives per lesson. A wrong answer costs a life; at zero the lesson ends and the XP you earned is kept.
+- Stars per lesson: 3 = no mistakes, 2 = one mistake, 1 = more. Level, XP, daily streak and achievements are saved in the browser.
+- 2 or more stars unlock the music bonus.
+
+## Music bonus
+
+Edit `data/music.json`. Each pair has a list of items:
+
+- `{ "title": "...", "note": "...", "search": "dansk pop" }` opens a Spotify search.
+- `{ "title": "...", "note": "...", "spotify": "playlist/37i9dQZF1DXXXXXXXXXXXX" }` shows the Spotify player inside the app. Get the part after `open.spotify.com/` from a playlist's share link (without `?si=...`).
+
+## Visual styles
+
+- `index.html`: neutral style (original).
+- `loud/index.html`: loud style (fuchsia, yellow, cyan). It reuses `app.js` and `data/` through `<base href="../">`, so new material shows up in both. Progress and mode are shared, since both pages live on the same site.
+- Each page has a link at the bottom to switch to the other.

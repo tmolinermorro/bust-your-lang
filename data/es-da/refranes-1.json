@@ -1,0 +1,13 @@
+{
+  "title": "Refranes y ordsprog",
+  "exercises": [
+    { "type": "choice", "label": "Elige el dicho danés equivalente", "prompt": "«Más vale pájaro en mano que ciento volando»", "options": ["Bedre en fugl i hånden end ti på taget","Det er ikke guld alt, hvad der glimrer","Når katten er ude, danser musene på bordet","Der er ingen røg uden ild"], "answer": 0, "note": "Literal en danés: mejor un pájaro en la mano que diez en el tejado." },
+    { "type": "choice", "label": "Elige el dicho danés equivalente", "prompt": "«No es oro todo lo que reluce»", "options": ["Det er ikke guld alt, hvad der glimrer","Bedre en fugl i hånden end ti på taget","Når katten er ude, danser musene på bordet","Hvor der er vilje, er der vej"], "answer": 0, "note": "Literal: no es oro todo lo que brilla. Casi idéntico al español." },
+    { "type": "choice", "label": "Elige el dicho danés equivalente", "prompt": "«Cuando el gato no está, los ratones bailan»", "options": ["Når katten er ude, danser musene på bordet","Der er ingen røg uden ild","Bedre en fugl i hånden end ti på taget","Det er ikke guld alt, hvad der glimrer"], "answer": 0, "note": "Literal: cuando el gato está fuera, los ratones bailan sobre la mesa." },
+    { "type": "choice", "label": "Elige el dicho danés equivalente", "prompt": "«No hay humo sin fuego»", "options": ["Der er ingen røg uden ild","Hvor der er vilje, er der vej","Det er ikke guld alt, hvad der glimrer","Når katten er ude, danser musene på bordet"], "answer": 0 },
+    { "type": "choice", "label": "Elige el dicho danés equivalente", "prompt": "«Querer es poder»", "options": ["Hvor der er vilje, er der vej","Bedre en fugl i hånden end ti på taget","Når katten er ude, danser musene på bordet","Der er ingen røg uden ild"], "answer": 0, "note": "Literal: donde hay voluntad, hay camino." },
+    { "type": "fill", "sentence": "Bedre en fugl i hånden end ti på ___", "hint": "… que diez en el tejado", "answer": ["taget"], "note": "taget = el tejado." },
+    { "type": "fill", "sentence": "Der er ingen røg uden ___", "hint": "No hay humo sin …", "answer": ["ild"], "note": "ild = fuego." },
+    { "type": "fill", "sentence": "Hvor der er vilje, er der ___", "hint": "Donde hay voluntad, hay …", "answer": ["vej"], "note": "vej = camino." }
+  ]
+}

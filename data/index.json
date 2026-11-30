@@ -1,0 +1,65 @@
+{
+  "pairs": [
+    {
+      "id": "es-da",
+      "label": "Español → Dansk",
+      "lessons": [
+        {
+          "file": "es-da/basics-1.json",
+          "title": "Basics 1",
+          "kind": "Vocabulary"
+        },
+        {
+          "file": "es-da/greetings-numbers-1.json",
+          "title": "Saludos y números",
+          "kind": "Vocabulary"
+        },
+        {
+          "file": "es-da/refranes-1.json",
+          "title": "Refranes y ordsprog",
+          "kind": "Proverbs"
+        },
+        {
+          "file": "es-da/ordsprog-1.json",
+          "title": "Refranes y ordsprog 2",
+          "kind": "Proverbs"
+        }
+      ],
+      "from": "es"
+    },
+    {
+      "id": "en-da",
+      "label": "English → Dansk",
+      "lessons": [
+        {
+          "file": "en-da/basics-1.json",
+          "title": "Basics 1",
+          "kind": "Vocabulary"
+        },
+        {
+          "file": "en-da/ordsprog-1.json",
+          "title": "Ordsprog 1",
+          "kind": "Proverbs"
+        }
+      ],
+      "from": "en"
+    },
+    {
+      "id": "en-es",
+      "label": "English → Español",
+      "lessons": [
+        {
+          "file": "en-es/basics-1.json",
+          "title": "Basics 1",
+          "kind": "Vocabulary"
+        },
+        {
+          "file": "en-es/refranes-1.json",
+          "title": "Refranes 1",
+          "kind": "Proverbs"
+        }
+      ],
+      "from": "en"
+    }
+  ]
+}

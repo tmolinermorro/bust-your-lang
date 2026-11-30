@@ -1,0 +1,10 @@
+{
+  "title": "Ordsprog 1",
+  "exercises": [
+    { "type": "choice", "prompt": "“Morgenstund har guld i mund”", "options": ["The early bird gets the worm","Gold is found in the mouth","Mornings are for talking","Wake up late to get rich"], "answer": 0, "note": "Literal: the morning hour has gold in its mouth." },
+    { "type": "choice", "prompt": "“Det er ikke guld alt, hvad der glimrer”", "options": ["All that glitters is not gold","Gold always shines","Shiny things are cheap","Never touch gold"], "answer": 0, "note": "Literal: it’s not all gold that glitters. Same saying as in English." },
+    { "type": "fill", "sentence": "Hvor der er vilje, er der ___", "hint": "Where there’s a will, there’s a …", "answer": ["vej"], "note": "Literal: where there is will, there is a way." },
+    { "type": "choice", "prompt": "“Når katten er ude, danser musene på bordet”", "options": ["When the cat’s away, the mice will play","Cats and mice are friends","Never leave food out","Mice are afraid of tables"], "answer": 0, "note": "Literal: when the cat is out, the mice dance on the table." },
+    { "type": "fill", "sentence": "Der er ingen røg uden ___", "hint": "There is no smoke without …", "answer": ["ild"], "note": "Same idea as English: no smoke without fire." }
+  ]
+}
