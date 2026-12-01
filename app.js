@@ -58,6 +58,36 @@ STR.da = {
   rpgHit: 'Træf!', rpgMiss: 'Forbi! Du tager et slag.', rpgTrance: 'TRANCE! Dit næste slag giver tredobbelt skade og heler dig.',
   rpgAppears: '{n} dukker op!', rpgVictory: 'Sejr!', rpgDefeat: 'Besejret', rpgDefeatSub: 'Du beholder din EXP. Hvil dig og prøv igen.', rank: 'Rang'
 };
+Object.assign(STR.en, {
+  fbBtn: 'Feedback', fbTitle: 'Send feedback', fbSub: 'Opens a ticket in the app’s GitHub repository.',
+  fbType: 'Type', fb_idea: 'Idea', fb_bug: 'Bug', fb_comment: 'Comment',
+  fbSummary: 'Title', fbSummaryPh: 'One line: what is it about?', fbDesc: 'Details',
+  fbDescPh_idea: 'What would you like the app to do?', fbDescPh_bug: 'What happened, and what did you expect?', fbDescPh_comment: 'Tell us anything.',
+  fbCtx: 'Include where I am in the app and my browser (helps with bugs)',
+  fbSend: 'Open ticket on GitHub', fbCopy: 'Copy text', fbCopied: 'Copied. Paste it wherever you like.', fbCancel: 'Cancel',
+  fbNeedTitle: 'Write a title first.', fbNote: 'You need a free GitHub account to send it. No account? Copy the text and send it by message or email.',
+  fbOpened: 'GitHub opened in a new tab. Review it there and press “Create”.'
+});
+Object.assign(STR.es, {
+  fbBtn: 'Comentarios', fbTitle: 'Enviar comentarios', fbSub: 'Abre un ticket en el repositorio de GitHub de la app.',
+  fbType: 'Tipo', fb_idea: 'Idea', fb_bug: 'Error', fb_comment: 'Comentario',
+  fbSummary: 'Título', fbSummaryPh: 'Una línea: ¿de qué se trata?', fbDesc: 'Detalles',
+  fbDescPh_idea: '¿Qué te gustaría que hiciera la app?', fbDescPh_bug: '¿Qué ha pasado y qué esperabas?', fbDescPh_comment: 'Cuéntanos lo que quieras.',
+  fbCtx: 'Incluir dónde estoy en la app y mi navegador (ayuda con los errores)',
+  fbSend: 'Abrir ticket en GitHub', fbCopy: 'Copiar texto', fbCopied: 'Copiado. Pégalo donde quieras.', fbCancel: 'Cancelar',
+  fbNeedTitle: 'Escribe primero un título.', fbNote: 'Para enviarlo necesitas una cuenta gratuita de GitHub. ¿No tienes? Copia el texto y mándalo por mensaje o correo.',
+  fbOpened: 'GitHub se ha abierto en otra pestaña. Revísalo allí y pulsa «Create».'
+});
+Object.assign(STR.da, {
+  fbBtn: 'Feedback', fbTitle: 'Send feedback', fbSub: 'Opretter en sag i appens GitHub-repository.',
+  fbType: 'Type', fb_idea: 'Idé', fb_bug: 'Fejl', fb_comment: 'Kommentar',
+  fbSummary: 'Titel', fbSummaryPh: 'Én linje: hvad handler det om?', fbDesc: 'Detaljer',
+  fbDescPh_idea: 'Hvad vil du gerne have, at appen kan?', fbDescPh_bug: 'Hvad skete der, og hvad forventede du?', fbDescPh_comment: 'Fortæl os hvad som helst.',
+  fbCtx: 'Medtag hvor jeg er i appen og min browser (hjælper med fejl)',
+  fbSend: 'Opret sag på GitHub', fbCopy: 'Kopiér tekst', fbCopied: 'Kopieret. Indsæt det, hvor du vil.', fbCancel: 'Annuller',
+  fbNeedTitle: 'Skriv en titel først.', fbNote: 'Du skal bruge en gratis GitHub-konto for at sende den. Ingen konto? Kopiér teksten og send den som besked eller e-mail.',
+  fbOpened: 'GitHub er åbnet i en ny fane. Gennemse det der, og tryk på “Create”.'
+});
 let L = 'en';
 const t = k => (STR[L] || STR.en)[k];
 
@@ -71,7 +101,7 @@ const el = (tag, attrs = {}, ...kids) => {
   n.append(...kids.flat().map(k => (k instanceof Node ? k : document.createTextNode(k))));
   return n;
 };
-const show = (...nodes) => { const on = store.get().mode === 'rpg'; document.body.classList.toggle('rpg', on); document.documentElement.classList.toggle('rpg', on); root.replaceChildren(...nodes); window.scrollTo(0, 0); };
+const show = (...nodes) => { const on = store.get().mode === 'rpg'; document.body.classList.toggle('rpg', on); document.documentElement.classList.toggle('rpg', on); root.replaceChildren(...nodes); syncFeedback(); window.scrollTo(0, 0); };
 const shuffle = a => [...a].sort(() => Math.random() - 0.5);
 const norm = s => s.normalize('NFC').toLowerCase().replace(/[.,!?;:¿¡"“”«»’']/g, '').replace(/\s+/g, ' ').trim();
 
@@ -168,7 +198,7 @@ let INDEX;
 const fail = () => show(el('p', {}, 'Could not load the lesson data. If you opened index.html straight from disk, run a local server (python3 -m http.server) or use GitHub Pages.'));
 
 function modeScreen() {
-  L = 'en';
+  L = 'en'; CTX = { view: 'mode' };
   const choose = m => { const d = store.get(); d.mode = m; store.set(d); home(); };
   show(
     el('h1', {}, 'Bust Your Lang'),
@@ -181,7 +211,7 @@ function modeScreen() {
 }
 
 async function home() {
-  L = 'en';
+  L = 'en'; CTX = { view: 'home' };
   const d = store.get();
   if (!d.mode) return modeScreen();
   try {
@@ -197,7 +227,7 @@ async function home() {
 }
 
 function lessons(pair) {
-  L = pair.from || 'en';
+  L = pair.from || 'en'; CTX = { view: 'lessons', pair: pair.id };
   const d = store.get(), done = d.stars;
   show(
     el('button', { class: 'back', onclick: () => home() }, t('back')),
@@ -341,6 +371,8 @@ function run(pair, meta, lesson) {
   const next = () => {
     if (i >= list.length) return end();
     const ex = list[i], box = el('div'), fb = el('div');
+    CTX = { view: 'exercise', pair: pair.id, lesson: meta.file, ex: (i + 1) + '/' + list.length, type: ex.type,
+            prompt: ex.type === 'fill' ? ex.sentence : ex.type === 'match' ? ex.pairs.map(p => p.join('=')).join(', ') : ex.prompt };
     const q = el('div', { class: 'q' + (rpg ? ' win' : '') },
       el('small', {}, t(ex.type) || ex.type),
       el('p', {}, ex.type === 'fill' ? ex.sentence : (ex.prompt || '')),
@@ -405,6 +437,88 @@ function run(pair, meta, lesson) {
   next();
 }
 
+/* ---------- feedback: users open tickets (idea, bug, comment) as GitHub issues ---------- */
+// The app is static, so tickets go to the repo's Issues page, prefilled. Change REPO if the repo moves.
+
+const REPO = 'tmolinermorro/bust-your-lang';
+const FB_TYPES = ['idea', 'bug', 'comment'];
+let CTX = {}, fbOpenBtn = null;
+
+function ticketText(kind, title, desc, withCtx) {
+  const label = STR.en['fb_' + kind];
+  const body = ['**Type:** ' + label, '', desc.trim() || '_(no details)_'];
+  if (withCtx) {
+    const d = store.get();
+    body.push('', '---', '<details><summary>Context</summary>', '',
+      ...Object.entries({
+        Page: location.pathname.includes('/loud') ? 'loud' : 'neutral',
+        Mode: d.mode || '-', Interface: L, ...CTX,
+        Level: lvl(d.xp) + ' (' + d.xp + ' XP)',
+        Screen: innerWidth + 'x' + innerHeight, Browser: navigator.userAgent, Date: new Date().toISOString()
+      }).map(([k, v]) => '- **' + k + ':** ' + String(v).replace(/\s+/g, ' ').slice(0, 300)),
+      '', '</details>');
+  }
+  return { title: '[' + label + '] ' + title.trim(), body: body.join('\n') };
+}
+
+function openFeedback() {
+  let kind = 'idea';
+  const status = el('p', { class: 'fbk-status', role: 'status' });
+  const title = el('input', { type: 'text', maxlength: '120', placeholder: t('fbSummaryPh'), id: 'fbk-title' });
+  const desc = el('textarea', { rows: '5', id: 'fbk-desc', placeholder: t('fbDescPh_idea') });
+  const ctx = el('input', { type: 'checkbox', id: 'fbk-ctx' }); ctx.checked = true;
+  const chips = FB_TYPES.map(k => el('button', { type: 'button', 'aria-pressed': String(k === kind), class: k === kind ? 'sel' : '',
+    onclick: () => {
+      kind = k;
+      chips.forEach((c, j) => { const on = FB_TYPES[j] === k; c.classList.toggle('sel', on); c.setAttribute('aria-pressed', String(on)); });
+      desc.placeholder = t('fbDescPh_' + k);
+    } }, t('fb_' + k)));
+  const ready = () => {
+    if (title.value.trim()) return ticketText(kind, title.value, desc.value, ctx.checked);
+    status.textContent = t('fbNeedTitle'); title.focus(); return null;
+  };
+  const send = () => {
+    const tk = ready(); if (!tk) return;
+    const url = 'https://github.com/' + REPO + '/issues/new?' + new URLSearchParams({ title: tk.title, body: tk.body });
+    window.open(url, '_blank', 'noopener');
+    status.textContent = t('fbOpened');
+  };
+  const copy = async () => {
+    const tk = ready(); if (!tk) return;
+    const text = tk.title + '\n\n' + tk.body;
+    try { await navigator.clipboard.writeText(text); }
+    catch { const a = el('textarea'); a.value = text; dlg.append(a); a.select(); document.execCommand('copy'); a.remove(); }
+    status.textContent = t('fbCopied');
+  };
+  const dlg = el('dialog', { class: 'fbk', 'aria-labelledby': 'fbk-h' },
+    el('form', { method: 'dialog', onsubmit: e => { e.preventDefault(); send(); } },
+      el('h2', { id: 'fbk-h' }, t('fbTitle')),
+      el('p', { class: 'sub' }, t('fbSub')),
+      el('p', { class: 'fbk-label' }, t('fbType')),
+      el('div', { class: 'fbk-types', role: 'group', 'aria-label': t('fbType') }, chips),
+      el('label', { for: 'fbk-title', class: 'fbk-label' }, t('fbSummary')), title,
+      el('label', { for: 'fbk-desc', class: 'fbk-label' }, t('fbDesc')), desc,
+      el('label', { class: 'fbk-check' }, ctx, ' ', t('fbCtx')),
+      status,
+      el('div', { class: 'list' },
+        el('button', { class: 'primary', type: 'submit' }, t('fbSend')),
+        el('button', { type: 'button', onclick: copy }, t('fbCopy')),
+        el('button', { type: 'button', onclick: () => dlg.close() }, t('fbCancel'))),
+      el('p', { class: 'fbk-note' }, t('fbNote'))));
+  dlg.addEventListener('close', () => { dlg.remove(); fbOpenBtn?.focus(); });
+  document.body.append(dlg);
+  dlg.showModal();
+  title.focus();
+}
+
+function syncFeedback() {
+  if (!fbOpenBtn) {
+    fbOpenBtn = el('button', { type: 'button', class: 'fbk-open', onclick: openFeedback });
+    document.body.append(fbOpenBtn);
+  }
+  fbOpenBtn.textContent = t('fbBtn');
+}
+
 /* ---------- music bonus: data/music.json, embeds Spotify when an id is given, else a search link ---------- */
 
 let MUSIC, pick = {};
@@ -413,6 +527,7 @@ async function bonus(pair, meta) {
   const items = MUSIC[pair.id] || [];
   const n = pick[pair.id] = ((pick[pair.id] ?? -1) + 1) % Math.max(items.length, 1);
   const it = items[n];
+  CTX = { view: 'music bonus', pair: pair.id, lesson: meta.file };
   const ok = /^(playlist|track|album|artist)\/[A-Za-z0-9]+$/;
   show(
     el('button', { class: 'back', onclick: () => lessons(pair) }, t('back')),

@@ -53,3 +53,11 @@ Each pair in `data/index.json` has a `from` field (`en`, `es` or `da`) that sets
 ## Adventure mode (RPG)
 
 Each lesson is a battle against an original monster (named and drawn per lesson, in the interface language). A correct answer hits the monster; a wrong one costs HP (3 mistakes and you are defeated). Hints cost MP (3 per battle). The Trance gauge fills with correct answers and with damage taken; when full, the next correct answer deals triple damage and heals you. Victory gives EXP, coins and a rank (S, A or B). The look lives in `rpg.css` and applies on both the neutral and the loud page.
+
+## Feedback tickets
+
+Every screen has a **Feedback** button (bottom right). Users pick a type (idea, bug or comment), write a title and details, and press **Open ticket on GitHub**. That opens a prefilled issue in this repository (`[Idea] …`, `[Bug] …`, `[Comment] …`); they review it and press *Create*. Sending needs a free GitHub account; without one, **Copy text** puts the ticket on the clipboard to send any other way.
+
+By default the ticket includes where the user was (mode, pair, lesson, exercise number and prompt), the page style, screen size and browser. Users can untick that.
+
+Tickets appear under the repository's **Issues** tab. The target repository is `REPO` near the feedback section of `app.js`; the look is in `feedback.css`.
