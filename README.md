@@ -56,8 +56,14 @@ Each lesson is a battle against an original monster (named and drawn per lesson,
 
 ## Feedback tickets
 
-Every screen has a **Feedback** button (bottom right). Users pick a type (idea, bug or comment), write a title and details, and press **Open ticket on GitHub**. That opens a prefilled issue in this repository (`[Idea] …`, `[Bug] …`, `[Comment] …`); they review it and press *Create*. Sending needs a free GitHub account; without one, **Copy text** puts the ticket on the clipboard to send any other way.
+Every screen has a **Feedback** button (bottom right). Users pick a type (idea, bug or comment), write a title and details, optionally leave their email for a reply, and press **Send ticket**. The ticket is emailed straight to the owner with the subject `[BYL] <Type>: <title>` (for example `[BYL] Bug: The word is not accepted`). No account is needed. If sending fails, **Copy text** puts the ticket on the clipboard to send any other way.
 
 By default the ticket includes where the user was (mode, pair, lesson, exercise number and prompt), the page style, screen size and browser. Users can untick that.
 
-Tickets appear under the repository's **Issues** tab. The target repository is `REPO` near the feedback section of `app.js`; the look is in `feedback.css`.
+Delivery uses [FormSubmit](https://formsubmit.co), a free form-to-email relay with no signup:
+
+1. The first ticket ever sent triggers an **Activate form** email to the inbox. Click it once; tickets are delivered from then on (that first one is not).
+2. After activating, FormSubmit offers a random alias for the address. Put it in `FB_TO` in `app.js` to keep the address out of the public code.
+3. If a user leaves their email, pressing *Reply* in your mail answers them directly.
+
+The look is in `feedback.css`.
