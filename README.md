@@ -67,3 +67,7 @@ Delivery uses [FormSubmit](https://formsubmit.co), a free form-to-email relay wi
 3. If a user leaves their email, pressing *Reply* in your mail answers them directly.
 
 The look is in `feedback.css`.
+
+## Security
+
+Both pages carry a Content Security Policy (`<meta http-equiv="Content-Security-Policy">`). The browser only runs scripts and styles from this site, may send data only to this site and to `formsubmit.co` (feedback tickets), and may embed frames only from `open.spotify.com` (music bonus). Everything else, including inline scripts and inline style attributes, is blocked. That is why the page styles live in `base.css` and `loud.css`, and why `el()` in `app.js` applies `style` through the CSSOM. If you add another external service, allow its domain in the CSP of both `index.html` and `loud/index.html`.
