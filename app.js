@@ -58,39 +58,6 @@ STR.da = {
   rpgHit: 'Træf!', rpgMiss: 'Forbi! Du tager et slag.', rpgTrance: 'TRANCE! Dit næste slag giver tredobbelt skade og heler dig.',
   rpgAppears: '{n} dukker op!', rpgVictory: 'Sejr!', rpgDefeat: 'Besejret', rpgDefeatSub: 'Du beholder din EXP. Hvil dig og prøv igen.', rank: 'Rang'
 };
-Object.assign(STR.en, {
-  fbBtn: 'Feedback', fbTitle: 'Send feedback', fbSub: 'Your ticket goes straight to the app’s team.',
-  fbType: 'Type', fb_idea: 'Idea', fb_bug: 'Bug', fb_comment: 'Comment',
-  fbSummary: 'Title', fbSummaryPh: 'One line: what is it about?', fbDesc: 'Details',
-  fbDescPh_idea: 'What would you like the app to do?', fbDescPh_bug: 'What happened, and what did you expect?', fbDescPh_comment: 'Tell us anything.',
-  fbCtx: 'Include where I am in the app and my browser (helps with bugs)',
-  fbSend: 'Send ticket', fbCopy: 'Copy text', fbCopied: 'Copied. Paste it wherever you like.', fbCancel: 'Cancel',
-  fbNeedTitle: 'Write a title first.', fbEmail: 'Your email (optional)', fbEmailPh: 'Only if you would like a reply',
-  fbSending: 'Sending…', fbThanks: 'Thanks! Your ticket was sent.', fbClose: 'Close',
-  fbFail: 'It could not be sent right now. Try again later, or copy the text and send it another way.'
-});
-Object.assign(STR.es, {
-  fbBtn: 'Comentarios', fbTitle: 'Enviar comentarios', fbSub: 'Tu ticket llega directamente al equipo de la app.',
-  fbType: 'Tipo', fb_idea: 'Idea', fb_bug: 'Error', fb_comment: 'Comentario',
-  fbSummary: 'Título', fbSummaryPh: 'Una línea: ¿de qué se trata?', fbDesc: 'Detalles',
-  fbDescPh_idea: '¿Qué te gustaría que hiciera la app?', fbDescPh_bug: '¿Qué ha pasado y qué esperabas?', fbDescPh_comment: 'Cuéntanos lo que quieras.',
-  fbCtx: 'Incluir dónde estoy en la app y mi navegador (ayuda con los errores)',
-  fbSend: 'Enviar ticket', fbCopy: 'Copiar texto', fbCopied: 'Copiado. Pégalo donde quieras.', fbCancel: 'Cancelar',
-  fbNeedTitle: 'Escribe primero un título.', fbEmail: 'Tu correo (opcional)', fbEmailPh: 'Solo si quieres respuesta',
-  fbSending: 'Enviando…', fbThanks: '¡Gracias! Tu ticket se ha enviado.', fbClose: 'Cerrar',
-  fbFail: 'No se ha podido enviar ahora. Inténtalo más tarde, o copia el texto y mándalo de otra forma.'
-});
-Object.assign(STR.da, {
-  fbBtn: 'Feedback', fbTitle: 'Send feedback', fbSub: 'Din sag går direkte til appens team.',
-  fbType: 'Type', fb_idea: 'Idé', fb_bug: 'Fejl', fb_comment: 'Kommentar',
-  fbSummary: 'Titel', fbSummaryPh: 'Én linje: hvad handler det om?', fbDesc: 'Detaljer',
-  fbDescPh_idea: 'Hvad vil du gerne have, at appen kan?', fbDescPh_bug: 'Hvad skete der, og hvad forventede du?', fbDescPh_comment: 'Fortæl os hvad som helst.',
-  fbCtx: 'Medtag hvor jeg er i appen og min browser (hjælper med fejl)',
-  fbSend: 'Send sag', fbCopy: 'Kopiér tekst', fbCopied: 'Kopieret. Indsæt det, hvor du vil.', fbCancel: 'Annuller',
-  fbNeedTitle: 'Skriv en titel først.', fbEmail: 'Din e-mail (valgfri)', fbEmailPh: 'Kun hvis du ønsker et svar',
-  fbSending: 'Sender…', fbThanks: 'Tak! Din sag er sendt.', fbClose: 'Luk',
-  fbFail: 'Den kunne ikke sendes lige nu. Prøv igen senere, eller kopiér teksten og send den på en anden måde.'
-});
 let L = 'en';
 const t = k => (STR[L] || STR.en)[k];
 
@@ -105,7 +72,7 @@ const el = (tag, attrs = {}, ...kids) => {
   n.append(...kids.flat().map(k => (k instanceof Node ? k : document.createTextNode(k))));
   return n;
 };
-const show = (...nodes) => { const on = store.get().mode === 'rpg'; document.body.classList.toggle('rpg', on); document.documentElement.classList.toggle('rpg', on); root.replaceChildren(...nodes); syncFeedback(); window.scrollTo(0, 0); };
+const show = (...nodes) => { const on = store.get().mode === 'rpg'; document.body.classList.toggle('rpg', on); document.documentElement.classList.toggle('rpg', on); root.replaceChildren(...nodes); window.scrollTo(0, 0); };
 const shuffle = a => [...a].sort(() => Math.random() - 0.5);
 const norm = s => s.normalize('NFC').toLowerCase().replace(/[.,!?;:¿¡"“”«»’']/g, '').replace(/\s+/g, ' ').trim();
 
@@ -202,7 +169,7 @@ let INDEX;
 const fail = () => show(el('p', {}, 'Could not load the lesson data. If you opened index.html straight from disk, run a local server (python3 -m http.server) or use GitHub Pages.'));
 
 function modeScreen() {
-  L = 'en'; CTX = { view: 'mode' };
+  L = 'en';
   const choose = m => { const d = store.get(); d.mode = m; store.set(d); home(); };
   show(
     el('h1', {}, 'Bust Your Lang'),
@@ -215,7 +182,7 @@ function modeScreen() {
 }
 
 async function home() {
-  L = 'en'; CTX = { view: 'home' };
+  L = 'en';
   const d = store.get();
   if (!d.mode) return modeScreen();
   try {
@@ -231,7 +198,7 @@ async function home() {
 }
 
 function lessons(pair) {
-  L = pair.from || 'en'; CTX = { view: 'lessons', pair: pair.id };
+  L = pair.from || 'en';
   const d = store.get(), done = d.stars;
   show(
     el('button', { class: 'back', onclick: () => home() }, t('back')),
@@ -375,8 +342,6 @@ function run(pair, meta, lesson) {
   const next = () => {
     if (i >= list.length) return end();
     const ex = list[i], box = el('div'), fb = el('div');
-    CTX = { view: 'exercise', pair: pair.id, lesson: meta.file, exercise: (i + 1) + '/' + list.length, 'exercise type': ex.type,
-            prompt: ex.type === 'fill' ? ex.sentence : ex.type === 'match' ? ex.pairs.map(p => p.join('=')).join(', ') : ex.prompt };
     const q = el('div', { class: 'q' + (rpg ? ' win' : '') },
       el('small', {}, t(ex.type) || ex.type),
       el('p', {}, ex.type === 'fill' ? ex.sentence : (ex.prompt || '')),
@@ -441,113 +406,6 @@ function run(pair, meta, lesson) {
   next();
 }
 
-/* ---------- feedback: users send tickets (idea, bug, comment) straight to the owner's inbox ---------- */
-// The app is static, so tickets go through FormSubmit (formsubmit.co), a free form-to-email relay with no signup.
-// The very first ticket triggers a one-time "Activate form" email to the inbox; tickets arrive once that link is clicked.
-// After activating, FormSubmit gives a random alias: put it in FB_TO instead of the address to keep the address out of the code.
-// Subject format: "[BYL] <Type>: <title>".
-
-const FB_TO = ''; // address removed from the repository
-const FB_URL = 'https://formsubmit.co/ajax/' + FB_TO;
-const FB_TYPES = ['idea', 'bug', 'comment'];
-let CTX = {}, fbOpenBtn = null;
-
-function ticketContext() {
-  const d = store.get();
-  const cap = k => k[0].toUpperCase() + k.slice(1);
-  return Object.fromEntries(Object.entries({
-    page: location.pathname.includes('/loud') ? 'loud' : 'neutral',
-    mode: d.mode || '-', interface: L, ...CTX,
-    level: lvl(d.xp) + ' (' + d.xp + ' XP)',
-    screen: innerWidth + 'x' + innerHeight, browser: navigator.userAgent, sent: new Date().toISOString()
-  }).map(([k, v]) => [cap(k), String(v).replace(/\s+/g, ' ').slice(0, 300)]));
-}
-
-function ticket(kind, title, desc, email, withCtx) {
-  const type = STR.en['fb_' + kind];
-  const fields = { Type: type, Title: title.trim(), Details: desc.trim() || '(no details)' };
-  if (email.trim()) fields['Reply to'] = email.trim();
-  const ctx = withCtx ? ticketContext() : {};
-  const subject = '[BYL] ' + type + ': ' + title.trim();
-  const text = [subject, '', ...Object.entries({ ...fields, ...ctx }).map(([k, v]) => k + ': ' + v)].join('\n');
-  return { subject, fields, ctx, email: email.trim(), text };
-}
-
-function openFeedback() {
-  let kind = 'idea';
-  const status = el('p', { class: 'fbk-status', role: 'status' });
-  const title = el('input', { type: 'text', maxlength: '120', placeholder: t('fbSummaryPh'), id: 'fbk-title' });
-  const desc = el('textarea', { rows: '5', id: 'fbk-desc', placeholder: t('fbDescPh_idea') });
-  const email = el('input', { type: 'email', id: 'fbk-email', autocomplete: 'email', placeholder: t('fbEmailPh') });
-  const honey = el('input', { type: 'text', name: '_honey', tabindex: '-1', autocomplete: 'off', class: 'fbk-honey', 'aria-hidden': 'true' });
-  const ctx = el('input', { type: 'checkbox', id: 'fbk-ctx' }); ctx.checked = true;
-  const chips = FB_TYPES.map(k => el('button', { type: 'button', 'aria-pressed': String(k === kind), class: k === kind ? 'sel' : '',
-    onclick: () => {
-      kind = k;
-      chips.forEach((c, j) => { const on = FB_TYPES[j] === k; c.classList.toggle('sel', on); c.setAttribute('aria-pressed', String(on)); });
-      desc.placeholder = t('fbDescPh_' + k);
-    } }, t('fb_' + k)));
-  const ready = () => {
-    if (!title.value.trim()) { status.textContent = t('fbNeedTitle'); title.focus(); return null; }
-    if (email.value.trim() && !email.checkValidity()) { email.reportValidity(); return null; }
-    return ticket(kind, title.value, desc.value, email.value, ctx.checked);
-  };
-  const sendBtn = el('button', { class: 'primary', type: 'submit' }, t('fbSend'));
-  const send = async () => {
-    const tk = ready(); if (!tk) return;
-    if (honey.value) return dlg.close();
-    sendBtn.disabled = true; status.textContent = t('fbSending');
-    try {
-      const payload = { _subject: tk.subject, _template: 'table', _captcha: 'false', ...tk.fields, ...tk.ctx };
-      if (tk.email) payload._replyto = tk.email;
-      const r = await fetch(FB_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload) });
-      const res = await r.json().catch(() => ({}));
-      if (!r.ok || String(res.success) !== 'true') throw new Error(res.message || 'HTTP ' + r.status);
-      form.replaceChildren(
-        el('h2', { id: 'fbk-h' }, t('fbThanks')),
-        el('p', { class: 'sub' }, tk.subject),
-        el('button', { class: 'primary', type: 'button', onclick: () => dlg.close() }, t('fbClose')));
-      form.querySelector('button').focus();
-    } catch (e) {
-      console.warn('Feedback not sent:', e.message);
-      status.textContent = t('fbFail'); sendBtn.disabled = false;
-    }
-  };
-  const copy = async () => {
-    const tk = ready(); if (!tk) return;
-    try { await navigator.clipboard.writeText(tk.text); }
-    catch { const a = el('textarea'); a.value = tk.text; dlg.append(a); a.select(); document.execCommand('copy'); a.remove(); }
-    status.textContent = t('fbCopied');
-  };
-  const form = el('form', { method: 'dialog', onsubmit: e => { e.preventDefault(); send(); } },
-    el('h2', { id: 'fbk-h' }, t('fbTitle')),
-    el('p', { class: 'sub' }, t('fbSub')),
-    el('p', { class: 'fbk-label' }, t('fbType')),
-    el('div', { class: 'fbk-types', role: 'group', 'aria-label': t('fbType') }, chips),
-    el('label', { for: 'fbk-title', class: 'fbk-label' }, t('fbSummary')), title,
-    el('label', { for: 'fbk-desc', class: 'fbk-label' }, t('fbDesc')), desc,
-    el('label', { for: 'fbk-email', class: 'fbk-label' }, t('fbEmail')), email, honey,
-    el('label', { class: 'fbk-check' }, ctx, ' ', t('fbCtx')),
-    status,
-    el('div', { class: 'list' },
-      sendBtn,
-      el('button', { type: 'button', onclick: copy }, t('fbCopy')),
-      el('button', { type: 'button', onclick: () => dlg.close() }, t('fbCancel'))));
-  const dlg = el('dialog', { class: 'fbk', 'aria-labelledby': 'fbk-h' }, form);
-  dlg.addEventListener('close', () => { dlg.remove(); fbOpenBtn?.focus(); });
-  document.body.append(dlg);
-  dlg.showModal();
-  title.focus();
-}
-
-function syncFeedback() {
-  if (!fbOpenBtn) {
-    fbOpenBtn = el('button', { type: 'button', class: 'fbk-open', onclick: openFeedback });
-    document.body.append(fbOpenBtn);
-  }
-  fbOpenBtn.textContent = t('fbBtn');
-}
-
 /* ---------- music bonus: data/music.json, embeds Spotify when an id is given, else a search link ---------- */
 
 let MUSIC, pick = {};
@@ -556,7 +414,6 @@ async function bonus(pair, meta) {
   const items = MUSIC[pair.id] || [];
   const n = pick[pair.id] = ((pick[pair.id] ?? -1) + 1) % Math.max(items.length, 1);
   const it = items[n];
-  CTX = { view: 'music bonus', pair: pair.id, lesson: meta.file };
   const ok = /^(playlist|track|album|artist)\/[A-Za-z0-9]+$/;
   show(
     el('button', { class: 'back', onclick: () => lessons(pair) }, t('back')),

@@ -54,20 +54,6 @@ Each pair in `data/index.json` has a `from` field (`en`, `es` or `da`) that sets
 
 Each lesson is a battle against an original monster (named and drawn per lesson, in the interface language). A correct answer hits the monster; a wrong one costs HP (3 mistakes and you are defeated). Hints cost MP (3 per battle). The Trance gauge fills with correct answers and with damage taken; when full, the next correct answer deals triple damage and heals you. Victory gives EXP, coins and a rank (S, A or B). The look lives in `rpg.css` and applies on both the neutral and the loud page.
 
-## Feedback tickets
-
-Every screen has a **Feedback** button (bottom right). Users pick a type (idea, bug or comment), write a title and details, optionally leave their email for a reply, and press **Send ticket**. The ticket is emailed straight to the owner with the subject `[BYL] <Type>: <title>` (for example `[BYL] Bug: The word is not accepted`). No account is needed. If sending fails, **Copy text** puts the ticket on the clipboard to send any other way.
-
-By default the ticket includes where the user was (mode, pair, lesson, exercise number and prompt), the page style, screen size and browser. Users can untick that.
-
-Delivery uses [FormSubmit](https://formsubmit.co), a free form-to-email relay with no signup:
-
-1. The first ticket ever sent triggers an **Activate form** email to the inbox. Click it once; tickets are delivered from then on (that first one is not).
-2. After activating, FormSubmit offers a random alias for the address. Put it in `FB_TO` in `app.js` to keep the address out of the public code.
-3. If a user leaves their email, pressing *Reply* in your mail answers them directly.
-
-The look is in `feedback.css`.
-
 ## Security
 
-Both pages carry a Content Security Policy (`<meta http-equiv="Content-Security-Policy">`). The browser only runs scripts and styles from this site, may send data only to this site and to `formsubmit.co` (feedback tickets), and may embed frames only from `open.spotify.com` (music bonus). Everything else, including inline scripts and inline style attributes, is blocked. That is why the page styles live in `base.css` and `loud.css`, and why `el()` in `app.js` applies `style` through the CSSOM. If you add another external service, allow its domain in the CSP of both `index.html` and `loud/index.html`.
+Both pages carry a Content Security Policy (`<meta http-equiv="Content-Security-Policy">`). The browser only runs scripts and styles from this site, may fetch data only from this site, and may embed frames only from `open.spotify.com` (music bonus). Everything else, including inline scripts and inline style attributes, is blocked. That is why the page styles live in `base.css` and `loud.css`, and why `el()` in `app.js` applies `style` through the CSSOM. If you add another external service, allow its domain in the CSP of both `index.html` and `loud/index.html`.
