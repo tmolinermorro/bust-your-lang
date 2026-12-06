@@ -33,6 +33,7 @@ const CS = {
     srs_t: 'Gestor de repaso', srs_s: 'Cada acierto sube la palabra un nivel y la aleja en el tiempo. Cada fallo la baja uno y la trae de vuelta enseguida.',
     lv: ['', 'Nueva', 'Reconocida', 'Aprendiendo', 'Consolidando', 'Casi dominada', 'Memoria a largo plazo'], back_in: n => `Vuelve a los ${n} ${n == 1 ? 'día' : 'días'}`,
     sim: 'Simular que pasa un día', sim_s: 'Para probar el repaso sin esperar.', ahead: n => `El reloj va ${n} ${n == 1 ? 'día' : 'días'} adelantado.`, real: 'Volver al reloj real',
+    conv: 'Conversación con IA', conv_d: 'Cinco minutos de charla sobre un tema del curso, con correcciones y un resumen al final. Se abre en Claude.',
     practice: 'Práctica libre', practice_d: 'Ejercicios por tipo y temática, gramática y el bonus de música.',
     sum_l: '¡Lección completada!', sum_r: '¡Repaso terminado!', sum_l_s: 'Estas palabras pasan al repaso y volverán mañana.', sum_r_s: 'Las que acertaste suben de nivel y tardarán más en volver.',
     acc: 'aciertos a la primera', time: 'de práctica', new_n: 'palabras nuevas', rev_n: 'palabras repasadas', to_course: 'Volver al curso',
@@ -69,6 +70,7 @@ const CS = {
     srs_t: 'Review manager', srs_s: 'Each right answer moves a word up a level and further away in time. Each mistake moves it down and brings it back soon.',
     lv: ['', 'New', 'Recognised', 'Learning', 'Settling', 'Nearly mastered', 'Long-term memory'], back_in: n => `Back after ${n} ${n == 1 ? 'day' : 'days'}`,
     sim: 'Pretend a day has passed', sim_s: 'To try the review without waiting.', ahead: n => `The clock is ${n} ${n == 1 ? 'day' : 'days'} ahead.`, real: 'Back to the real clock',
+    conv: 'AI conversation', conv_d: 'Five minutes chatting about a course topic, with corrections and a summary at the end. Opens in Claude.',
     practice: 'Free practice', practice_d: 'Exercises by type and topic, grammar and the music bonus.',
     sum_l: 'Lesson complete!', sum_r: 'Review finished!', sum_l_s: 'These words go into your review and come back tomorrow.', sum_r_s: 'The ones you got right move up and come back later.',
     acc: 'right first time', time: 'practised', new_n: 'new words', rev_n: 'words reviewed', to_course: 'Back to the course',
@@ -105,6 +107,7 @@ const CS = {
     srs_t: 'Repetition', srs_s: 'Hvert rigtigt svar rykker ordet et niveau op og længere ud i tiden. Hver fejl rykker det ned og henter det hurtigt tilbage.',
     lv: ['', 'Nyt', 'Genkendt', 'Under indlæring', 'Ved at sidde fast', 'Næsten lært', 'Langtidshukommelse'], back_in: n => `Kommer igen efter ${n} ${n == 1 ? 'dag' : 'dage'}`,
     sim: 'Lad som om der er gået en dag', sim_s: 'Så du kan prøve repetitionen uden at vente.', ahead: n => `Uret er ${n} ${n == 1 ? 'dag' : 'dage'} foran.`, real: 'Tilbage til det rigtige ur',
+    conv: 'Samtale med AI', conv_d: 'Fem minutters snak om et emne fra kurset, med rettelser og et resumé til sidst. Åbner i Claude.',
     practice: 'Fri træning', practice_d: 'Øvelser efter type og emne, grammatik og musikbonus.',
     sum_l: 'Lektionen er klaret!', sum_r: 'Repetitionen er færdig!', sum_l_s: 'Ordene kommer med i repetitionen og dukker op igen i morgen.', sum_r_s: 'Dem, du svarede rigtigt på, rykker op og kommer senere igen.',
     acc: 'rigtige i første forsøg', time: 'øvet', new_n: 'nye ord', rev_n: 'repeterede ord', to_course: 'Tilbage til kurset',
@@ -122,6 +125,7 @@ const some = (a, n) => mix(a).slice(0, n);
 
 /* ---------- state (one course per language pair) ---------- */
 
+const CONV_URL = 'https://claude.ai/artifact/4AG9mX9jdgi2aQt1CkV51z'; // AI conversation page (claude.ai artifact)
 const CKEY = 'byl-course-v1', DAY = 864e5, INT = [0, 1, 3, 7, 14, 30, 90];
 const cblank = () => ({ pair: null, ob: null, courses: {}, log: {}, offset: 0 });
 let C = cblank();
@@ -274,7 +278,8 @@ async function courseHome() {
     <h2 class="c-h2">${esc(c('srs_t'))}</h2><p class="sub">${esc(c('srs_s'))}</p>
     <div class="c-levels">${counts.map((n, i) => `<div class="c-lv"><span>${esc(c('lv')[i + 1])}<small>${esc(c('back_in', INT[i + 1]))}</small></span><div class="bar"><i data-pct="${n / mx * 100}"></i></div><b>${n}</b></div>`).join('')}</div>
     <p class="c-simrow"><button data-c="sim">${esc(c('sim'))}</button><small>${esc(c('sim_s'))}${C.offset ? ' ' + esc(c('ahead', C.offset)) : ''}</small></p>
-    <p></p><button class="card special" data-c="practice"><strong>${esc(c('practice'))}</strong><small>${esc(c('practice_d'))}</small></button>`);
+    <p></p><div class="list"><a class="card c-link" href="${CONV_URL}" target="_blank" rel="noopener"><strong>${esc(c('conv'))} ↗</strong><small>${esc(c('conv_d'))}</small></a>
+    <button class="card special" data-c="practice"><strong>${esc(c('practice'))}</strong><small>${esc(c('practice_d'))}</small></button></div>`);
 }
 
 /* ---------- sessions: lesson, review, placement test ---------- */

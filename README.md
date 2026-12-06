@@ -14,6 +14,10 @@ Babbel-style course in `course.js` and `course.css`:
 - **Spaced review:** levels 1–6, back after 1, 3, 7, 14, 30 and 90 days; a mistake drops one level and brings the word back now.
 - Progress lives in `localStorage` (`byl-course-v1`), one course per language pair. "Pretend a day has passed" moves the clock to try the review.
 
+### AI conversation
+
+The course home links to a separate page on claude.ai ("BYL Conversación", URL in `CONV_URL` in `course.js`): five minutes of chat with Claude on a course topic, with corrections and a summary. It runs inside Claude, on each person's own Claude account, so no API key or server is needed. Share that page from claude.ai with the people who should use it.
+
 ### Add a course topic
 
 1. Add the topic to `data/course/index.json`: `{ "id", "group": "core|pick|special", "requires": [], "title": {"es","da","en"} }`.
