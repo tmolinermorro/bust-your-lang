@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "the-menu",
+   "es": "la carta",
+   "da": "menukortet",
+   "en": "the menu"
+  },
+  {
+   "id": "the-bill",
+   "es": "la cuenta",
+   "da": "regningen",
+   "en": "the bill"
+  },
+  {
+   "id": "the-waiter",
+   "es": "el camarero",
+   "da": "tjeneren",
+   "en": "the waiter"
+  },
+  {
+   "id": "a-table",
+   "es": "una mesa",
+   "da": "et bord",
+   "en": "a table"
+  },
+  {
+   "id": "the-tip",
+   "es": "la propina",
+   "da": "drikkepengene",
+   "en": "the tip"
+  },
+  {
+   "id": "vegetarian",
+   "es": "vegetariano",
+   "da": "vegetar",
+   "en": "vegetarian"
+  },
+  {
+   "id": "the-dinner",
+   "es": "la cena",
+   "da": "aftensmaden",
+   "en": "the dinner"
+  },
+  {
+   "id": "the-dessert",
+   "es": "el postre",
+   "da": "desserten",
+   "en": "the dessert"
+  },
+  {
+   "id": "delicious",
+   "es": "delicioso",
+   "da": "lækkert",
+   "en": "delicious"
+  },
+  {
+   "id": "a-beer",
+   "es": "una cerveza",
+   "da": "en øl",
+   "en": "a beer"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "La cuenta, por favor.",
+   "da": "Regningen, tak.",
+   "en": "The bill, please."
+  },
+  {
+   "es": "¿Tienen una mesa para dos?",
+   "da": "Har I et bord til to?",
+   "en": "Do you have a table for two?"
+  },
+  {
+   "es": "Soy vegetariana.",
+   "da": "Jeg er vegetar.",
+   "en": "I'm a vegetarian."
+  }
+ ]
+}

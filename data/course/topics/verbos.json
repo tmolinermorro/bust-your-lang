@@ -1,0 +1,104 @@
+{
+ "words": [
+  {
+   "id": "i",
+   "es": "yo",
+   "da": "jeg",
+   "en": "I"
+  },
+  {
+   "id": "you",
+   "es": "tú",
+   "da": "du",
+   "en": "you"
+  },
+  {
+   "id": "we",
+   "es": "nosotros",
+   "da": "vi",
+   "en": "we"
+  },
+  {
+   "id": "they",
+   "es": "ellos",
+   "da": "de",
+   "en": "they"
+  },
+  {
+   "id": "to-be",
+   "es": "ser",
+   "da": "at være",
+   "en": "to be"
+  },
+  {
+   "id": "to-have",
+   "es": "tener",
+   "da": "at have",
+   "en": "to have"
+  },
+  {
+   "id": "to-go",
+   "es": "ir",
+   "da": "at gå",
+   "en": "to go"
+  },
+  {
+   "id": "to-do",
+   "es": "hacer",
+   "da": "at gøre",
+   "en": "to do"
+  },
+  {
+   "id": "to-want",
+   "es": "querer",
+   "da": "at ville",
+   "en": "to want"
+  },
+  {
+   "id": "to-be-able-to",
+   "es": "poder",
+   "da": "at kunne",
+   "en": "to be able to"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Tengo un perro.",
+   "da": "Jeg har en hund.",
+   "en": "I have a dog."
+  },
+  {
+   "es": "Nos vamos a casa.",
+   "da": "Vi går hjem.",
+   "en": "We are going home."
+  },
+  {
+   "es": "¿Puedes ayudarme?",
+   "da": "Kan du hjælpe mig?",
+   "en": "Can you help me?"
+  }
+ ],
+ "tips": [
+  {
+   "to": "da",
+   "text": {
+    "es": "Los verbos daneses no cambian con la persona: jeg har, du har, vi har. ¡Una cosa menos!",
+    "en": "Danish verbs do not change with the person: jeg har, du har, vi har."
+   }
+  },
+  {
+   "to": "es",
+   "text": {
+    "da": "Spanske verber bøjes efter person: yo tengo, tú tienes, nosotros tenemos.",
+    "en": "Spanish verbs change with the person: yo tengo, tú tienes, nosotros tenemos."
+   }
+  },
+  {
+   "to": "en",
+   "text": {
+    "es": "En inglés el verbo solo cambia con he, she e it: I have, she has.",
+    "da": "På engelsk ændrer verbet sig kun ved he, she og it: I have, she has."
+   }
+  }
+ ]
+}

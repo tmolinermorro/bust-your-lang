@@ -3,7 +3,32 @@
 Static language-learning app for Danish, Spanish and English. Host it on GitHub Pages (Settings > Pages > deploy from the main branch, root folder).
 Try it locally: `python3 -m http.server`, then open http://localhost:8000
 
-## Structure
+## Course (start screen)
+
+Babbel-style course in `course.js` and `course.css`:
+
+- **Onboarding:** language pair, why you learn, level, daily goal, and which topics to start with.
+- **Placement test:** 12 questions, 2 per essential topic. Essentials answered right are marked done and their words go into the review.
+- **Topics** (`data/course/index.json`): `core` (essentials, in order), `pick` (topics to choose) and `special` (special topics). `requires` lists the topics that must be done first. `presets` says which topics are pre-ticked for each reason to learn.
+- **Lessons** are generated from `data/course/topics/<id>.json`: new words, meaning, how do you say it, spelling, matching, listen and write, sentence order, choose the translation, grammar tips and an optional dialogue.
+- **Spaced review:** levels 1–6, back after 1, 3, 7, 14, 30 and 90 days; a mistake drops one level and brings the word back now.
+- Progress lives in `localStorage` (`byl-course-v1`), one course per language pair. "Pretend a day has passed" moves the clock to try the review.
+
+### Add a course topic
+
+1. Add the topic to `data/course/index.json`: `{ "id", "group": "core|pick|special", "requires": [], "title": {"es","da","en"} }`.
+2. Create `data/course/topics/<id>.json`:
+
+```json
+{ "words": [ { "id": "coffee", "es": "un café", "da": "en kaffe", "en": "a coffee" } ],
+  "sentences": [ { "es": "Quisiera un café.", "da": "Jeg vil gerne have en kaffe.", "en": "I'd like a coffee." } ],
+  "tips": [ { "to": "da", "text": { "es": "…", "en": "…" } } ],
+  "dialog": [ { "b": {"es","da","en"} }, { "y": [ {"es","da","en"}, … ], "a": 0 } ] }
+```
+
+Each word and sentence is written once in the three languages and works for every pair. Lessons expect 10 words and 3 sentences; `tips` (per target language) and `dialog` are optional. Keep `id`s stable: the review uses them. Write nouns with their article (en/et, el/la/un/una, a/the) and verbs with at/to.
+
+## Free practice
 
 Language pair > type of exercise > topic.
 

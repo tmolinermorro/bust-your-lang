@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "the-cinema",
+   "es": "el cine",
+   "da": "biografen",
+   "en": "the cinema"
+  },
+  {
+   "id": "a-concert",
+   "es": "un concierto",
+   "da": "en koncert",
+   "en": "a concert"
+  },
+  {
+   "id": "a-party",
+   "es": "una fiesta",
+   "da": "en fest",
+   "en": "a party"
+  },
+  {
+   "id": "to-meet-up",
+   "es": "quedar",
+   "da": "at mødes",
+   "en": "to meet up"
+  },
+  {
+   "id": "the-weekend",
+   "es": "el fin de semana",
+   "da": "weekenden",
+   "en": "the weekend"
+  },
+  {
+   "id": "do-you-have-time",
+   "es": "¿Tienes tiempo?",
+   "da": "Har du tid?",
+   "en": "Do you have time?"
+  },
+  {
+   "id": "maybe",
+   "es": "tal vez",
+   "da": "måske",
+   "en": "maybe"
+  },
+  {
+   "id": "a-book",
+   "es": "un libro",
+   "da": "en bog",
+   "en": "a book"
+  },
+  {
+   "id": "a-museum",
+   "es": "un museo",
+   "da": "et museum",
+   "en": "a museum"
+  },
+  {
+   "id": "fun",
+   "es": "divertido",
+   "da": "sjovt",
+   "en": "fun"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Quedamos el sábado?",
+   "da": "Skal vi mødes på lørdag?",
+   "en": "Shall we meet on Saturday?"
+  },
+  {
+   "es": "Esta noche vamos al cine.",
+   "da": "Vi går i biografen i aften.",
+   "en": "We're going to the cinema tonight."
+  },
+  {
+   "es": "Fue muy divertido.",
+   "da": "Det var meget sjovt.",
+   "en": "It was a lot of fun."
+  }
+ ]
+}

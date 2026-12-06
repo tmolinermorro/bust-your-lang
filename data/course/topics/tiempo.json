@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "the-rain",
+   "es": "la lluvia",
+   "da": "regnen",
+   "en": "the rain"
+  },
+  {
+   "id": "the-snow",
+   "es": "la nieve",
+   "da": "sneen",
+   "en": "the snow"
+  },
+  {
+   "id": "the-wind",
+   "es": "el viento",
+   "da": "vinden",
+   "en": "the wind"
+  },
+  {
+   "id": "the-sun",
+   "es": "el sol",
+   "da": "solen",
+   "en": "the sun"
+  },
+  {
+   "id": "it-s-cold",
+   "es": "hace frío",
+   "da": "det er koldt",
+   "en": "it's cold"
+  },
+  {
+   "id": "it-s-warm",
+   "es": "hace calor",
+   "da": "det er varmt",
+   "en": "it's warm"
+  },
+  {
+   "id": "the-winter",
+   "es": "el invierno",
+   "da": "vinteren",
+   "en": "the winter"
+  },
+  {
+   "id": "the-summer",
+   "es": "el verano",
+   "da": "sommeren",
+   "en": "the summer"
+  },
+  {
+   "id": "the-spring",
+   "es": "la primavera",
+   "da": "foråret",
+   "en": "the spring"
+  },
+  {
+   "id": "the-autumn",
+   "es": "el otoño",
+   "da": "efteråret",
+   "en": "the autumn"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Hoy llueve mucho.",
+   "da": "Det regner meget i dag.",
+   "en": "It's raining a lot today."
+  },
+  {
+   "es": "En invierno hace frío.",
+   "da": "Om vinteren er det koldt.",
+   "en": "In winter it's cold."
+  },
+  {
+   "es": "Hace mucho viento.",
+   "da": "Det blæser meget.",
+   "en": "It's very windy."
+  }
+ ]
+}

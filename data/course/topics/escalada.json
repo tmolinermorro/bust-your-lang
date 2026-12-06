@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "the-rope",
+   "es": "la cuerda",
+   "da": "rebet",
+   "en": "the rope"
+  },
+  {
+   "id": "the-harness",
+   "es": "el arnés",
+   "da": "selen",
+   "en": "the harness"
+  },
+  {
+   "id": "a-carabiner",
+   "es": "un mosquetón",
+   "da": "en karabin",
+   "en": "a carabiner"
+  },
+  {
+   "id": "the-hold",
+   "es": "la presa",
+   "da": "grebet",
+   "en": "the hold"
+  },
+  {
+   "id": "the-route",
+   "es": "la vía",
+   "da": "ruten",
+   "en": "the route"
+  },
+  {
+   "id": "the-chalk",
+   "es": "el magnesio",
+   "da": "kalken",
+   "en": "the chalk"
+  },
+  {
+   "id": "the-helmet",
+   "es": "el casco",
+   "da": "hjelmen",
+   "en": "the helmet"
+  },
+  {
+   "id": "the-overhang",
+   "es": "el desplome",
+   "da": "overhænget",
+   "en": "the overhang"
+  },
+  {
+   "id": "to-belay",
+   "es": "asegurar",
+   "da": "at sikre",
+   "en": "to belay"
+  },
+  {
+   "id": "to-fall",
+   "es": "caer",
+   "da": "at falde",
+   "en": "to fall"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Me aseguras?",
+   "da": "Vil du sikre mig?",
+   "en": "Will you belay me?"
+  },
+  {
+   "es": "Esta vía es muy difícil.",
+   "da": "Den her rute er meget svær.",
+   "en": "This route is very hard."
+  },
+  {
+   "es": "Necesito más magnesio.",
+   "da": "Jeg har brug for mere kalk.",
+   "en": "I need more chalk."
+  }
+ ]
+}

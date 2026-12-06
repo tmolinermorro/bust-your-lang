@@ -1,0 +1,334 @@
+{
+ "topics": [
+  {
+   "id": "saludos",
+   "group": "core",
+   "requires": [],
+   "title": {
+    "es": "Saludos y presentaciones",
+    "da": "Hilsner og præsentationer",
+    "en": "Greetings and introductions"
+   }
+  },
+  {
+   "id": "supervivencia",
+   "group": "core",
+   "requires": [
+    "saludos"
+   ],
+   "title": {
+    "es": "Frases de supervivencia",
+    "da": "Overlevelsesfraser",
+    "en": "Survival phrases"
+   }
+  },
+  {
+   "id": "numeros",
+   "group": "core",
+   "requires": [
+    "supervivencia"
+   ],
+   "title": {
+    "es": "Números, precios y la hora",
+    "da": "Tal, priser og klokken",
+    "en": "Numbers, prices and time"
+   }
+  },
+  {
+   "id": "fechas",
+   "group": "core",
+   "requires": [
+    "numeros"
+   ],
+   "title": {
+    "es": "Días, meses y fechas",
+    "da": "Dage, måneder og datoer",
+    "en": "Days, months and dates"
+   }
+  },
+  {
+   "id": "verbos",
+   "group": "core",
+   "requires": [
+    "fechas"
+   ],
+   "title": {
+    "es": "Verbos y pronombres básicos",
+    "da": "Grundlæggende verber og pronominer",
+    "en": "Basic verbs and pronouns"
+   }
+  },
+  {
+   "id": "cafe",
+   "group": "core",
+   "requires": [
+    "verbos"
+   ],
+   "title": {
+    "es": "En el café",
+    "da": "På café",
+    "en": "At the café"
+   }
+  },
+  {
+   "id": "tramites",
+   "group": "pick",
+   "requires": [
+    "numeros"
+   ],
+   "title": {
+    "es": "Trámites y papeleo",
+    "da": "Papirarbejde og myndigheder",
+    "en": "Paperwork and offices"
+   }
+  },
+  {
+   "id": "casa",
+   "group": "pick",
+   "requires": [
+    "saludos"
+   ],
+   "title": {
+    "es": "Casa y vivienda",
+    "da": "Hjem og bolig",
+    "en": "Home and housing"
+   }
+  },
+  {
+   "id": "trabajo",
+   "group": "pick",
+   "requires": [
+    "fechas"
+   ],
+   "title": {
+    "es": "Trabajo",
+    "da": "Arbejde",
+    "en": "Work"
+   }
+  },
+  {
+   "id": "salud",
+   "group": "pick",
+   "requires": [
+    "supervivencia"
+   ],
+   "title": {
+    "es": "Salud",
+    "da": "Sundhed",
+    "en": "Health"
+   }
+  },
+  {
+   "id": "transporte",
+   "group": "pick",
+   "requires": [
+    "numeros"
+   ],
+   "title": {
+    "es": "Transporte",
+    "da": "Transport",
+    "en": "Transport"
+   }
+  },
+  {
+   "id": "restaurante",
+   "group": "pick",
+   "requires": [
+    "numeros"
+   ],
+   "title": {
+    "es": "Comida y restaurante",
+    "da": "Mad og restaurant",
+    "en": "Food and restaurants"
+   }
+  },
+  {
+   "id": "supermercado",
+   "group": "pick",
+   "requires": [
+    "numeros"
+   ],
+   "title": {
+    "es": "Supermercado",
+    "da": "Supermarkedet",
+    "en": "Supermarket"
+   }
+  },
+  {
+   "id": "tiempo",
+   "group": "pick",
+   "requires": [
+    "saludos"
+   ],
+   "title": {
+    "es": "El tiempo y las estaciones",
+    "da": "Vejret og årstiderne",
+    "en": "Weather and seasons"
+   }
+  },
+  {
+   "id": "deporte",
+   "group": "pick",
+   "requires": [
+    "saludos"
+   ],
+   "title": {
+    "es": "Deporte y aire libre",
+    "da": "Sport og friluftsliv",
+    "en": "Sport and outdoors"
+   }
+  },
+  {
+   "id": "ocio",
+   "group": "pick",
+   "requires": [
+    "fechas"
+   ],
+   "title": {
+    "es": "Ocio y planes",
+    "da": "Fritid og planer",
+    "en": "Free time and plans"
+   }
+  },
+  {
+   "id": "familia",
+   "group": "pick",
+   "requires": [
+    "saludos"
+   ],
+   "title": {
+    "es": "Familia y amigos",
+    "da": "Familie og venner",
+    "en": "Family and friends"
+   }
+  },
+  {
+   "id": "ropa",
+   "group": "pick",
+   "requires": [
+    "numeros"
+   ],
+   "title": {
+    "es": "Ropa",
+    "da": "Tøj",
+    "en": "Clothes"
+   }
+  },
+  {
+   "id": "emociones",
+   "group": "pick",
+   "requires": [
+    "saludos"
+   ],
+   "title": {
+    "es": "Emociones y opiniones",
+    "da": "Følelser og meninger",
+    "en": "Feelings and opinions"
+   }
+  },
+  {
+   "id": "viajes",
+   "group": "pick",
+   "requires": [
+    "numeros"
+   ],
+   "title": {
+    "es": "Viajes",
+    "da": "Rejser",
+    "en": "Travel"
+   }
+  },
+  {
+   "id": "refranes",
+   "group": "special",
+   "requires": [],
+   "title": {
+    "es": "Refranes",
+    "da": "Ordsprog",
+    "en": "Proverbs"
+   }
+  },
+  {
+   "id": "flirteo",
+   "group": "special",
+   "requires": [
+    "saludos"
+   ],
+   "title": {
+    "es": "Flirteo con humor",
+    "da": "Flirt med humor",
+    "en": "Flirting with humour"
+   }
+  },
+  {
+   "id": "programacion",
+   "group": "special",
+   "requires": [],
+   "title": {
+    "es": "Programación",
+    "da": "Programmering",
+    "en": "Programming"
+   }
+  },
+  {
+   "id": "mecanica",
+   "group": "special",
+   "requires": [],
+   "title": {
+    "es": "Mecánica",
+    "da": "Mekanik",
+    "en": "Mechanics"
+   }
+  },
+  {
+   "id": "escalada",
+   "group": "special",
+   "requires": [],
+   "title": {
+    "es": "Escalada",
+    "da": "Klatring",
+    "en": "Climbing"
+   }
+  },
+  {
+   "id": "perros",
+   "group": "special",
+   "requires": [],
+   "title": {
+    "es": "Adiestramiento canino",
+    "da": "Hundetræning",
+    "en": "Dog training"
+   }
+  }
+ ],
+ "presets": {
+  "life": [
+   "tramites",
+   "casa",
+   "salud",
+   "supermercado"
+  ],
+  "work": [
+   "trabajo",
+   "tramites"
+  ],
+  "family": [
+   "familia",
+   "emociones",
+   "ocio"
+  ],
+  "travel": [
+   "viajes",
+   "transporte",
+   "restaurante"
+  ],
+  "culture": [
+   "refranes",
+   "ocio"
+  ],
+  "fun": [
+   "flirteo",
+   "ocio"
+  ]
+ }
+}

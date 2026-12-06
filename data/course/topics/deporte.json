@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "to-run",
+   "es": "correr",
+   "da": "at løbe",
+   "en": "to run"
+  },
+  {
+   "id": "to-swim",
+   "es": "nadar",
+   "da": "at svømme",
+   "en": "to swim"
+  },
+  {
+   "id": "the-gym",
+   "es": "el gimnasio",
+   "da": "fitnesscentret",
+   "en": "the gym"
+  },
+  {
+   "id": "the-mountain-bike",
+   "es": "la bici de montaña",
+   "da": "mountainbiken",
+   "en": "the mountain bike"
+  },
+  {
+   "id": "the-forest",
+   "es": "el bosque",
+   "da": "skoven",
+   "en": "the forest"
+  },
+  {
+   "id": "the-mountain",
+   "es": "la montaña",
+   "da": "bjerget",
+   "en": "the mountain"
+  },
+  {
+   "id": "the-training",
+   "es": "el entrenamiento",
+   "da": "træningen",
+   "en": "the training"
+  },
+  {
+   "id": "tired",
+   "es": "cansado",
+   "da": "træt",
+   "en": "tired"
+  },
+  {
+   "id": "the-map",
+   "es": "el mapa",
+   "da": "kortet",
+   "en": "the map"
+  },
+  {
+   "id": "the-tent",
+   "es": "la tienda de campaña",
+   "da": "teltet",
+   "en": "the tent"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Voy a correr por el bosque.",
+   "da": "Jeg løber en tur i skoven.",
+   "en": "I'm going for a run in the forest."
+  },
+  {
+   "es": "Entreno tres veces por semana.",
+   "da": "Jeg træner tre gange om ugen.",
+   "en": "I train three times a week."
+  },
+  {
+   "es": "Estoy muy cansada.",
+   "da": "Jeg er meget træt.",
+   "en": "I'm very tired."
+  }
+ ]
+}

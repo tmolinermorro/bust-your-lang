@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "the-jacket",
+   "es": "la chaqueta",
+   "da": "jakken",
+   "en": "the jacket"
+  },
+  {
+   "id": "the-trousers",
+   "es": "los pantalones",
+   "da": "bukserne",
+   "en": "the trousers"
+  },
+  {
+   "id": "the-t-shirt",
+   "es": "la camiseta",
+   "da": "T-shirten",
+   "en": "the T-shirt"
+  },
+  {
+   "id": "the-shoes",
+   "es": "los zapatos",
+   "da": "skoene",
+   "en": "the shoes"
+  },
+  {
+   "id": "the-hat",
+   "es": "el gorro",
+   "da": "huen",
+   "en": "the hat"
+  },
+  {
+   "id": "the-scarf",
+   "es": "la bufanda",
+   "da": "halstørklædet",
+   "en": "the scarf"
+  },
+  {
+   "id": "the-size",
+   "es": "la talla",
+   "da": "størrelsen",
+   "en": "the size"
+  },
+  {
+   "id": "the-gloves",
+   "es": "los guantes",
+   "da": "handskerne",
+   "en": "the gloves"
+  },
+  {
+   "id": "red",
+   "es": "rojo",
+   "da": "rød",
+   "en": "red"
+  },
+  {
+   "id": "blue",
+   "es": "azul",
+   "da": "blå",
+   "en": "blue"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "¿Tiene una talla más grande?",
+   "da": "Har I en større størrelse?",
+   "en": "Do you have a bigger size?"
+  },
+  {
+   "es": "Necesito una chaqueta para la lluvia.",
+   "da": "Jeg har brug for en regnjakke.",
+   "en": "I need a rain jacket."
+  },
+  {
+   "es": "Me gustan los zapatos azules.",
+   "da": "Jeg kan godt lide de blå sko.",
+   "en": "I like the blue shoes."
+  }
+ ]
+}

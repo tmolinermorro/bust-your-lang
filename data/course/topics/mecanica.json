@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "the-engine",
+   "es": "el motor",
+   "da": "motoren",
+   "en": "the engine"
+  },
+  {
+   "id": "the-wheel",
+   "es": "la rueda",
+   "da": "hjulet",
+   "en": "the wheel"
+  },
+  {
+   "id": "the-tyre",
+   "es": "el neumático",
+   "da": "dækket",
+   "en": "the tyre"
+  },
+  {
+   "id": "the-brakes",
+   "es": "los frenos",
+   "da": "bremserne",
+   "en": "the brakes"
+  },
+  {
+   "id": "the-oil",
+   "es": "el aceite",
+   "da": "olien",
+   "en": "the oil"
+  },
+  {
+   "id": "the-spanner",
+   "es": "la llave inglesa",
+   "da": "svensknøglen",
+   "en": "the spanner"
+  },
+  {
+   "id": "the-screwdriver",
+   "es": "el destornillador",
+   "da": "skruetrækkeren",
+   "en": "the screwdriver"
+  },
+  {
+   "id": "a-screw",
+   "es": "un tornillo",
+   "da": "en skrue",
+   "en": "a screw"
+  },
+  {
+   "id": "the-battery",
+   "es": "la batería",
+   "da": "batteriet",
+   "en": "the battery"
+  },
+  {
+   "id": "a-puncture",
+   "es": "un pinchazo",
+   "da": "en punktering",
+   "en": "a puncture"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Tengo un pinchazo.",
+   "da": "Jeg har fået en punktering.",
+   "en": "I've got a puncture."
+  },
+  {
+   "es": "Los frenos hacen ruido.",
+   "da": "Bremserne larmer.",
+   "en": "The brakes are making noise."
+  },
+  {
+   "es": "Hay que cambiar el aceite.",
+   "da": "Olien skal skiftes.",
+   "en": "The oil needs changing."
+  }
+ ]
+}

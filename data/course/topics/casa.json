@@ -1,0 +1,81 @@
+{
+ "words": [
+  {
+   "id": "the-flat",
+   "es": "el piso",
+   "da": "lejligheden",
+   "en": "the flat"
+  },
+  {
+   "id": "the-rent",
+   "es": "el alquiler",
+   "da": "huslejen",
+   "en": "the rent"
+  },
+  {
+   "id": "the-neighbour",
+   "es": "el vecino",
+   "da": "naboen",
+   "en": "the neighbour"
+  },
+  {
+   "id": "the-kitchen",
+   "es": "la cocina",
+   "da": "køkkenet",
+   "en": "the kitchen"
+  },
+  {
+   "id": "the-bathroom",
+   "es": "el baño",
+   "da": "badeværelset",
+   "en": "the bathroom"
+  },
+  {
+   "id": "the-bedroom",
+   "es": "el dormitorio",
+   "da": "soveværelset",
+   "en": "the bedroom"
+  },
+  {
+   "id": "the-key",
+   "es": "la llave",
+   "da": "nøglen",
+   "en": "the key"
+  },
+  {
+   "id": "the-washing-machine",
+   "es": "la lavadora",
+   "da": "vaskemaskinen",
+   "en": "the washing machine"
+  },
+  {
+   "id": "the-heating",
+   "es": "la calefacción",
+   "da": "varmen",
+   "en": "the heating"
+  },
+  {
+   "id": "the-landlord",
+   "es": "el casero",
+   "da": "udlejeren",
+   "en": "the landlord"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "El alquiler es muy caro.",
+   "da": "Huslejen er meget dyr.",
+   "en": "The rent is very expensive."
+  },
+  {
+   "es": "La calefacción no funciona.",
+   "da": "Varmen virker ikke.",
+   "en": "The heating doesn't work."
+  },
+  {
+   "es": "Mi vecino es muy simpático.",
+   "da": "Min nabo er meget sød.",
+   "en": "My neighbour is very nice."
+  }
+ ]
+}

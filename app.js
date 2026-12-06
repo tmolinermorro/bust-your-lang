@@ -1,5 +1,6 @@
 // Bust Your Lang: the app only renders. All learning material lives in /data.
-// Structure: language pair > type of exercise > topic.
+// Structure: the course (course.js) is the start screen; this file is the free practice:
+// language pair > type of exercise > topic.
 //  - Vocabulary (pairs / fill the gap) and translation use data/<pair>/<topic>.json, any mix of exercise types per file.
 //  - Grammar uses data/grammar/<target language>/<topic>.json (theory + fill-in sentences).
 // Interface language per pair comes from "from" in data/index.json (en, es or da).
@@ -21,7 +22,7 @@ const STR = {
     check: 'Check', cont: 'Continue', fin: 'Finish', ok: 'Correct', no: 'Not quite', ans: 'Answer: ',
     back: 'Back', again: 'Try again', otherTopic: 'Another topic', toActs: 'Back to exercises',
     of: ' of ', correct: ' correct', best: 'best', exercises: 'exercises', nothing: 'Nothing here yet.',
-    themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', theme: 'Theme'
+    themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', theme: 'Theme', course: 'Course'
   },
   es: {
     pickPair: 'Elige un par de idiomas.', pickAct: '¿Qué quieres practicar?', pickTopic: 'Elige una temática.',
@@ -37,7 +38,7 @@ const STR = {
     check: 'Comprobar', cont: 'Continuar', fin: 'Terminar', ok: 'Correcto', no: 'No del todo', ans: 'Respuesta: ',
     back: 'Volver', again: 'Intentar de nuevo', otherTopic: 'Otra temática', toActs: 'Volver a los ejercicios',
     of: ' de ', correct: ' correctas', best: 'mejor', exercises: 'ejercicios', nothing: 'Aún no hay nada aquí.',
-    themeAuto: 'Auto', themeLight: 'Claro', themeDark: 'Oscuro', theme: 'Tema'
+    themeAuto: 'Auto', themeLight: 'Claro', themeDark: 'Oscuro', theme: 'Tema', course: 'Curso'
   },
   da: {
     pickPair: 'Vælg et sprogpar.', pickAct: 'Hvad vil du øve?', pickTopic: 'Vælg et emne.',
@@ -53,7 +54,7 @@ const STR = {
     check: 'Tjek', cont: 'Fortsæt', fin: 'Afslut', ok: 'Rigtigt', no: 'Ikke helt', ans: 'Svar: ',
     back: 'Tilbage', again: 'Prøv igen', otherTopic: 'Et andet emne', toActs: 'Tilbage til øvelserne',
     of: ' af ', correct: ' rigtige', best: 'bedste', exercises: 'øvelser', nothing: 'Der er ikke noget her endnu.',
-    themeAuto: 'Auto', themeLight: 'Lyst', themeDark: 'Mørkt', theme: 'Tema'
+    themeAuto: 'Auto', themeLight: 'Lyst', themeDark: 'Mørkt', theme: 'Tema', course: 'Kursus'
   }
 };
 let L = 'en';
@@ -184,12 +185,14 @@ const card = (title, desc, onclick, cls = '') =>
   el('button', { class: 'card ' + cls, onclick }, el('strong', {}, title), desc ? el('small', {}, desc) : '');
 
 let INDEX;
+const toCourse = () => typeof courseHome === 'function' ? el('button', { class: 'back', onclick: () => courseStart() }, '← ' + t('course')) : '';
 
 async function home() {
   L = 'en';
   try {
     INDEX ||= await getJSON('data/index.json');
     show(
+      toCourse(),
       el('h1', {}, 'Bust Your Lang'),
       el('p', { class: 'sub' }, t('pickPair')),
       el('div', { class: 'list' }, INDEX.pairs.map(p => card(p.label, '', () => pairScreen(p))))
@@ -200,7 +203,7 @@ async function home() {
 function pairScreen(pair) {
   L = pair.from || 'en';
   show(
-    el('button', { class: 'back', onclick: home }, '← ' + t('back')),
+    toCourse() || el('button', { class: 'back', onclick: home }, '← ' + t('back')),
     el('h1', {}, pair.label),
     el('p', { class: 'sub' }, t('pickAct')),
     el('div', { class: 'list' },
@@ -353,4 +356,5 @@ async function bonus(pair) {
   );
 }
 
-home();
+// The course (course.js) takes over the start screen when it is loaded.
+window.addEventListener('DOMContentLoaded', () => (typeof courseStart === 'function' ? courseStart() : home()));

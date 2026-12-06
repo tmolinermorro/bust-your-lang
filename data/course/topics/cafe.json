@@ -1,0 +1,228 @@
+{
+ "words": [
+  {
+   "id": "a-coffee",
+   "es": "un café",
+   "da": "en kaffe",
+   "en": "a coffee"
+  },
+  {
+   "id": "a-tea",
+   "es": "un té",
+   "da": "en te",
+   "en": "a tea"
+  },
+  {
+   "id": "milk",
+   "es": "leche",
+   "da": "mælk",
+   "en": "milk"
+  },
+  {
+   "id": "a-cake",
+   "es": "un pastel",
+   "da": "en kage",
+   "en": "a cake"
+  },
+  {
+   "id": "a-danish-pastry",
+   "es": "un bollo danés",
+   "da": "et wienerbrød",
+   "en": "a Danish pastry"
+  },
+  {
+   "id": "a-glass-of-water",
+   "es": "un vaso de agua",
+   "da": "et glas vand",
+   "en": "a glass of water"
+  },
+  {
+   "id": "yes-please",
+   "es": "sí, gracias",
+   "da": "ja tak",
+   "en": "yes, please"
+  },
+  {
+   "id": "no-thank-you",
+   "es": "no, gracias",
+   "da": "nej tak",
+   "en": "no, thank you"
+  },
+  {
+   "id": "i-d-like",
+   "es": "quisiera …",
+   "da": "jeg vil gerne have …",
+   "en": "I'd like …"
+  },
+  {
+   "id": "how-much-is-it",
+   "es": "¿Cuánto cuesta?",
+   "da": "Hvad koster det?",
+   "en": "How much is it?"
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Quisiera un café, por favor.",
+   "da": "Jeg vil gerne have en kaffe, tak.",
+   "en": "I'd like a coffee, please."
+  },
+  {
+   "es": "¿Cuánto cuesta un pastel?",
+   "da": "Hvad koster en kage?",
+   "en": "How much is a cake?"
+  },
+  {
+   "es": "Un vaso de agua, por favor.",
+   "da": "Et glas vand, tak.",
+   "en": "A glass of water, please."
+  }
+ ],
+ "tips": [
+  {
+   "to": "da",
+   "text": {
+    "es": "Los sustantivos daneses tienen dos géneros: en (común) y et (neutro). La mayoría son «en», pero no hay regla fiable: aprende cada palabra con su artículo. En kaffe, et glas.",
+    "en": "Danish nouns have two genders: en (common) and et (neuter). Most are \"en\", but there is no reliable rule: learn each word with its article. En kaffe, et glas."
+   }
+  },
+  {
+   "to": "da",
+   "text": {
+    "es": "Casi no se usa una palabra para «por favor». Se pide con «Jeg vil gerne have…» y se añade «tak» al final: Et glas vand, tak.",
+    "en": "Danish rarely uses a word for \"please\". Ask with \"Jeg vil gerne have…\" and add \"tak\" at the end: Et glas vand, tak."
+   }
+  },
+  {
+   "to": "es",
+   "text": {
+    "da": "Spanske navneord er hankøn (un, el) eller hunkøn (una, la). Ord på -o er tit hankøn og ord på -a tit hunkøn.",
+    "en": "Spanish nouns are masculine (un, el) or feminine (una, la). Words ending in -o are often masculine, in -a often feminine."
+   }
+  },
+  {
+   "to": "en",
+   "text": {
+    "es": "En inglés no hay género: «a» delante de consonante y «an» delante de vocal: a coffee, an apple.",
+    "da": "Engelsk har ikke køn: «a» foran konsonant og «an» foran vokal: a coffee, an apple."
+   }
+  }
+ ],
+ "dialog": [
+  {
+   "b": {
+    "es": "¡Hola! ¿Qué te pongo?",
+    "da": "Hej! Hvad skulle det være?",
+    "en": "Hi! What can I get you?"
+   }
+  },
+  {
+   "y": [
+    {
+     "es": "¡Hola! Quisiera un café.",
+     "da": "Hej! Jeg vil gerne have en kaffe.",
+     "en": "Hi! I'd like a coffee."
+    },
+    {
+     "es": "¡Adiós!",
+     "da": "Farvel!",
+     "en": "Goodbye!"
+    },
+    {
+     "es": "No, gracias.",
+     "da": "Nej tak.",
+     "en": "No, thank you."
+    }
+   ],
+   "a": 0
+  },
+  {
+   "b": {
+    "es": "¿Con leche?",
+    "da": "Med mælk?",
+    "en": "With milk?"
+   }
+  },
+  {
+   "y": [
+    {
+     "es": "¿Cuánto cuesta?",
+     "da": "Hvad koster det?",
+     "en": "How much is it?"
+    },
+    {
+     "es": "Sí, gracias.",
+     "da": "Ja tak.",
+     "en": "Yes, please."
+    },
+    {
+     "es": "Un vaso.",
+     "da": "Et glas.",
+     "en": "A glass."
+    }
+   ],
+   "a": 1
+  },
+  {
+   "b": {
+    "es": "¿Algo más?",
+    "da": "Var der andet?",
+    "en": "Anything else?"
+   }
+  },
+  {
+   "y": [
+    {
+     "es": "Con leche.",
+     "da": "Med mælk.",
+     "en": "With milk."
+    },
+    {
+     "es": "Sí, un bollo danés. ¿Cuánto cuesta?",
+     "da": "Ja, et wienerbrød. Hvad koster det?",
+     "en": "Yes, a Danish pastry. How much is it?"
+    },
+    {
+     "es": "¡Hola!",
+     "da": "Hej!",
+     "en": "Hi!"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "b": {
+    "es": "Son 55 coronas.",
+    "da": "Det bliver 55 kroner.",
+    "en": "That's 55 kroner."
+   }
+  },
+  {
+   "y": [
+    {
+     "es": "No, gracias.",
+     "da": "Nej tak.",
+     "en": "No, thank you."
+    },
+    {
+     "es": "Un té.",
+     "da": "En te.",
+     "en": "A tea."
+    },
+    {
+     "es": "¡Gracias!",
+     "da": "Tak!",
+     "en": "Thanks!"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "b": {
+    "es": "De nada. ¡Que tengas un buen día!",
+    "da": "Selv tak. Hav en god dag!",
+    "en": "You're welcome. Have a nice day!"
+   }
+  }
+ ]
+}
