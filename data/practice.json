@@ -1,0 +1,132 @@
+{
+ "categories": [
+  {
+   "id": "verbs",
+   "title": {
+    "es": "Conjugaciones verbales",
+    "en": "Verb conjugation",
+    "da": "Verbalbøjning"
+   },
+   "desc": {
+    "es": "Presente, pasado y tiempos compuestos.",
+    "en": "Present, past and compound tenses.",
+    "da": "Nutid, datid og sammensatte tider."
+   },
+   "sources": {
+    "da": [
+     "grammar/da/nutid.json",
+     "grammar/da/datid.json"
+    ],
+    "es": [
+     "grammar/es/presente.json",
+     "grammar/es/irregulares.json",
+     "grammar/es/ser-estar.json"
+    ],
+    "en": [
+     "grammar/en/verbs.json"
+    ]
+   }
+  },
+  {
+   "id": "preps",
+   "title": {
+    "es": "Preposiciones",
+    "en": "Prepositions",
+    "da": "Præpositioner"
+   },
+   "desc": {
+    "es": "Lugar, tiempo y preposiciones fijas.",
+    "en": "Place, time and fixed prepositions.",
+    "da": "Sted, tid og faste præpositioner."
+   },
+   "sources": {
+    "da": [
+     "grammar/da/praepositioner.json"
+    ],
+    "es": [
+     "grammar/es/preposiciones.json"
+    ],
+    "en": [
+     "grammar/en/prepositions.json"
+    ]
+   }
+  },
+  {
+   "id": "conj",
+   "title": {
+    "es": "Conjunciones",
+    "en": "Conjunctions",
+    "da": "Konjunktioner"
+   },
+   "desc": {
+    "es": "Unir frases: porque, aunque, cuando, si…",
+    "en": "Joining clauses: because, although, when, if…",
+    "da": "At binde sætninger sammen: fordi, selvom, når, hvis…"
+   },
+   "sources": {
+    "da": [
+     "grammar/da/konjunktioner.json"
+    ],
+    "es": [
+     "grammar/es/conjunciones.json"
+    ],
+    "en": [
+     "grammar/en/conjunctions.json"
+    ]
+   }
+  },
+  {
+   "id": "articles",
+   "title": {
+    "es": "Artículos y género",
+    "en": "Articles and gender",
+    "da": "Artikler og køn"
+   },
+   "desc": {
+    "es": "en/et, el/la, a/an/the y el plural.",
+    "en": "en/et, el/la, a/an/the and plurals.",
+    "da": "en/et, el/la, a/an/the og flertal."
+   },
+   "sources": {
+    "da": [
+     "grammar/da/genus.json",
+     "grammar/da/flertal.json"
+    ],
+    "es": [
+     "grammar/es/genero.json"
+    ],
+    "en": [
+     "grammar/en/articles.json"
+    ]
+   }
+  },
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": {
+    "es": "Vocabulario",
+    "en": "Vocabulary",
+    "da": "Ordforråd"
+   },
+   "desc": {
+    "es": "Palabras de tus niveles, mezcladas de todos los temas.",
+    "en": "Words from your levels, mixed from every topic.",
+    "da": "Ord fra dine niveauer, blandet fra alle emner."
+   }
+  },
+  {
+   "id": "phrases",
+   "kind": "phrases",
+   "title": {
+    "es": "Frases y refranes",
+    "en": "Sentences and proverbs",
+    "da": "Sætninger og ordsprog"
+   },
+   "desc": {
+    "es": "Ordenar y traducir frases completas.",
+    "en": "Order and translate whole sentences.",
+    "da": "Sæt i rækkefølge og oversæt hele sætninger."
+   }
+  }
+ ]
+}

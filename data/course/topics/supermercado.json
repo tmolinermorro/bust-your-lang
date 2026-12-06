@@ -161,6 +161,191 @@
      "en": "Today I'm doing the shopping for the whole week."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "the-sales",
+     "es": "las rebajas",
+     "da": "udsalget",
+     "en": "the sales"
+    },
+    {
+     "id": "the-trolley",
+     "es": "el carrito",
+     "da": "indkøbsvognen",
+     "en": "the trolley"
+    },
+    {
+     "id": "frozen-food",
+     "es": "los congelados",
+     "da": "frostvarerne",
+     "en": "frozen food"
+    },
+    {
+     "id": "to-return-an-item",
+     "es": "hacer una devolución",
+     "da": "at returnere en vare",
+     "en": "to return an item"
+    },
+    {
+     "id": "to-be-past-its-sell-by-date",
+     "es": "estar caducado",
+     "da": "at have overskredet holdbarhedsdatoen",
+     "en": "to be past its sell-by date"
+    },
+    {
+     "id": "two-for-one",
+     "es": "dos por uno",
+     "da": "to for én",
+     "en": "two for one"
+    },
+    {
+     "id": "the-brand",
+     "es": "la marca",
+     "da": "mærket",
+     "en": "the brand"
+    },
+    {
+     "id": "the-self-checkout",
+     "es": "el autoservicio",
+     "da": "selvbetjeningskassen",
+     "en": "the self-checkout"
+    },
+    {
+     "id": "the-packaging",
+     "es": "el envase",
+     "da": "emballagen",
+     "en": "the packaging"
+    },
+    {
+     "id": "the-reusable-bag",
+     "es": "la bolsa reutilizable",
+     "da": "genbrugsposen",
+     "en": "the reusable bag"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Este yogur está caducado.",
+     "da": "Den her yoghurt har overskredet holdbarhedsdatoen.",
+     "en": "This yogurt is past its sell-by date."
+    },
+    {
+     "es": "Quiero devolver esta camiseta.",
+     "da": "Jeg vil gerne returnere den her T-shirt.",
+     "en": "I'd like to return this T-shirt."
+    },
+    {
+     "es": "Los congelados están al fondo.",
+     "da": "Frostvarerne er nede bagved.",
+     "en": "The frozen food is at the back."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-label",
+     "es": "la etiqueta",
+     "da": "etiketten",
+     "en": "the label"
+    },
+    {
+     "id": "the-loyalty-card",
+     "es": "la tarjeta de fidelidad",
+     "da": "medlemskortet",
+     "en": "the loyalty card"
+    },
+    {
+     "id": "the-opening-hours",
+     "es": "el horario comercial",
+     "da": "åbningstiden",
+     "en": "the opening hours"
+    },
+    {
+     "id": "organic-products",
+     "es": "los productos ecológicos",
+     "da": "de økologiske varer",
+     "en": "organic products"
+    },
+    {
+     "id": "in-season",
+     "es": "de temporada",
+     "da": "i sæson",
+     "en": "in season"
+    },
+    {
+     "id": "loose",
+     "es": "a granel",
+     "da": "i løs vægt",
+     "en": "loose"
+    },
+    {
+     "id": "the-bottle-deposit",
+     "es": "el depósito de envases",
+     "da": "panten",
+     "en": "the bottle deposit"
+    },
+    {
+     "id": "food-waste",
+     "es": "el desperdicio de alimentos",
+     "da": "madspildet",
+     "en": "food waste"
+    },
+    {
+     "id": "to-compare-prices",
+     "es": "comparar precios",
+     "da": "at sammenligne priser",
+     "en": "to compare prices"
+    },
+    {
+     "id": "locally-produced",
+     "es": "de proximidad",
+     "da": "lokalt produceret",
+     "en": "locally produced"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Las fresas de temporada son más baratas.",
+     "da": "Jordbær i sæson er billigere.",
+     "en": "Strawberries in season are cheaper."
+    },
+    {
+     "es": "Devuelvo las botellas para recuperar el depósito.",
+     "da": "Jeg afleverer flaskerne for at få panten tilbage.",
+     "en": "I take the bottles back to get the deposit."
+    },
+    {
+     "es": "Intento reducir el desperdicio de alimentos.",
+     "da": "Jeg prøver at mindske madspild.",
+     "en": "I try to reduce food waste."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "En Dinamarca casi todas las latas y botellas llevan «pant»: un depósito de 1 a 3 coronas que recuperas al devolverlas.",
+      "en": "In Denmark almost all cans and bottles carry \"pant\": a deposit of 1 to 3 kroner that you get back when you return them."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "I Spanien har de fleste supermarkeder en «sección de productos ecológicos» og sælger tit frugt «a granel».",
+      "en": "Most Spanish supermarkets have a «sección de productos ecológicos» and often sell fruit «a granel»."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En el Reino Unido «sell-by date» es la fecha para la tienda; «use-by date», la fecha límite para comerlo.",
+      "da": "I Storbritannien er «sell-by date» butikkens dato; «use-by date» er sidste dag, man bør spise varen."
+     }
+    }
+   ]
   }
  }
 }

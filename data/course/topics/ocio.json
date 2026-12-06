@@ -161,6 +161,168 @@
      "en": "It was a lot of fun."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "gardening",
+     "es": "la jardinería",
+     "da": "havearbejdet",
+     "en": "gardening"
+    },
+    {
+     "id": "diy",
+     "es": "el bricolaje",
+     "da": "gør-det-selv",
+     "en": "DIY"
+    },
+    {
+     "id": "to-have-a-picnic",
+     "es": "hacer un picnic",
+     "da": "at tage på picnic",
+     "en": "to have a picnic"
+    },
+    {
+     "id": "to-go-out-for-drinks",
+     "es": "ir de copas",
+     "da": "at gå ud og få en drink",
+     "en": "to go out for drinks"
+    },
+    {
+     "id": "to-do-crosswords",
+     "es": "hacer crucigramas",
+     "da": "at løse krydsord",
+     "en": "to do crosswords"
+    },
+    {
+     "id": "to-collect",
+     "es": "coleccionar",
+     "da": "at samle på",
+     "en": "to collect"
+    },
+    {
+     "id": "to-be-keen-on",
+     "es": "ser aficionado a",
+     "da": "at være glad for",
+     "en": "to be keen on"
+    },
+    {
+     "id": "to-sign-up-for",
+     "es": "apuntarse a",
+     "da": "at melde sig til",
+     "en": "to sign up for"
+    },
+    {
+     "id": "the-premiere",
+     "es": "el estreno",
+     "da": "premieren",
+     "en": "the premiere"
+    },
+    {
+     "id": "to-have-a-good-time",
+     "es": "pasarlo bien",
+     "da": "at have det sjovt",
+     "en": "to have a good time"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Los domingos hacemos un picnic en el parque.",
+     "da": "Om søndagen tager vi på picnic i parken.",
+     "en": "On Sundays we have a picnic in the park."
+    },
+    {
+     "es": "Mi padre colecciona sellos.",
+     "da": "Min far samler på frimærker.",
+     "en": "My father collects stamps."
+    },
+    {
+     "es": "Me he apuntado a un curso de cerámica.",
+     "da": "Jeg har meldt mig til et keramikkursus.",
+     "en": "I've signed up for a pottery course."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-pastime",
+     "es": "el pasatiempo",
+     "da": "tidsfordrivet",
+     "en": "the pastime"
+    },
+    {
+     "id": "the-theme-park",
+     "es": "el parque temático",
+     "da": "forlystelsesparken",
+     "en": "the theme park"
+    },
+    {
+     "id": "the-fancy-dress-party",
+     "es": "la fiesta de disfraces",
+     "da": "udklædningsfesten",
+     "en": "the fancy-dress party"
+    },
+    {
+     "id": "the-fireworks",
+     "es": "los fuegos artificiales",
+     "da": "fyrværkeriet",
+     "en": "the fireworks"
+    },
+    {
+     "id": "to-pass-the-time",
+     "es": "pasar el rato",
+     "da": "at få tiden til at gå",
+     "en": "to pass the time"
+    },
+    {
+     "id": "to-dress-up",
+     "es": "disfrazarse",
+     "da": "at klæde sig ud",
+     "en": "to dress up"
+    },
+    {
+     "id": "to-go-out-partying",
+     "es": "ir de juerga",
+     "da": "at gå i byen",
+     "en": "to go out partying"
+    },
+    {
+     "id": "volunteering",
+     "es": "el voluntariado",
+     "da": "det frivillige arbejde",
+     "en": "volunteering"
+    },
+    {
+     "id": "to-stay-up-late",
+     "es": "trasnochar",
+     "da": "at blive oppe sent",
+     "en": "to stay up late"
+    },
+    {
+     "id": "the-getaway",
+     "es": "la escapada",
+     "da": "den korte tur",
+     "en": "the getaway"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "En Nochevieja vemos los fuegos artificiales desde el puerto.",
+     "da": "Nytårsaften ser vi fyrværkeriet fra havnen.",
+     "en": "On New Year's Eve we watch the fireworks from the harbour."
+    },
+    {
+     "es": "Para mí, leer es el mejor pasatiempo.",
+     "da": "For mig er læsning det bedste tidsfordriv.",
+     "en": "For me, reading is the best pastime."
+    },
+    {
+     "es": "Hicimos una escapada de fin de semana a Berlín.",
+     "da": "Vi tog på en kort weekendtur til Berlin.",
+     "en": "We had a weekend getaway to Berlin."
+    }
+   ]
   }
  }
 }

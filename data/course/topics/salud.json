@@ -161,6 +161,191 @@
      "en": "I have to take this medicine twice a day."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "to-be-on-sick-leave",
+     "es": "estar de baja",
+     "da": "at være sygemeldt",
+     "en": "to be on sick leave"
+    },
+    {
+     "id": "the-blood-test",
+     "es": "el análisis de sangre",
+     "da": "blodprøven",
+     "en": "the blood test"
+    },
+    {
+     "id": "the-dentist",
+     "es": "el dentista",
+     "da": "tandlægen",
+     "en": "the dentist"
+    },
+    {
+     "id": "the-antibiotic",
+     "es": "el antibiótico",
+     "da": "antibiotikummet",
+     "en": "the antibiotic"
+    },
+    {
+     "id": "the-vaccine",
+     "es": "la vacuna",
+     "da": "vaccinen",
+     "en": "the vaccine"
+    },
+    {
+     "id": "the-plaster",
+     "es": "la tirita",
+     "da": "plastret",
+     "en": "the plaster"
+    },
+    {
+     "id": "the-thermometer",
+     "es": "el termómetro",
+     "da": "termometeret",
+     "en": "the thermometer"
+    },
+    {
+     "id": "to-get-ill",
+     "es": "ponerse enfermo",
+     "da": "at blive syg",
+     "en": "to get ill"
+    },
+    {
+     "id": "health-insurance",
+     "es": "el seguro médico",
+     "da": "sygeforsikringen",
+     "en": "health insurance"
+    },
+    {
+     "id": "the-allergy",
+     "es": "la alergia",
+     "da": "allergien",
+     "en": "the allergy"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Estoy de baja desde el lunes.",
+     "da": "Jeg har været sygemeldt siden mandag.",
+     "en": "I've been on sick leave since Monday."
+    },
+    {
+     "es": "Tengo que hacerme un análisis de sangre.",
+     "da": "Jeg skal have taget en blodprøve.",
+     "en": "I have to have a blood test."
+    },
+    {
+     "es": "Soy alérgica a la penicilina.",
+     "da": "Jeg er allergisk over for penicillin.",
+     "en": "I'm allergic to penicillin."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-diagnosis",
+     "es": "el diagnóstico",
+     "da": "diagnosen",
+     "en": "the diagnosis"
+    },
+    {
+     "id": "the-treatment",
+     "es": "el tratamiento",
+     "da": "behandlingen",
+     "en": "the treatment"
+    },
+    {
+     "id": "high-blood-pressure",
+     "es": "la tensión alta",
+     "da": "forhøjet blodtryk",
+     "en": "high blood pressure"
+    },
+    {
+     "id": "to-infect",
+     "es": "contagiar",
+     "da": "at smitte",
+     "en": "to infect"
+    },
+    {
+     "id": "the-side-effects",
+     "es": "los efectos secundarios",
+     "da": "bivirkningerne",
+     "en": "the side effects"
+    },
+    {
+     "id": "the-package-leaflet",
+     "es": "el prospecto",
+     "da": "indlægssedlen",
+     "en": "the package leaflet"
+    },
+    {
+     "id": "the-x-ray",
+     "es": "la radiografía",
+     "da": "røntgenbilledet",
+     "en": "the X-ray"
+    },
+    {
+     "id": "to-operate",
+     "es": "operar",
+     "da": "at operere",
+     "en": "to operate"
+    },
+    {
+     "id": "a-sprain",
+     "es": "un esguince",
+     "da": "en forstuvning",
+     "en": "a sprain"
+    },
+    {
+     "id": "the-gp",
+     "es": "el médico de cabecera",
+     "da": "den praktiserende læge",
+     "en": "the GP"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Lee el prospecto antes de tomar la medicina.",
+     "da": "Læs indlægssedlen, før du tager medicinen.",
+     "en": "Read the leaflet before taking the medicine."
+    },
+    {
+     "es": "Me hicieron una radiografía del tobillo.",
+     "da": "De tog et røntgenbillede af min ankel.",
+     "en": "They X-rayed my ankle."
+    },
+    {
+     "es": "Este medicamento puede tener efectos secundarios.",
+     "da": "Den her medicin kan have bivirkninger.",
+     "en": "This medicine can have side effects."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "En Dinamarca primero se llama a tu médico de cabecera («egen læge»). Fuera de horario se llama a la «lægevagt»; en la región de Copenhague es el 1813.",
+      "en": "In Denmark you first call your own GP (\"egen læge\"). Out of hours you call the \"lægevagt\"; in the Copenhagen region it is 1813."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "I Spanien hedder ens praktiserende læge «médico de cabecera», og man går til «el centro de salud».",
+      "en": "In Spain your GP is the «médico de cabecera», and you go to «el centro de salud»."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En el Reino Unido el médico de cabecera es el «GP» y la cita se pide en la «surgery».",
+      "da": "I Storbritannien hedder den praktiserende læge «GP», og man bestiller tid i «the surgery»."
+     }
+    }
+   ]
   }
  }
 }

@@ -161,6 +161,168 @@
      "en": "Can I try it on?"
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "cotton",
+     "es": "de algodón",
+     "da": "af bomuld",
+     "en": "cotton"
+    },
+    {
+     "id": "woollen",
+     "es": "de lana",
+     "da": "af uld",
+     "en": "woollen"
+    },
+    {
+     "id": "striped",
+     "es": "de rayas",
+     "da": "stribet",
+     "en": "striped"
+    },
+    {
+     "id": "checked",
+     "es": "de cuadros",
+     "da": "ternet",
+     "en": "checked"
+    },
+    {
+     "id": "to-be-too-loose",
+     "es": "quedar ancho",
+     "da": "at være for stor",
+     "en": "to be too loose"
+    },
+    {
+     "id": "to-be-too-tight",
+     "es": "quedar estrecho",
+     "da": "at være for stram",
+     "en": "to be too tight"
+    },
+    {
+     "id": "the-trainers",
+     "es": "las zapatillas de deporte",
+     "da": "kondiskoene",
+     "en": "the trainers"
+    },
+    {
+     "id": "the-high-heels",
+     "es": "los zapatos de tacón",
+     "da": "de højhælede sko",
+     "en": "the high heels"
+    },
+    {
+     "id": "to-sew",
+     "es": "coser",
+     "da": "at sy",
+     "en": "to sew"
+    },
+    {
+     "id": "the-raincoat",
+     "es": "el impermeable",
+     "da": "regnfrakken",
+     "en": "the raincoat"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Estos pantalones me quedan estrechos.",
+     "da": "De her bukser er for stramme.",
+     "en": "These trousers are too tight."
+    },
+    {
+     "es": "Busco un jersey de lana para el invierno.",
+     "da": "Jeg leder efter en uldsweater til vinteren.",
+     "en": "I'm looking for a woollen jumper for the winter."
+    },
+    {
+     "es": "Llevaba una camisa de cuadros.",
+     "da": "Han havde en ternet skjorte på.",
+     "en": "He was wearing a checked shirt."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-accessories",
+     "es": "los complementos",
+     "da": "tilbehøret",
+     "en": "the accessories"
+    },
+    {
+     "id": "patterned",
+     "es": "estampado",
+     "da": "mønstret",
+     "en": "patterned"
+    },
+    {
+     "id": "creased",
+     "es": "arrugado",
+     "da": "krøllet",
+     "en": "creased"
+    },
+    {
+     "id": "to-shrink",
+     "es": "encoger",
+     "da": "at krympe",
+     "en": "to shrink"
+    },
+    {
+     "id": "to-dry-clean",
+     "es": "limpiar en seco",
+     "da": "at rense",
+     "en": "to dry-clean"
+    },
+    {
+     "id": "the-zip",
+     "es": "la cremallera",
+     "da": "lynlåsen",
+     "en": "the zip"
+    },
+    {
+     "id": "the-hanger",
+     "es": "la percha",
+     "da": "bøjlen",
+     "en": "the hanger"
+    },
+    {
+     "id": "old-fashioned",
+     "es": "pasado de moda",
+     "da": "umoderne",
+     "en": "old-fashioned"
+    },
+    {
+     "id": "to-suit",
+     "es": "favorecer",
+     "da": "at klæde",
+     "en": "to suit"
+    },
+    {
+     "id": "second-hand",
+     "es": "de segunda mano",
+     "da": "brugt",
+     "en": "second-hand"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Ese color te favorece mucho.",
+     "da": "Den farve klæder dig rigtig godt.",
+     "en": "That colour really suits you."
+    },
+    {
+     "es": "El jersey encogió en la lavadora.",
+     "da": "Sweateren krympede i vaskemaskinen.",
+     "en": "The jumper shrank in the washing machine."
+    },
+    {
+     "es": "Compro casi toda mi ropa de segunda mano.",
+     "da": "Jeg køber næsten alt mit tøj brugt.",
+     "en": "I buy almost all my clothes second-hand."
+    }
+   ]
   }
  }
 }

@@ -161,6 +161,168 @@
      "en": "My suitcase hasn't arrived."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "the-luggage",
+     "es": "el equipaje",
+     "da": "bagagen",
+     "en": "the luggage"
+    },
+    {
+     "id": "the-hand-luggage",
+     "es": "el equipaje de mano",
+     "da": "håndbagagen",
+     "en": "the hand luggage"
+    },
+    {
+     "id": "to-change-a-ticket",
+     "es": "cambiar un billete",
+     "da": "at ombooke en billet",
+     "en": "to change a ticket"
+    },
+    {
+     "id": "to-go-on-a-cruise",
+     "es": "hacer un crucero",
+     "da": "at tage på krydstogt",
+     "en": "to go on a cruise"
+    },
+    {
+     "id": "the-business-trip",
+     "es": "el viaje de trabajo",
+     "da": "forretningsrejsen",
+     "en": "the business trip"
+    },
+    {
+     "id": "to-go-sightseeing",
+     "es": "hacer turismo",
+     "da": "at se seværdigheder",
+     "en": "to go sightseeing"
+    },
+    {
+     "id": "the-accommodation",
+     "es": "el alojamiento",
+     "da": "indkvarteringen",
+     "en": "the accommodation"
+    },
+    {
+     "id": "the-hostel",
+     "es": "el albergue",
+     "da": "vandrerhjemmet",
+     "en": "the hostel"
+    },
+    {
+     "id": "the-bureau-de-change",
+     "es": "la casa de cambio",
+     "da": "vekselkontoret",
+     "en": "the bureau de change"
+    },
+    {
+     "id": "the-high-season",
+     "es": "la temporada alta",
+     "da": "højsæsonen",
+     "en": "the high season"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Solo llevo equipaje de mano.",
+     "da": "Jeg har kun håndbagage med.",
+     "en": "I only have hand luggage."
+    },
+    {
+     "es": "En temporada alta todo es más caro.",
+     "da": "I højsæsonen er alt dyrere.",
+     "en": "In high season everything is more expensive."
+    },
+    {
+     "es": "¿Puedo cambiar el billete para el jueves?",
+     "da": "Kan jeg ombooke billetten til torsdag?",
+     "en": "Can I change the ticket to Thursday?"
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-honeymoon",
+     "es": "el viaje de novios",
+     "da": "bryllupsrejsen",
+     "en": "the honeymoon"
+    },
+    {
+     "id": "rural-tourism",
+     "es": "el turismo rural",
+     "da": "ferie på landet",
+     "en": "rural tourism"
+    },
+    {
+     "id": "the-itinerary",
+     "es": "el itinerario",
+     "da": "ruten",
+     "en": "the itinerary"
+    },
+    {
+     "id": "the-left-luggage-office",
+     "es": "la consigna",
+     "da": "bagageopbevaringen",
+     "en": "the left-luggage office"
+    },
+    {
+     "id": "to-camp",
+     "es": "acampar",
+     "da": "at slå lejr",
+     "en": "to camp"
+    },
+    {
+     "id": "with-a-sea-view",
+     "es": "con vistas al mar",
+     "da": "med havudsigt",
+     "en": "with a sea view"
+    },
+    {
+     "id": "the-destination",
+     "es": "el destino",
+     "da": "rejsemålet",
+     "en": "the destination"
+    },
+    {
+     "id": "to-go-backpacking",
+     "es": "viajar de mochilero",
+     "da": "at rejse med rygsæk",
+     "en": "to go backpacking"
+    },
+    {
+     "id": "the-jet-lag",
+     "es": "el desfase horario",
+     "da": "jetlagget",
+     "en": "the jet lag"
+    },
+    {
+     "id": "the-stay",
+     "es": "la estancia",
+     "da": "opholdet",
+     "en": "the stay"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Pedimos una habitación con vistas al mar.",
+     "da": "Vi bad om et værelse med havudsigt.",
+     "en": "We asked for a room with a sea view."
+    },
+    {
+     "es": "Dejamos las maletas en la consigna.",
+     "da": "Vi efterlod kufferterne i bagageopbevaringen.",
+     "en": "We left our suitcases at the left-luggage office."
+    },
+    {
+     "es": "Todavía tengo desfase horario.",
+     "da": "Jeg har stadig jetlag.",
+     "en": "I still have jet lag."
+    }
+   ]
   }
  }
 }

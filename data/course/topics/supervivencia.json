@@ -161,6 +161,168 @@
      "en": "In an emergency, call 112."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "i-ve-lost-my-wallet",
+     "es": "he perdido la cartera",
+     "da": "jeg har mistet min pung",
+     "en": "I've lost my wallet"
+    },
+    {
+     "id": "i-ve-been-robbed",
+     "es": "me han robado",
+     "da": "jeg er blevet bestjålet",
+     "en": "I've been robbed"
+    },
+    {
+     "id": "the-police-station",
+     "es": "la comisaría",
+     "da": "politistationen",
+     "en": "the police station"
+    },
+    {
+     "id": "to-make-a-complaint",
+     "es": "poner una queja",
+     "da": "at klage",
+     "en": "to make a complaint"
+    },
+    {
+     "id": "would-you-mind",
+     "es": "¿Le importaría…?",
+     "da": "Vil du være så venlig at …?",
+     "en": "Would you mind …?"
+    },
+    {
+     "id": "it-doesn-t-work",
+     "es": "no funciona",
+     "da": "den virker ikke",
+     "en": "it doesn't work"
+    },
+    {
+     "id": "what-would-you-recommend",
+     "es": "¿Qué me recomienda?",
+     "da": "Hvad vil du anbefale?",
+     "en": "What would you recommend?"
+    },
+    {
+     "id": "to-be-in-a-hurry",
+     "es": "tener prisa",
+     "da": "at have travlt",
+     "en": "to be in a hurry"
+    },
+    {
+     "id": "sorry-to-bother-you",
+     "es": "disculpe la molestia",
+     "da": "undskyld forstyrrelsen",
+     "en": "sorry to bother you"
+    },
+    {
+     "id": "could-i-speak-to-the-person-in-charge",
+     "es": "¿Podría hablar con el responsable?",
+     "da": "Må jeg tale med den ansvarlige?",
+     "en": "Could I speak to the person in charge?"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Perdone, creo que hay un error en la factura.",
+     "da": "Undskyld, jeg tror, der er en fejl i regningen.",
+     "en": "Excuse me, I think there's a mistake in the bill."
+    },
+    {
+     "es": "Me han robado el móvil en el autobús.",
+     "da": "Min mobil er blevet stjålet i bussen.",
+     "en": "My phone was stolen on the bus."
+    },
+    {
+     "es": "¿Le importaría hablar un poco más despacio?",
+     "da": "Vil du tale lidt langsommere?",
+     "en": "Would you mind speaking a bit more slowly?"
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "to-report-something-to-the-police",
+     "es": "poner una denuncia",
+     "da": "at anmelde noget til politiet",
+     "en": "to report something to the police"
+    },
+    {
+     "id": "the-complaint-form",
+     "es": "la hoja de reclamaciones",
+     "da": "klageskemaet",
+     "en": "the complaint form"
+    },
+    {
+     "id": "to-demand",
+     "es": "exigir",
+     "da": "at kræve",
+     "en": "to demand"
+    },
+    {
+     "id": "a-refund",
+     "es": "un reembolso",
+     "da": "en refusion",
+     "en": "a refund"
+    },
+    {
+     "id": "the-warranty",
+     "es": "la garantía",
+     "da": "garantien",
+     "en": "the warranty"
+    },
+    {
+     "id": "a-misunderstanding",
+     "es": "un malentendido",
+     "da": "en misforståelse",
+     "en": "a misunderstanding"
+    },
+    {
+     "id": "to-clarify",
+     "es": "aclarar",
+     "da": "at afklare",
+     "en": "to clarify"
+    },
+    {
+     "id": "to-be-stranded",
+     "es": "quedarse tirado",
+     "da": "at sidde fast",
+     "en": "to be stranded"
+    },
+    {
+     "id": "the-compensation",
+     "es": "la indemnización",
+     "da": "erstatningen",
+     "en": "the compensation"
+    },
+    {
+     "id": "who-should-i-contact",
+     "es": "¿A quién debo dirigirme?",
+     "da": "Hvem skal jeg henvende mig til?",
+     "en": "Who should I contact?"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Quiero que me devuelvan el dinero.",
+     "da": "Jeg vil gerne have pengene tilbage.",
+     "en": "I'd like my money back."
+    },
+    {
+     "es": "Creo que ha habido un malentendido.",
+     "da": "Jeg tror, der er sket en misforståelse.",
+     "en": "I think there's been a misunderstanding."
+    },
+    {
+     "es": "Nos quedamos tirados en la autopista.",
+     "da": "Vi sad fast på motorvejen.",
+     "en": "We were stranded on the motorway."
+    }
+   ]
   }
  }
 }

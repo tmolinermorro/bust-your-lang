@@ -1,0 +1,191 @@
+{
+ "title": {
+  "es": "Artículos",
+  "en": "Articles",
+  "da": "Artikler"
+ },
+ "theory": {
+  "es": [
+   "«a» va delante de sonido consonante y «an» delante de sonido vocal: a car, an apple, an hour, a university.",
+   "«the» se usa con algo concreto o ya mencionado: I bought a book. The book is great.",
+   "Con instrumentos musicales se usa «the»: She plays the piano."
+  ],
+  "da": [
+   "«a» står foran konsonantlyd og «an» foran vokallyd: a car, an apple, an hour, a university.",
+   "«the» bruges om noget bestemt eller allerede nævnt: I bought a book. The book is great.",
+   "Ved musikinstrumenter bruger man «the»: She plays the piano."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "She's ___ engineer.",
+   "answer": [
+    "an"
+   ],
+   "options": [
+    "an",
+    "a",
+    "the",
+    "some"
+   ],
+   "tr": {
+    "es": "Es ingeniera.",
+    "da": "Hun er ingeniør."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I waited for ___ hour.",
+   "answer": [
+    "an"
+   ],
+   "options": [
+    "an",
+    "a",
+    "some",
+    "any"
+   ],
+   "tr": {
+    "es": "Esperé una hora.",
+    "da": "Jeg ventede i en time."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "He's ___ university student.",
+   "answer": [
+    "a"
+   ],
+   "options": [
+    "a",
+    "an",
+    "the",
+    "some"
+   ],
+   "tr": {
+    "es": "Es estudiante universitario.",
+    "da": "Han er universitetsstuderende."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Can you close ___ door, please?",
+   "answer": [
+    "the"
+   ],
+   "options": [
+    "the",
+    "a",
+    "an",
+    "some"
+   ],
+   "tr": {
+    "es": "¿Puedes cerrar la puerta, por favor?",
+    "da": "Vil du lukke døren?"
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I bought a book. ___ book is great.",
+   "answer": [
+    "The"
+   ],
+   "options": [
+    "The",
+    "A",
+    "An",
+    "Some"
+   ],
+   "tr": {
+    "es": "Compré un libro. El libro es genial.",
+    "da": "Jeg købte en bog. Bogen er fantastisk."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ sun is shining.",
+   "answer": [
+    "The"
+   ],
+   "options": [
+    "The",
+    "A",
+    "An",
+    "Some"
+   ],
+   "tr": {
+    "es": "Brilla el sol.",
+    "da": "Solen skinner."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "She plays ___ piano.",
+   "answer": [
+    "the"
+   ],
+   "options": [
+    "the",
+    "a",
+    "an",
+    "some"
+   ],
+   "tr": {
+    "es": "Toca el piano.",
+    "da": "Hun spiller klaver."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "It's ___ honest mistake.",
+   "answer": [
+    "an"
+   ],
+   "options": [
+    "an",
+    "a",
+    "the",
+    "some"
+   ],
+   "tr": {
+    "es": "Es un error sin mala intención.",
+    "da": "Det er en ærlig fejl."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "There's ___ cat in the garden.",
+   "answer": [
+    "a"
+   ],
+   "options": [
+    "a",
+    "an",
+    "any",
+    "much"
+   ],
+   "tr": {
+    "es": "Hay un gato en el jardín.",
+    "da": "Der er en kat i haven."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "What ___ beautiful day!",
+   "answer": [
+    "a"
+   ],
+   "options": [
+    "a",
+    "an",
+    "the",
+    "some"
+   ],
+   "tr": {
+    "es": "¡Qué día tan bonito!",
+    "da": "Sikke en dejlig dag!"
+   }
+  }
+ ]
+}

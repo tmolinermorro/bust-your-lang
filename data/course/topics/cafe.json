@@ -308,6 +308,191 @@
      "en": "A cup of tea and a piece of cake, please."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "to-go-for-tapas",
+     "es": "ir de tapas",
+     "da": "at gå ud og spise tapas",
+     "en": "to go for tapas"
+    },
+    {
+     "id": "a-portion",
+     "es": "una ración",
+     "da": "en portion",
+     "en": "a portion"
+    },
+    {
+     "id": "skimmed-milk",
+     "es": "la leche desnatada",
+     "da": "skummetmælken",
+     "en": "skimmed milk"
+    },
+    {
+     "id": "oat-milk",
+     "es": "leche de avena",
+     "da": "havremælk",
+     "en": "oat milk"
+    },
+    {
+     "id": "a-latte",
+     "es": "un café con leche",
+     "da": "en café latte",
+     "en": "a latte"
+    },
+    {
+     "id": "the-terrace",
+     "es": "la terraza",
+     "da": "udeserveringen",
+     "en": "the terrace"
+    },
+    {
+     "id": "to-buy-a-round",
+     "es": "invitar a una ronda",
+     "da": "at give en omgang",
+     "en": "to buy a round"
+    },
+    {
+     "id": "the-bar-counter",
+     "es": "la barra",
+     "da": "baren",
+     "en": "the bar counter"
+    },
+    {
+     "id": "a-sandwich",
+     "es": "un bocadillo",
+     "da": "en sandwich",
+     "en": "a sandwich"
+    },
+    {
+     "id": "decaf",
+     "es": "descafeinado",
+     "da": "koffeinfri",
+     "en": "decaf"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Hoy invito yo a esta ronda.",
+     "da": "Jeg giver denne omgang.",
+     "en": "This round's on me."
+    },
+    {
+     "es": "¿Os sentáis dentro o en la terraza?",
+     "da": "Vil I sidde inde eller ude?",
+     "en": "Are you sitting inside or on the terrace?"
+    },
+    {
+     "es": "Un café con leche de avena, por favor.",
+     "da": "En kaffe med havremælk, tak.",
+     "en": "A coffee with oat milk, please."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "En las cafeterías danesas se pide y se paga en la barra antes de sentarse, y no se espera propina.",
+      "en": "In Danish cafés you order and pay at the counter before sitting down, and tips are not expected."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "I Spanien betaler man tit, når man går, og man efterlader gerne lidt småpenge.",
+      "en": "In Spain you often pay when you leave, and people like to leave a little change."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En los pubs británicos se pide en la barra y cada uno paga su ronda (round).",
+      "da": "På britiske pubber bestiller man i baren, og man skiftes til at give en omgang (round)."
+     }
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "roasted",
+     "es": "tostado",
+     "da": "ristet",
+     "en": "roasted"
+    },
+    {
+     "id": "the-coffee-beans",
+     "es": "los granos de café",
+     "da": "kaffebønnerne",
+     "en": "the coffee beans"
+    },
+    {
+     "id": "ground",
+     "es": "molido",
+     "da": "malet",
+     "en": "ground"
+    },
+    {
+     "id": "the-aroma",
+     "es": "el aroma",
+     "da": "duften",
+     "en": "the aroma"
+    },
+    {
+     "id": "bitter",
+     "es": "amargo",
+     "da": "bitter",
+     "en": "bitter"
+    },
+    {
+     "id": "strong",
+     "es": "cargado",
+     "da": "stærk",
+     "en": "strong"
+    },
+    {
+     "id": "weak",
+     "es": "aguado",
+     "da": "tynd",
+     "en": "weak"
+    },
+    {
+     "id": "chatting-after-a-meal",
+     "es": "la sobremesa",
+     "da": "snakken efter maden",
+     "en": "chatting after a meal"
+    },
+    {
+     "id": "to-have-a-snack",
+     "es": "picar algo",
+     "da": "at spise lidt",
+     "en": "to have a snack"
+    },
+    {
+     "id": "to-meet-for-coffee",
+     "es": "quedar para un café",
+     "da": "at mødes til en kop kaffe",
+     "en": "to meet for coffee"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Este café está demasiado cargado para mí.",
+     "da": "Den her kaffe er for stærk til mig.",
+     "en": "This coffee is too strong for me."
+    },
+    {
+     "es": "En España la sobremesa puede durar horas.",
+     "da": "I Spanien kan snakken efter maden vare i timevis.",
+     "en": "In Spain, chatting after a meal can last for hours."
+    },
+    {
+     "es": "¿Quedamos para un café la semana que viene?",
+     "da": "Skal vi mødes til en kop kaffe i næste uge?",
+     "en": "Shall we meet for coffee next week?"
+    }
+   ]
   }
  }
 }

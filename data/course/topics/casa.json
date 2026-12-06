@@ -161,6 +161,191 @@
      "en": "My neighbour is very nice."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "the-mortgage",
+     "es": "la hipoteca",
+     "da": "boliglånet",
+     "en": "the mortgage"
+    },
+    {
+     "id": "to-view-a-flat",
+     "es": "visitar un piso",
+     "da": "at se en lejlighed",
+     "en": "to view a flat"
+    },
+    {
+     "id": "the-electricity-bill",
+     "es": "la factura de la luz",
+     "da": "elregningen",
+     "en": "the electricity bill"
+    },
+    {
+     "id": "the-move",
+     "es": "la mudanza",
+     "da": "flytningen",
+     "en": "the move"
+    },
+    {
+     "id": "bright",
+     "es": "luminoso",
+     "da": "lys",
+     "en": "bright"
+    },
+    {
+     "id": "to-do-the-washing-up",
+     "es": "fregar los platos",
+     "da": "at vaske op",
+     "en": "to do the washing-up"
+    },
+    {
+     "id": "to-vacuum",
+     "es": "pasar el aspirador",
+     "da": "at støvsuge",
+     "en": "to vacuum"
+    },
+    {
+     "id": "to-hang-out-the-washing",
+     "es": "tender la ropa",
+     "da": "at hænge vasketøj op",
+     "en": "to hang out the washing"
+    },
+    {
+     "id": "the-outskirts",
+     "es": "las afueras",
+     "da": "udkanten af byen",
+     "en": "the outskirts"
+    },
+    {
+     "id": "the-block-of-flats",
+     "es": "el bloque de pisos",
+     "da": "boligblokken",
+     "en": "the block of flats"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "El piso es pequeño pero muy luminoso.",
+     "da": "Lejligheden er lille, men meget lys.",
+     "en": "The flat is small but very bright."
+    },
+    {
+     "es": "Hoy me toca pasar el aspirador.",
+     "da": "I dag er det min tur til at støvsuge.",
+     "en": "Today it's my turn to vacuum."
+    },
+    {
+     "es": "Vivimos en las afueras de la ciudad.",
+     "da": "Vi bor i udkanten af byen.",
+     "en": "We live on the outskirts of the city."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-penthouse",
+     "es": "el ático",
+     "da": "penthouselejligheden",
+     "en": "the penthouse"
+    },
+    {
+     "id": "the-country-house",
+     "es": "la casa de campo",
+     "da": "landstedet",
+     "en": "the country house"
+    },
+    {
+     "id": "cosy",
+     "es": "acogedor",
+     "da": "hyggelig",
+     "en": "cosy"
+    },
+    {
+     "id": "spacious",
+     "es": "espacioso",
+     "da": "rummelig",
+     "en": "spacious"
+    },
+    {
+     "id": "to-renovate",
+     "es": "reformar",
+     "da": "at renovere",
+     "en": "to renovate"
+    },
+    {
+     "id": "the-estate-agent",
+     "es": "la inmobiliaria",
+     "da": "ejendomsmægleren",
+     "en": "the estate agent"
+    },
+    {
+     "id": "the-residents-association",
+     "es": "la comunidad de vecinos",
+     "da": "ejerforeningen",
+     "en": "the residents' association"
+    },
+    {
+     "id": "to-face-the-street",
+     "es": "dar a la calle",
+     "da": "at vende ud mod gaden",
+     "en": "to face the street"
+    },
+    {
+     "id": "the-service-charges",
+     "es": "los gastos de comunidad",
+     "da": "fællesudgifterne",
+     "en": "the service charges"
+    },
+    {
+     "id": "the-deposit",
+     "es": "el depósito",
+     "da": "depositummet",
+     "en": "the deposit"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "El dormitorio da a un patio tranquilo.",
+     "da": "Soveværelset vender ud mod en stille gård.",
+     "en": "The bedroom faces a quiet courtyard."
+    },
+    {
+     "es": "Queremos reformar la cocina este verano.",
+     "da": "Vi vil renovere køkkenet i sommer.",
+     "en": "We want to renovate the kitchen this summer."
+    },
+    {
+     "es": "Hay que pagar tres meses de depósito.",
+     "da": "Man skal betale tre måneders depositum.",
+     "en": "You have to pay three months' deposit."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "«Hyggelig» no tiene traducción exacta: acogedor, agradable, con buen ambiente.",
+      "en": "\"Hyggelig\" has no exact translation: cosy, pleasant, with a nice atmosphere."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "«Acogedor» er det nærmeste, spansk kommer på «hyggelig».",
+      "en": "«Acogedor» is the closest Spanish gets to \"cosy\"."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "«Cosy» (británico) o «cozy» (americano): la misma palabra con dos grafías.",
+      "da": "«Cosy» (britisk) eller «cozy» (amerikansk): samme ord, to stavemåder."
+     }
+    }
+   ]
   }
  }
 }

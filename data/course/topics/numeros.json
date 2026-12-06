@@ -207,6 +207,191 @@
      }
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "the-percentage",
+     "es": "el porcentaje",
+     "da": "procentdelen",
+     "en": "the percentage"
+    },
+    {
+     "id": "half",
+     "es": "la mitad",
+     "da": "halvdelen",
+     "en": "half"
+    },
+    {
+     "id": "a-third",
+     "es": "un tercio",
+     "da": "en tredjedel",
+     "en": "a third"
+    },
+    {
+     "id": "double",
+     "es": "el doble",
+     "da": "det dobbelte",
+     "en": "double"
+    },
+    {
+     "id": "a-discount",
+     "es": "un descuento",
+     "da": "en rabat",
+     "en": "a discount"
+    },
+    {
+     "id": "to-pay-cash",
+     "es": "pagar al contado",
+     "da": "at betale kontant",
+     "en": "to pay cash"
+    },
+    {
+     "id": "to-pay-by-card",
+     "es": "pagar con tarjeta",
+     "da": "at betale med kort",
+     "en": "to pay by card"
+    },
+    {
+     "id": "the-receipt",
+     "es": "el recibo",
+     "da": "kvitteringen",
+     "en": "the receipt"
+    },
+    {
+     "id": "about-twenty",
+     "es": "unos veinte",
+     "da": "omkring tyve",
+     "en": "about twenty"
+    },
+    {
+     "id": "a-million",
+     "es": "un millón",
+     "da": "en million",
+     "en": "a million"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Hay un descuento del veinte por ciento.",
+     "da": "Der er tyve procent rabat.",
+     "en": "There's a twenty per cent discount."
+    },
+    {
+     "es": "¿Puedo pagar con tarjeta?",
+     "da": "Kan jeg betale med kort?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "es": "La mitad de los alumnos viene en bici.",
+     "da": "Halvdelen af eleverne kommer på cykel.",
+     "en": "Half of the students come by bike."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "Recuerda: 50 halvtreds, 60 tres, 70 halvfjerds, 80 firs, 90 halvfems. Y las unidades van primero: 25 = femogtyve.",
+      "en": "Remember: 50 halvtreds, 60 tres, 70 halvfjerds, 80 firs, 90 halvfems. And units come first: 25 = femogtyve."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "På spansk hedder 1.000 «mil» og 1.000.000 «un millón»: un millón de personas.",
+      "en": "In Spanish 1,000 is «mil» and 1,000,000 is «un millón»: un millón de personas."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En inglés los miles llevan coma (1,000) y los decimales punto (2.5).",
+      "da": "På engelsk skrives tusinder med komma (1,000) og decimaler med punktum (2.5)."
+     }
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-budget",
+     "es": "el presupuesto",
+     "da": "budgettet",
+     "en": "the budget"
+    },
+    {
+     "id": "vat",
+     "es": "el IVA",
+     "da": "momsen",
+     "en": "VAT"
+    },
+    {
+     "id": "the-interest",
+     "es": "los intereses",
+     "da": "renterne",
+     "en": "the interest"
+    },
+    {
+     "id": "a-loan",
+     "es": "un préstamo",
+     "da": "et lån",
+     "en": "a loan"
+    },
+    {
+     "id": "to-save",
+     "es": "ahorrar",
+     "da": "at spare op",
+     "en": "to save"
+    },
+    {
+     "id": "to-make-a-transfer",
+     "es": "hacer una transferencia",
+     "da": "at overføre penge",
+     "en": "to make a transfer"
+    },
+    {
+     "id": "the-invoice",
+     "es": "la factura",
+     "da": "fakturaen",
+     "en": "the invoice"
+    },
+    {
+     "id": "approximately",
+     "es": "aproximadamente",
+     "da": "cirka",
+     "en": "approximately"
+    },
+    {
+     "id": "to-rise",
+     "es": "subir",
+     "da": "at stige",
+     "en": "to rise"
+    },
+    {
+     "id": "to-fall",
+     "es": "bajar",
+     "da": "at falde",
+     "en": "to fall"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Los precios han subido un cinco por ciento.",
+     "da": "Priserne er steget med fem procent.",
+     "en": "Prices have risen by five per cent."
+    },
+    {
+     "es": "Estoy ahorrando para un piso.",
+     "da": "Jeg sparer op til en lejlighed.",
+     "en": "I'm saving for a flat."
+    },
+    {
+     "es": "¿El precio incluye el IVA?",
+     "da": "Er momsen inkluderet i prisen?",
+     "en": "Does the price include VAT?"
+    }
+   ]
   }
  }
 }

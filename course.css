@@ -111,3 +111,11 @@
 .c-row .sel{background:var(--soft)}
 .c-gap{margin-top:16px}
 @media (prefers-reduced-motion:reduce){.c-bub,.shake,.c-m.shake{animation:none}}
+.c-na{opacity:.62}
+.c-na small{font-style:italic}
+.c-tog small{display:block;font-weight:400;color:var(--mut);font-size:.82rem}
+.c-st.is-opt .c-dot{border-style:dashed}
+.c-blank{display:inline-block;min-width:3.2em;border-bottom:2px solid var(--acc);color:transparent}
+.c-gapq{font-size:1.25rem;line-height:1.5}
+.c-read{font-size:1.05rem;line-height:1.6;background:var(--soft);border-radius:12px;padding:12px 14px;margin:8px 0}
+.c-body [hidden]{display:none!important}

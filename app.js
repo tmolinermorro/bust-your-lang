@@ -340,7 +340,7 @@ async function bonus(pair) {
   const it = items[n];
   const ok = /^(playlist|track|album|artist)\/[A-Za-z0-9]+$/;
   show(
-    el('button', { class: 'back', onclick: () => pairScreen(pair) }, '← ' + t('back')),
+    el('button', { class: 'back', onclick: () => courseHome() }, '← ' + t('back')),
     el('h1', {}, '♪ ' + t('bonus')),
     el('p', { class: 'sub' }, t('bonusSub')),
     it ? el('div', { class: 'music' },
@@ -352,7 +352,7 @@ async function bonus(pair) {
     ) : el('p', { class: 'sub' }, t('nothing')),
     el('div', { class: 'list' },
       items.length > 1 ? el('button', { onclick: () => bonus(pair) }, t('another')) : '',
-      el('button', { onclick: () => pairScreen(pair) }, t('back')))
+      el('button', { onclick: () => courseHome() }, t('back')))
   );
 }
 

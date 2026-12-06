@@ -1,0 +1,208 @@
+{
+ "title": {
+  "es": "Conjunciones",
+  "en": "Conjunctions",
+  "da": "Konjunktioner"
+ },
+ "theory": {
+  "da": [
+   "Sideordnende konjunktioner (y, o, pero, así que) binder sætninger sammen.",
+   "«y» bliver til «e» foran i- og hi-lyd (padres e hijos), og «o» bliver til «u» foran o- og ho-lyd (siete u ocho).",
+   "Nogle konjunktioner kræver konjunktiv: «cuando» om fremtiden (cuando llegues) og «aunque» om noget, man ikke ved."
+  ],
+  "en": [
+   "Coordinating conjunctions (y, o, pero, así que) join clauses.",
+   "«y» becomes «e» before an i- or hi- sound (padres e hijos), and «o» becomes «u» before an o- or ho- sound (siete u ocho).",
+   "Some conjunctions take the subjunctive: «cuando» about the future (cuando llegues) and «aunque» about something unknown."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "No puedo ir ___ estoy enfermo.",
+   "answer": [
+    "porque"
+   ],
+   "options": [
+    "porque",
+    "pero",
+    "y",
+    "o"
+   ],
+   "tr": {
+    "da": "Jeg kan ikke komme, fordi jeg er syg.",
+    "en": "I can't go because I'm ill."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "¿Quieres té ___ café?",
+   "answer": [
+    "o"
+   ],
+   "options": [
+    "o",
+    "y",
+    "pero",
+    "porque"
+   ],
+   "tr": {
+    "da": "Vil du have te eller kaffe?",
+    "en": "Would you like tea or coffee?"
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Llueve, ___ vamos a dar un paseo.",
+   "answer": [
+    "pero"
+   ],
+   "options": [
+    "pero",
+    "porque",
+    "o",
+    "si"
+   ],
+   "tr": {
+    "da": "Det regner, men vi går en tur.",
+    "en": "It's raining, but we're going for a walk."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ hace buen tiempo, vamos a la playa.",
+   "answer": [
+    "Si"
+   ],
+   "options": [
+    "Si",
+    "Porque",
+    "Pero",
+    "O"
+   ],
+   "tr": {
+    "da": "Hvis det er godt vejr, tager vi til stranden.",
+    "en": "If the weather is nice, we'll go to the beach."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Te llamo cuando ___ a casa.",
+   "answer": [
+    "llegue"
+   ],
+   "options": [
+    "llegue",
+    "llego",
+    "llegaré",
+    "llegar"
+   ],
+   "tr": {
+    "da": "Jeg ringer til dig, når jeg kommer hjem.",
+    "en": "I'll call you when I get home."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Vienen padres ___ hijos.",
+   "answer": [
+    "e"
+   ],
+   "options": [
+    "e",
+    "y",
+    "o",
+    "u"
+   ],
+   "tr": {
+    "da": "Der kommer forældre og børn.",
+    "en": "Parents and children are coming."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Somos siete ___ ocho personas.",
+   "answer": [
+    "u"
+   ],
+   "options": [
+    "u",
+    "o",
+    "y",
+    "e"
+   ],
+   "tr": {
+    "da": "Vi er syv eller otte personer.",
+    "en": "There are seven or eight of us."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Dice ___ está cansada.",
+   "answer": [
+    "que"
+   ],
+   "options": [
+    "que",
+    "como",
+    "si",
+    "cual"
+   ],
+   "tr": {
+    "da": "Hun siger, at hun er træt.",
+    "en": "She says that she's tired."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Fue a trabajar ___ estaba enfermo.",
+   "answer": [
+    "aunque"
+   ],
+   "options": [
+    "aunque",
+    "porque",
+    "si",
+    "cuando"
+   ],
+   "tr": {
+    "da": "Han gik på arbejde, selvom han var syg.",
+    "en": "He went to work although he was ill."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Tenía hambre, ___ me comí un bocadillo.",
+   "answer": [
+    "así que"
+   ],
+   "options": [
+    "así que",
+    "aunque",
+    "si",
+    "porque"
+   ],
+   "tr": {
+    "da": "Jeg var sulten, så jeg spiste en sandwich.",
+    "en": "I was hungry, so I ate a sandwich."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Yo cocino ___ tú pones la mesa.",
+   "answer": [
+    "mientras"
+   ],
+   "options": [
+    "mientras",
+    "pero",
+    "si",
+    "que"
+   ],
+   "tr": {
+    "da": "Jeg laver mad, mens du dækker bord.",
+    "en": "I'll cook while you lay the table."
+   }
+  }
+ ]
+}

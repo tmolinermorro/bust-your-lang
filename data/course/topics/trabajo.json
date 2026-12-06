@@ -161,6 +161,191 @@
      "en": "I'll send you an email."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "to-write-a-report",
+     "es": "hacer un informe",
+     "da": "at skrive en rapport",
+     "en": "to write a report"
+    },
+    {
+     "id": "to-serve-customers",
+     "es": "atender a los clientes",
+     "da": "at betjene kunderne",
+     "en": "to serve customers"
+    },
+    {
+     "id": "the-job-advert",
+     "es": "el anuncio de trabajo",
+     "da": "jobopslaget",
+     "en": "the job advert"
+    },
+    {
+     "id": "the-cover-letter",
+     "es": "la carta de presentación",
+     "da": "ansøgningen",
+     "en": "the cover letter"
+    },
+    {
+     "id": "to-sign-a-contract",
+     "es": "firmar un contrato",
+     "da": "at underskrive en kontrakt",
+     "en": "to sign a contract"
+    },
+    {
+     "id": "flexitime",
+     "es": "el horario flexible",
+     "da": "flekstiden",
+     "en": "flexitime"
+    },
+    {
+     "id": "to-go-on-strike",
+     "es": "hacer huelga",
+     "da": "at strejke",
+     "en": "to go on strike"
+    },
+    {
+     "id": "the-delivery-deadline",
+     "es": "el plazo de entrega",
+     "da": "afleveringsfristen",
+     "en": "the delivery deadline"
+    },
+    {
+     "id": "the-department",
+     "es": "el departamento",
+     "da": "afdelingen",
+     "en": "the department"
+    },
+    {
+     "id": "to-work-shifts",
+     "es": "trabajar por turnos",
+     "da": "at arbejde i skiftehold",
+     "en": "to work shifts"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Tengo que entregar el informe el viernes.",
+     "da": "Jeg skal aflevere rapporten på fredag.",
+     "en": "I have to hand in the report on Friday."
+    },
+    {
+     "es": "En mi empresa tenemos horario flexible.",
+     "da": "I mit firma har vi flekstid.",
+     "en": "At my company we have flexitime."
+    },
+    {
+     "es": "He visto un anuncio de trabajo interesante.",
+     "da": "Jeg har set et interessant jobopslag.",
+     "en": "I've seen an interesting job advert."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "to-be-self-employed",
+     "es": "trabajar como autónomo",
+     "da": "at være selvstændig",
+     "en": "to be self-employed"
+    },
+    {
+     "id": "the-permanent-contract",
+     "es": "el contrato indefinido",
+     "da": "den faste ansættelse",
+     "en": "the permanent contract"
+    },
+    {
+     "id": "the-temporary-contract",
+     "es": "el contrato temporal",
+     "da": "den midlertidige ansættelse",
+     "en": "the temporary contract"
+    },
+    {
+     "id": "the-probation-period",
+     "es": "el periodo de prueba",
+     "da": "prøvetiden",
+     "en": "the probation period"
+    },
+    {
+     "id": "to-lead-a-team",
+     "es": "coordinar un equipo",
+     "da": "at lede et team",
+     "en": "to lead a team"
+    },
+    {
+     "id": "the-recruitment-process",
+     "es": "el proceso de selección",
+     "da": "ansættelsesforløbet",
+     "en": "the recruitment process"
+    },
+    {
+     "id": "the-dismissal",
+     "es": "el despido",
+     "da": "fyringen",
+     "en": "the dismissal"
+    },
+    {
+     "id": "the-trade-union",
+     "es": "el sindicato",
+     "da": "fagforeningen",
+     "en": "the trade union"
+    },
+    {
+     "id": "maternity-leave",
+     "es": "la baja por maternidad",
+     "da": "barselsorloven",
+     "en": "maternity leave"
+    },
+    {
+     "id": "a-promotion",
+     "es": "un ascenso",
+     "da": "en forfremmelse",
+     "en": "a promotion"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Después del periodo de prueba me hicieron un contrato indefinido.",
+     "da": "Efter prøvetiden fik jeg en fast stilling.",
+     "en": "After the probation period I got a permanent contract."
+    },
+    {
+     "es": "Trabajo como autónoma desde hace dos años.",
+     "da": "Jeg har været selvstændig i to år.",
+     "en": "I've been self-employed for two years."
+    },
+    {
+     "es": "Le han ofrecido un ascenso.",
+     "da": "Hun har fået tilbudt en forfremmelse.",
+     "en": "She has been offered a promotion."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "En Dinamarca mucha gente está afiliada a una «fagforening» (sindicato) y a una «a-kasse», el seguro que paga los «dagpenge» si te quedas sin trabajo.",
+      "en": "In Denmark many people belong to a \"fagforening\" (union) and an \"a-kasse\", the fund that pays \"dagpenge\" if you lose your job."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "I Spanien hedder dagpenge «paro» i daglig tale: «estar en el paro», «cobrar el paro».",
+      "en": "In Spain unemployment benefit is called «paro» in everyday speech: «estar en el paro», «cobrar el paro»."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En inglés británico «to be made redundant» es perder el trabajo por recorte, no por culpa tuya.",
+      "da": "På britisk engelsk betyder «to be made redundant», at man bliver fyret pga. nedskæringer, ikke pga. egne fejl."
+     }
+    }
+   ]
   }
  }
 }

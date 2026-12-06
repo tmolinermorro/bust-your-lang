@@ -1,0 +1,189 @@
+{
+ "title": {
+  "es": "Preposiciones",
+  "en": "Prepositions",
+  "da": "Præpositioner"
+ },
+ "theory": {
+  "es": [
+   "«at» para horas y puntos concretos (at 6 o'clock, at the station), «on» para días y superficies (on Monday, on the table) e «in» para meses, años y espacios cerrados (in May, in the box).",
+   "Muchos verbos y adjetivos llevan una preposición fija: depend on, interested in, good at, afraid of."
+  ],
+  "da": [
+   "«at» om klokkeslæt og bestemte steder (at 6 o'clock, at the station), «on» om dage og overflader (on Monday, on the table) og «in» om måneder, år og lukkede rum (in May, in the box).",
+   "Mange verber og adjektiver har en fast præposition: depend on, interested in, good at, afraid of."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "The meeting is ___ Monday.",
+   "answer": [
+    "on"
+   ],
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "tr": {
+    "es": "La reunión es el lunes.",
+    "da": "Mødet er på mandag."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I was born ___ 1990.",
+   "answer": [
+    "in"
+   ],
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "tr": {
+    "es": "Nací en 1990.",
+    "da": "Jeg blev født i 1990."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "See you ___ 6 o'clock.",
+   "answer": [
+    "at"
+   ],
+   "options": [
+    "at",
+    "on",
+    "in",
+    "by"
+   ],
+   "tr": {
+    "es": "Nos vemos a las seis.",
+    "da": "Vi ses klokken seks."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "The keys are ___ the table.",
+   "answer": [
+    "on"
+   ],
+   "options": [
+    "on",
+    "at",
+    "in",
+    "to"
+   ],
+   "tr": {
+    "es": "Las llaves están en la mesa.",
+    "da": "Nøglerne ligger på bordet."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "She is good ___ maths.",
+   "answer": [
+    "at"
+   ],
+   "options": [
+    "at",
+    "in",
+    "on",
+    "for"
+   ],
+   "tr": {
+    "es": "Se le dan bien las matemáticas.",
+    "da": "Hun er god til matematik."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "It depends ___ the weather.",
+   "answer": [
+    "on"
+   ],
+   "options": [
+    "on",
+    "of",
+    "from",
+    "at"
+   ],
+   "tr": {
+    "es": "Depende del tiempo.",
+    "da": "Det afhænger af vejret."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I'm interested ___ history.",
+   "answer": [
+    "in"
+   ],
+   "options": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "tr": {
+    "es": "Me interesa la historia.",
+    "da": "Jeg er interesseret i historie."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "We're waiting ___ the bus.",
+   "answer": [
+    "for"
+   ],
+   "options": [
+    "for",
+    "to",
+    "on",
+    "at"
+   ],
+   "tr": {
+    "es": "Esperamos el autobús.",
+    "da": "Vi venter på bussen."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "He lives ___ London.",
+   "answer": [
+    "in"
+   ],
+   "options": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "tr": {
+    "es": "Vive en Londres.",
+    "da": "Han bor i London."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I'm afraid ___ spiders.",
+   "answer": [
+    "of"
+   ],
+   "options": [
+    "of",
+    "from",
+    "for",
+    "at"
+   ],
+   "tr": {
+    "es": "Me dan miedo las arañas.",
+    "da": "Jeg er bange for edderkopper."
+   }
+  }
+ ]
+}

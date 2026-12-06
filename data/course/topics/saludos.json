@@ -184,6 +184,191 @@
      "en": "I work as a teacher."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "to-shake-hands",
+     "es": "dar la mano",
+     "da": "at give hånd",
+     "en": "to shake hands"
+    },
+    {
+     "id": "to-give-a-hug",
+     "es": "dar un abrazo",
+     "da": "at give et kram",
+     "en": "to give a hug"
+    },
+    {
+     "id": "to-get-on-well",
+     "es": "llevarse bien",
+     "da": "at komme godt ud af det med hinanden",
+     "en": "to get on well"
+    },
+    {
+     "id": "an-acquaintance",
+     "es": "un conocido",
+     "da": "en bekendt",
+     "en": "an acquaintance"
+    },
+    {
+     "id": "to-introduce-yourself",
+     "es": "presentarse",
+     "da": "at præsentere sig",
+     "en": "to introduce yourself"
+    },
+    {
+     "id": "to-address-informally",
+     "es": "tutear",
+     "da": "at sige du",
+     "en": "to address informally"
+    },
+    {
+     "id": "long-time-no-see",
+     "es": "¡Cuánto tiempo!",
+     "da": "Det er længe siden!",
+     "en": "Long time no see!"
+    },
+    {
+     "id": "how-s-it-going",
+     "es": "¿Qué tal te va?",
+     "da": "Hvordan går det med dig?",
+     "en": "How's it going?"
+    },
+    {
+     "id": "to-send-regards",
+     "es": "dar recuerdos",
+     "da": "at hilse",
+     "en": "to send regards"
+    },
+    {
+     "id": "take-care",
+     "es": "¡Que te vaya bien!",
+     "da": "Hav det godt!",
+     "en": "Take care!"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Me alegro mucho de verte.",
+     "da": "Hvor er det dejligt at se dig.",
+     "en": "It's so good to see you."
+    },
+    {
+     "es": "Nos llevamos bien desde el primer día.",
+     "da": "Vi er kommet godt ud af det med hinanden fra første dag.",
+     "en": "We've got on well since day one."
+    },
+    {
+     "es": "Dale recuerdos a tu madre.",
+     "da": "Hils din mor.",
+     "en": "Give my regards to your mother."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "a-lifelong-friend",
+     "es": "un amigo de toda la vida",
+     "da": "en barndomsven",
+     "en": "a lifelong friend"
+    },
+    {
+     "id": "to-address-formally",
+     "es": "tratar de usted",
+     "da": "at sige De",
+     "en": "to address formally"
+    },
+    {
+     "id": "to-kiss-on-both-cheeks",
+     "es": "darse dos besos",
+     "da": "at give hinanden to kindkys",
+     "en": "to kiss on both cheeks"
+    },
+    {
+     "id": "to-socialise",
+     "es": "relacionarse",
+     "da": "at omgås",
+     "en": "to socialise"
+    },
+    {
+     "id": "politeness",
+     "es": "la cortesía",
+     "da": "høfligheden",
+     "en": "politeness"
+    },
+    {
+     "id": "to-network",
+     "es": "hacer contactos",
+     "da": "at skabe kontakter",
+     "en": "to network"
+    },
+    {
+     "id": "to-break-the-ice",
+     "es": "romper el hielo",
+     "da": "at bryde isen",
+     "en": "to break the ice"
+    },
+    {
+     "id": "the-first-impression",
+     "es": "la primera impresión",
+     "da": "førstehåndsindtrykket",
+     "en": "the first impression"
+    },
+    {
+     "id": "to-go-down-well",
+     "es": "caer en gracia",
+     "da": "at falde i god jord",
+     "en": "to go down well"
+    },
+    {
+     "id": "to-say-goodbye",
+     "es": "despedirse",
+     "da": "at sige farvel",
+     "en": "to say goodbye"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "En España la gente se da dos besos al saludarse.",
+     "da": "I Spanien giver man hinanden to kindkys, når man hilser.",
+     "en": "In Spain people kiss on both cheeks when they greet each other."
+    },
+    {
+     "es": "Un buen chiste puede romper el hielo.",
+     "da": "En god vittighed kan bryde isen.",
+     "en": "A good joke can break the ice."
+    },
+    {
+     "es": "La primera impresión es muy importante.",
+     "da": "Førstehåndsindtrykket er meget vigtigt.",
+     "en": "First impressions are very important."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "En Dinamarca casi todo el mundo se tutea, incluso con el jefe. «De» solo se oye en situaciones muy formales.",
+      "en": "In Denmark almost everyone uses \"du\", even with the boss. \"De\" is only heard in very formal situations."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "I Spanien er «usted» stadig almindeligt over for ældre og i formelle situationer.",
+      "en": "In Spain «usted» is still common with older people and in formal situations."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En inglés la cortesía va en el tono: «Could you…?» suena más amable que «Can you…?».",
+      "da": "På engelsk ligger høfligheden i tonen: «Could you…?» lyder venligere end «Can you…?»."
+     }
+    }
+   ]
   }
  }
 }

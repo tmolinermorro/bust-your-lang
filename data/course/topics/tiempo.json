@@ -161,6 +161,168 @@
      "en": "It's very windy."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "hail",
+     "es": "el granizo",
+     "da": "haglen",
+     "en": "hail"
+    },
+    {
+     "id": "ice",
+     "es": "el hielo",
+     "da": "isen",
+     "en": "ice"
+    },
+    {
+     "id": "the-heatwave",
+     "es": "la ola de calor",
+     "da": "hedebølgen",
+     "en": "the heatwave"
+    },
+    {
+     "id": "the-cold-snap",
+     "es": "la ola de frío",
+     "da": "kuldebølgen",
+     "en": "the cold snap"
+    },
+    {
+     "id": "humid",
+     "es": "húmedo",
+     "da": "fugtig",
+     "en": "humid"
+    },
+    {
+     "id": "dry",
+     "es": "seco",
+     "da": "tør",
+     "en": "dry"
+    },
+    {
+     "id": "clear",
+     "es": "despejado",
+     "da": "skyfri",
+     "en": "clear"
+    },
+    {
+     "id": "to-cloud-over",
+     "es": "nublarse",
+     "da": "at blive overskyet",
+     "en": "to cloud over"
+    },
+    {
+     "id": "the-sun-comes-out",
+     "es": "salir el sol",
+     "da": "at solen kommer frem",
+     "en": "the sun comes out"
+    },
+    {
+     "id": "climate-change",
+     "es": "el cambio climático",
+     "da": "klimaforandringerne",
+     "en": "climate change"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Por la tarde se nubló y empezó a granizar.",
+     "da": "Om eftermiddagen blev det overskyet, og det begyndte at hagle.",
+     "en": "In the afternoon it clouded over and started to hail."
+    },
+    {
+     "es": "Cuidado, hay hielo en la carretera.",
+     "da": "Pas på, der er is på vejen.",
+     "en": "Careful, there's ice on the road."
+    },
+    {
+     "es": "Este verano hemos tenido una ola de calor.",
+     "da": "I sommer har vi haft en hedebølge.",
+     "en": "This summer we've had a heatwave."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-shower",
+     "es": "el chaparrón",
+     "da": "regnbygen",
+     "en": "the shower"
+    },
+    {
+     "id": "the-thunder",
+     "es": "el trueno",
+     "da": "tordenen",
+     "en": "the thunder"
+    },
+    {
+     "id": "the-lightning",
+     "es": "el relámpago",
+     "da": "lynet",
+     "en": "the lightning"
+    },
+    {
+     "id": "the-storm",
+     "es": "el temporal",
+     "da": "stormvejret",
+     "en": "the storm"
+    },
+    {
+     "id": "changeable",
+     "es": "variable",
+     "da": "ustadigt",
+     "en": "changeable"
+    },
+    {
+     "id": "mild",
+     "es": "templado",
+     "da": "tempereret",
+     "en": "mild"
+    },
+    {
+     "id": "to-freeze",
+     "es": "helar",
+     "da": "at fryse",
+     "en": "to freeze"
+    },
+    {
+     "id": "to-blow",
+     "es": "soplar",
+     "da": "at blæse",
+     "en": "to blow"
+    },
+    {
+     "id": "the-drought",
+     "es": "la sequía",
+     "da": "tørken",
+     "en": "the drought"
+    },
+    {
+     "id": "the-flood",
+     "es": "la inundación",
+     "da": "oversvømmelsen",
+     "en": "the flood"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Aquí el tiempo es muy variable.",
+     "da": "Her er vejret meget ustadigt.",
+     "en": "The weather here is very changeable."
+    },
+    {
+     "es": "Esta noche va a helar.",
+     "da": "I nat bliver der frost.",
+     "en": "It's going to freeze tonight."
+    },
+    {
+     "es": "La tormenta causó inundaciones en la costa.",
+     "da": "Stormen forårsagede oversvømmelser ved kysten.",
+     "en": "The storm caused floods on the coast."
+    }
+   ]
   }
  }
 }

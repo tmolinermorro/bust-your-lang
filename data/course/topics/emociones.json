@@ -161,6 +161,168 @@
      "en": "I don't like the cold."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "stressed",
+     "es": "estresado",
+     "da": "stresset",
+     "en": "stressed"
+    },
+    {
+     "id": "bored",
+     "es": "aburrido",
+     "da": "kedet",
+     "en": "bored"
+    },
+    {
+     "id": "in-love",
+     "es": "enamorado",
+     "da": "forelsket",
+     "en": "in love"
+    },
+    {
+     "id": "honest",
+     "es": "sincero",
+     "da": "ærlig",
+     "en": "honest"
+    },
+    {
+     "id": "introverted",
+     "es": "introvertido",
+     "da": "indadvendt",
+     "en": "introverted"
+    },
+    {
+     "id": "to-have-a-sense-of-humour",
+     "es": "tener sentido del humor",
+     "da": "at have humor",
+     "en": "to have a sense of humour"
+    },
+    {
+     "id": "to-be-glad-about",
+     "es": "alegrarse de",
+     "da": "at glæde sig over",
+     "en": "to be glad about"
+    },
+    {
+     "id": "to-be-a-shame",
+     "es": "dar pena",
+     "da": "at være synd",
+     "en": "to be a shame"
+    },
+    {
+     "id": "to-get-in-a-bad-mood",
+     "es": "ponerse de mal humor",
+     "da": "at blive i dårligt humør",
+     "en": "to get in a bad mood"
+    },
+    {
+     "id": "patience",
+     "es": "la paciencia",
+     "da": "tålmodigheden",
+     "en": "patience"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Me alegro de que hayas venido.",
+     "da": "Jeg er glad for, at du er kommet.",
+     "en": "I'm glad you've come."
+    },
+    {
+     "es": "Últimamente estoy muy estresada.",
+     "da": "Jeg har været meget stresset på det seneste.",
+     "en": "I've been very stressed lately."
+    },
+    {
+     "es": "Me da pena que se vaya.",
+     "da": "Det er synd, at han rejser.",
+     "en": "It's a shame he's leaving."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "pride",
+     "es": "el orgullo",
+     "da": "stoltheden",
+     "en": "pride"
+    },
+    {
+     "id": "relief",
+     "es": "el alivio",
+     "da": "lettelsen",
+     "en": "relief"
+    },
+    {
+     "id": "envy",
+     "es": "la envidia",
+     "da": "misundelsen",
+     "en": "envy"
+    },
+    {
+     "id": "embarrassed",
+     "es": "avergonzado",
+     "da": "flov",
+     "en": "embarrassed"
+    },
+    {
+     "id": "disappointed",
+     "es": "decepcionado",
+     "da": "skuffet",
+     "en": "disappointed"
+    },
+    {
+     "id": "outraged",
+     "es": "indignado",
+     "da": "forarget",
+     "en": "outraged"
+    },
+    {
+     "id": "touchy",
+     "es": "susceptible",
+     "da": "nærtagende",
+     "en": "touchy"
+    },
+    {
+     "id": "to-regret",
+     "es": "lamentar",
+     "da": "at beklage",
+     "en": "to regret"
+    },
+    {
+     "id": "to-be-in-a-good-mood",
+     "es": "estar de buen humor",
+     "da": "at være i godt humør",
+     "en": "to be in a good mood"
+    },
+    {
+     "id": "to-get-something-off-your-chest",
+     "es": "desahogarse",
+     "da": "at lette sit hjerte",
+     "en": "to get something off your chest"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "¡Qué alivio que todo saliera bien!",
+     "da": "Sikke en lettelse, at det hele gik godt!",
+     "en": "What a relief that it all went well!"
+    },
+    {
+     "es": "Me sentí un poco avergonzada.",
+     "da": "Jeg følte mig lidt flov.",
+     "en": "I felt a bit embarrassed."
+    },
+    {
+     "es": "Estoy decepcionado con el resultado.",
+     "da": "Jeg er skuffet over resultatet.",
+     "en": "I'm disappointed with the result."
+    }
+   ]
   }
  }
 }

@@ -1,0 +1,191 @@
+{
+ "title": {
+  "es": "Conjunciones",
+  "en": "Conjunctions",
+  "da": "Konjunktioner"
+ },
+ "theory": {
+  "es": [
+   "«and», «but», «or» y «so» unen frases: I was tired, so I went to bed.",
+   "«because» explica la causa, «although» marca un contraste, y «while», «when», «if» y «unless» abren frases subordinadas.",
+   "Después de «when» e «if» se usa el presente aunque se hable del futuro: I'll call you when I get home."
+  ],
+  "da": [
+   "«and», «but», «or» og «so» binder sætninger sammen: I was tired, so I went to bed.",
+   "«because» forklarer årsagen, «although» udtrykker modsætning, og «while», «when», «if» og «unless» indleder ledsætninger.",
+   "Efter «when» og «if» bruger man nutid, også om fremtiden: I'll call you when I get home."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "I can't come ___ I'm ill.",
+   "answer": [
+    "because"
+   ],
+   "options": [
+    "because",
+    "but",
+    "and",
+    "or"
+   ],
+   "tr": {
+    "es": "No puedo ir porque estoy enfermo.",
+    "da": "Jeg kan ikke komme, fordi jeg er syg."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Would you like tea ___ coffee?",
+   "answer": [
+    "or"
+   ],
+   "options": [
+    "or",
+    "and",
+    "but",
+    "so"
+   ],
+   "tr": {
+    "es": "¿Quieres té o café?",
+    "da": "Vil du have te eller kaffe?"
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "It's raining, ___ we're going for a walk.",
+   "answer": [
+    "but"
+   ],
+   "options": [
+    "but",
+    "because",
+    "or",
+    "if"
+   ],
+   "tr": {
+    "es": "Llueve, pero vamos a dar un paseo.",
+    "da": "Det regner, men vi går en tur."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ the weather is nice, we'll go to the beach.",
+   "answer": [
+    "If"
+   ],
+   "options": [
+    "If",
+    "Because",
+    "But",
+    "Or"
+   ],
+   "tr": {
+    "es": "Si hace buen tiempo, iremos a la playa.",
+    "da": "Hvis det er godt vejr, tager vi til stranden."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I'll call you when I ___ home.",
+   "answer": [
+    "get"
+   ],
+   "options": [
+    "get",
+    "will get",
+    "got",
+    "getting"
+   ],
+   "tr": {
+    "es": "Te llamo cuando llegue a casa.",
+    "da": "Jeg ringer til dig, når jeg kommer hjem."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "She says ___ she's tired.",
+   "answer": [
+    "that"
+   ],
+   "options": [
+    "that",
+    "what",
+    "which",
+    "if"
+   ],
+   "tr": {
+    "es": "Dice que está cansada.",
+    "da": "Hun siger, at hun er træt."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "He went to work ___ he was ill.",
+   "answer": [
+    "although"
+   ],
+   "options": [
+    "although",
+    "because",
+    "if",
+    "so"
+   ],
+   "tr": {
+    "es": "Fue a trabajar aunque estaba enfermo.",
+    "da": "Han gik på arbejde, selvom han var syg."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I was hungry, ___ I ate a sandwich.",
+   "answer": [
+    "so"
+   ],
+   "options": [
+    "so",
+    "because",
+    "although",
+    "if"
+   ],
+   "tr": {
+    "es": "Tenía hambre, así que me comí un bocadillo.",
+    "da": "Jeg var sulten, så jeg spiste en sandwich."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I'll cook ___ you lay the table.",
+   "answer": [
+    "while"
+   ],
+   "options": [
+    "while",
+    "but",
+    "if",
+    "that"
+   ],
+   "tr": {
+    "es": "Yo cocino mientras tú pones la mesa.",
+    "da": "Jeg laver mad, mens du dækker bord."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "You won't pass ___ you study.",
+   "answer": [
+    "unless"
+   ],
+   "options": [
+    "unless",
+    "if",
+    "because",
+    "so"
+   ],
+   "tr": {
+    "es": "No aprobarás a menos que estudies.",
+    "da": "Du består ikke, medmindre du læser."
+   }
+  }
+ ]
+}

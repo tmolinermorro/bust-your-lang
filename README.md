@@ -8,12 +8,12 @@ Try it locally: `python3 -m http.server`, then open http://localhost:8000
 Babbel-style course in `course.js` and `course.css`:
 
 - **Onboarding:** language pair, why you learn, level, daily goal, and which topics to start with.
-- **Placement test:** 12 questions, 2 per essential topic. Essentials answered right are marked done and their words go into the review.
-- **CEFR levels A1–C2:** a lesson is one topic at one level (`topic@A1`). The home groups lessons by level; finishing every lesson of your level moves you up. The placement test asks three questions per level from A1 upwards and stops after two mistakes in a level.
+- **CEFR levels A1–C2:** a lesson is one topic at one level (`topic@A1`). The home groups lessons by level; finishing every lesson of your level moves you up. Lessons below your level are optional review, never pending. Topic pickers show what each topic offers at your level ("B1 ✓" or "For now: A1, A2").
+- **Placement test** (`data/course/test/<target>.json`): adaptive, in blocks of six items per level (meaning, gap, sentence order, reading, which sounds natural). It starts at the level you declared (A1 if you never studied). Five right moves up a level, fewer moves down; it stops when the next level has already been tested. Your level is the one above the highest block passed. In each item, option 0 is the right one (the app shuffles them).
 - **Topics** (`data/course/index.json`): `core` (essentials, in order), `pick` (topics to choose) and `special` (special topics). `requires` lists the topics that must be done first. `presets` says which topics are pre-ticked for each reason to learn.
 - **Lessons** are generated from `data/course/topics/<id>.json`: new words, meaning, how do you say it, spelling, matching, listen and write, sentence order, choose the translation, grammar tips and an optional dialogue.
 - **Spaced review:** levels 1–6, back after 1, 3, 7, 14, 30 and 90 days; a mistake drops one level and brings the word back now.
-- Progress lives in `localStorage` (`byl-course-v1`), one course per language pair. "Pretend a day has passed" moves the clock to try the review.
+- Progress lives in `localStorage` (`byl-course-v2`), one course per language pair. "Pretend a day has passed" moves the clock to try the review.
 
 ### AI conversation
 
@@ -35,19 +35,21 @@ Each word and sentence is written once in the three languages and works for ever
 
 ### Native review
 
-Each target language has a review sheet on claude.ai (BYL gennemgang dansk, BYL revisión español, BYL review English) with every word, sentence, dialogue line and grammar note, its CEFR level, topic, a verdict (OK / fix / unsure), a correction and a comment. The `ID` column (`topic@level|wordId`, `|s1` for sentences, `|d1.1` for dialogue lines, `|t1` for notes) says where each correction goes in `data/course/topics/<topic>.json`.
+Each target language has a review sheet on claude.ai (BYL gennemgang dansk, BYL revisión español, BYL review English) with every word, sentence, dialogue line and grammar note, its CEFR level, topic, a verdict (OK / fix / unsure), a correction and a comment. The `ID` column (`topic@level|wordId`, `|s1` for sentences, `|d1.1` for dialogue lines, `|t1` for notes) says where each correction goes in `data/course/topics/<topic>.json`. The tab "New B1-B2 and test" adds the B1–B2 lessons, the placement test (`test@B1|3`, in `data/course/test/<lang>.json`) and the practice grammar (`grammar/da/konjunktioner|2`). Rows ending in `-x` list an exercise's wrong options, which must stay wrong.
 
-A1–A2 vocabulary follows the Plan Curricular del Instituto Cervantes (Niveles de referencia, nociones específicas A1–A2); Danish and English follow the same concepts and still need native review.
+A1–B2 vocabulary and grammar follow the Plan Curricular del Instituto Cervantes (Niveles de referencia, inventarios A1–B2); Danish and English follow the same concepts and still need native review. C1–C2 rely on the AI conversation; the placement test has C1–C2 items so that advanced learners are placed correctly.
 
 ## Free practice
 
-Language pair > type of exercise > topic.
+From the course home: pick a category in `data/practice.json` and get a round of about twelve exercises. The kind of each exercise is chosen for you, mixed through the round:
 
-- **Vocabulary: match pairs** (`match` exercises)
-- **Vocabulary: fill the gap** (`fill` exercises with `options`)
-- **Grammar** (short theory, then fill-in sentences; theory is available again in a popup)
-- **Translate sentences** (`translate` and `choice` exercises)
-- **Music bonus** (Spotify playlists per pair, `data/music.json`)
+- **Grammar categories** (verb conjugation, prepositions, conjunctions, articles and gender): each sentence from the `sources` files comes as a gap with choices, a gap to type, a sentence to put in order, or a translation to pick. "Theory" in the toolbar shows that file's theory.
+- **Vocabulary**: words from every topic up to your level, as meaning, how do you say it, spelling, listen and write, and matching.
+- **Sentences and proverbs**: course sentences up to your level, to order or translate.
+
+Free practice does not touch the spaced review; its time counts towards the daily goal. The **music bonus** is a card on the course home, under the AI conversation.
+
+The older practice screens (`data/<pair>/…`, `pairScreen` in `app.js`) are still in the code but no longer linked.
 
 Look: warm pastel neutrals with a dark fuchsia accent. The button at the top switches Auto (system) / Light / Dark.
 
@@ -64,7 +66,7 @@ Look: warm pastel neutrals with a dark fuchsia accent. The button at the top swi
 
 ## Add grammar
 
-Grammar is per target language: `data/grammar/<da|es>/<topic>.json`, listed under `grammar` in `data/index.json`.
+Grammar is per target language: `data/grammar/<da|es|en>/<topic>.json`. To use a file in free practice, list it under a category's `sources` in `data/practice.json`.
 
 ```json
 { "title": {"es": "...", "en": "...", "da": "..."},
@@ -73,7 +75,7 @@ Grammar is per target language: `data/grammar/<da|es>/<topic>.json`, listed unde
                    "tr": {"es": "Tengo un perro.", "en": "I have a dog."} } ] }
 ```
 
-`theory` and `tr` need one entry per interface language that learns that language (for Danish: es, en; for Spanish: da, en).
+`theory` and `tr` need one entry per interface language that learns that language (for Danish: es, en; for Spanish: da, en; for English: es, da). A suffix gap such as `Bil___ er rød. (en bil)` works; a final `(…)` hint is dropped when the sentence is shown whole.
 
 ## Interface language and pairs
 

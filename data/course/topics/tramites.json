@@ -161,6 +161,168 @@
      "en": "I have changed my address."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "to-apply-for",
+     "es": "solicitar",
+     "da": "at ansøge om",
+     "en": "to apply for"
+    },
+    {
+     "id": "to-renew",
+     "es": "renovar",
+     "da": "at forny",
+     "en": "to renew"
+    },
+    {
+     "id": "the-official",
+     "es": "el funcionario",
+     "da": "sagsbehandleren",
+     "en": "the official"
+    },
+    {
+     "id": "the-id-card",
+     "es": "el documento de identidad",
+     "da": "ID-kortet",
+     "en": "the ID card"
+    },
+    {
+     "id": "to-open-an-account",
+     "es": "abrir una cuenta",
+     "da": "at oprette en konto",
+     "en": "to open an account"
+    },
+    {
+     "id": "bureaucracy",
+     "es": "la burocracia",
+     "da": "bureaukratiet",
+     "en": "bureaucracy"
+    },
+    {
+     "id": "the-certificate",
+     "es": "el certificado",
+     "da": "attesten",
+     "en": "the certificate"
+    },
+    {
+     "id": "to-attach",
+     "es": "adjuntar",
+     "da": "at vedhæfte",
+     "en": "to attach"
+    },
+    {
+     "id": "the-application-deadline",
+     "es": "el plazo de solicitud",
+     "da": "ansøgningsfristen",
+     "en": "the application deadline"
+    },
+    {
+     "id": "financial-aid",
+     "es": "la ayuda económica",
+     "da": "den økonomiske støtte",
+     "en": "financial aid"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Tengo que renovar el pasaporte.",
+     "da": "Jeg skal have fornyet mit pas.",
+     "en": "I need to renew my passport."
+    },
+    {
+     "es": "Hay que adjuntar una copia del contrato.",
+     "da": "Man skal vedhæfte en kopi af kontrakten.",
+     "en": "You have to attach a copy of the contract."
+    },
+    {
+     "es": "La burocracia aquí es muy lenta.",
+     "da": "Bureaukratiet her er meget langsomt.",
+     "en": "The bureaucracy here is very slow."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "expired",
+     "es": "caducado",
+     "da": "udløbet",
+     "en": "expired"
+    },
+    {
+     "id": "the-validity",
+     "es": "la validez",
+     "da": "gyldigheden",
+     "en": "the validity"
+    },
+    {
+     "id": "to-set-up-a-direct-debit",
+     "es": "domiciliar un recibo",
+     "da": "at tilmelde en regning til betalingsservice",
+     "en": "to set up a direct debit"
+    },
+    {
+     "id": "unemployment-benefit",
+     "es": "el subsidio de desempleo",
+     "da": "dagpengene",
+     "en": "unemployment benefit"
+    },
+    {
+     "id": "the-tax-return",
+     "es": "la declaración de la renta",
+     "da": "selvangivelsen",
+     "en": "the tax return"
+    },
+    {
+     "id": "the-pension",
+     "es": "la pensión",
+     "da": "pensionen",
+     "en": "the pension"
+    },
+    {
+     "id": "a-formality",
+     "es": "un trámite",
+     "da": "en formalitet",
+     "en": "a formality"
+    },
+    {
+     "id": "the-digital-signature",
+     "es": "la firma digital",
+     "da": "den digitale signatur",
+     "en": "the digital signature"
+    },
+    {
+     "id": "to-appeal-a-decision",
+     "es": "recurrir una decisión",
+     "da": "at klage over en afgørelse",
+     "en": "to appeal a decision"
+    },
+    {
+     "id": "to-register",
+     "es": "inscribirse en el registro",
+     "da": "at blive registreret",
+     "en": "to register"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Mi carné de conducir ha caducado.",
+     "da": "Mit kørekort er udløbet.",
+     "en": "My driving licence has expired."
+    },
+    {
+     "es": "Puedes recurrir la decisión en un plazo de cuatro semanas.",
+     "da": "Du kan klage over afgørelsen inden for fire uger.",
+     "en": "You can appeal the decision within four weeks."
+    },
+    {
+     "es": "Las facturas se pagan por domiciliación.",
+     "da": "Regningerne betales via betalingsservice.",
+     "en": "The bills are paid by direct debit."
+    }
+   ]
   }
  }
 }

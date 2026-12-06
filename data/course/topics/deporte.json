@@ -161,6 +161,168 @@
      "en": "I'm very tired."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "the-coach",
+     "es": "el entrenador",
+     "da": "træneren",
+     "en": "the coach"
+    },
+    {
+     "id": "the-referee",
+     "es": "el árbitro",
+     "da": "dommeren",
+     "en": "the referee"
+    },
+    {
+     "id": "to-win",
+     "es": "ganar",
+     "da": "at vinde",
+     "en": "to win"
+    },
+    {
+     "id": "to-lose",
+     "es": "perder",
+     "da": "at tabe",
+     "en": "to lose"
+    },
+    {
+     "id": "to-draw",
+     "es": "empatar",
+     "da": "at spille uafgjort",
+     "en": "to draw"
+    },
+    {
+     "id": "to-join-a-club",
+     "es": "inscribirse en un club",
+     "da": "at melde sig ind i en klub",
+     "en": "to join a club"
+    },
+    {
+     "id": "the-tracksuit",
+     "es": "el chándal",
+     "da": "træningsdragten",
+     "en": "the tracksuit"
+    },
+    {
+     "id": "to-warm-up",
+     "es": "calentar",
+     "da": "at varme op",
+     "en": "to warm up"
+    },
+    {
+     "id": "the-team",
+     "es": "el equipo",
+     "da": "holdet",
+     "en": "the team"
+    },
+    {
+     "id": "to-go-cycling",
+     "es": "hacer ciclismo",
+     "da": "at dyrke cykelsport",
+     "en": "to go cycling"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Siempre caliento antes de correr.",
+     "da": "Jeg varmer altid op, før jeg løber.",
+     "en": "I always warm up before running."
+    },
+    {
+     "es": "El partido terminó en empate.",
+     "da": "Kampen endte uafgjort.",
+     "en": "The match ended in a draw."
+    },
+    {
+     "es": "Me he inscrito en un club de escalada.",
+     "da": "Jeg har meldt mig ind i en klatreklub.",
+     "en": "I've joined a climbing club."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-championship",
+     "es": "el campeonato",
+     "da": "mesterskabet",
+     "en": "the championship"
+    },
+    {
+     "id": "the-injury",
+     "es": "la lesión",
+     "da": "skaden",
+     "en": "the injury"
+    },
+    {
+     "id": "to-get-injured",
+     "es": "lesionarse",
+     "da": "at blive skadet",
+     "en": "to get injured"
+    },
+    {
+     "id": "the-extreme-sport",
+     "es": "el deporte de riesgo",
+     "da": "ekstremsporten",
+     "en": "the extreme sport"
+    },
+    {
+     "id": "to-win-a-medal",
+     "es": "conseguir una medalla",
+     "da": "at vinde en medalje",
+     "en": "to win a medal"
+    },
+    {
+     "id": "endurance",
+     "es": "la resistencia",
+     "da": "udholdenheden",
+     "en": "endurance"
+    },
+    {
+     "id": "to-be-fit",
+     "es": "estar en forma",
+     "da": "at være i form",
+     "en": "to be fit"
+    },
+    {
+     "id": "to-push-yourself",
+     "es": "superarse",
+     "da": "at overgå sig selv",
+     "en": "to push yourself"
+    },
+    {
+     "id": "the-performance",
+     "es": "el rendimiento",
+     "da": "præstationen",
+     "en": "the performance"
+    },
+    {
+     "id": "the-orienteering-race",
+     "es": "la carrera de orientación",
+     "da": "orienteringsløbet",
+     "en": "the orienteering race"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Se lesionó la rodilla durante el campeonato.",
+     "da": "Han skadede knæet under mesterskabet.",
+     "en": "He injured his knee during the championship."
+    },
+    {
+     "es": "Para esta carrera hace falta mucha resistencia.",
+     "da": "Til det her løb skal man have god udholdenhed.",
+     "en": "This race takes a lot of endurance."
+    },
+    {
+     "es": "Quiero estar en forma para el verano.",
+     "da": "Jeg vil være i form til sommer.",
+     "en": "I want to be fit for the summer."
+    }
+   ]
   }
  }
 }

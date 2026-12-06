@@ -20,7 +20,7 @@ const CS = {
     plan_goal: n => `${n} minutos al día`, plan_goal_d: n => n <= 5 ? 'Media lección al día.' : n <= 10 ? 'Una lección al día.' : n <= 15 ? 'Una lección y un repaso al día.' : 'Dos lecciones, o una lección y varios repasos.',
     plan_top: n => `${n} ${n == 1 ? 'tema elegido' : 'temas elegidos'}`, plan_top_d: 'Después de los imprescindibles, en el orden que los marcaste.',
     plan_srs: 'Repaso espaciado', plan_srs_d: 'Cada palabra vuelve a los 1, 3, 7, 14, 30 y 90 días. Si la fallas, vuelve antes.',
-    test_cta: 'Hacer la prueba de nivel', test_cta_d: 'Tres preguntas por nivel, de A1 hacia arriba, hasta encontrar el tuyo.',
+    test_cta: 'Hacer la prueba de nivel', test_cta_d: 'Empieza en el nivel que has indicado, con seis preguntas por nivel. Con cinco aciertos sube; si no, baja, hasta encontrar el tuyo.',
     first: 'Empezar la primera lección', see: 'Ver el curso',
     q_choice: '¿Qué significa?', q_pick: w => `¿Cómo se dice «${w}»?`, q_spell: 'Escribe la palabra', q_order: 'Ordena la frase', q_write: 'Escucha y escribe lo que oyes',
     q_sent: 'Elige la traducción', q_match: 'Empareja cada palabra con su traducción', listen: 'Escuchar otra vez', show_tr: 'Ver la traducción', type_here: 'Escribe aquí',
@@ -37,13 +37,19 @@ const CS = {
     lv: ['', 'Nueva', 'Reconocida', 'Aprendiendo', 'Consolidando', 'Casi dominada', 'Memoria a largo plazo'], back_in: n => `Vuelve a los ${n} ${n == 1 ? 'día' : 'días'}`,
     sim: 'Simular que pasa un día', sim_s: 'Para probar el repaso sin esperar.', ahead: n => `El reloj va ${n} ${n == 1 ? 'día' : 'días'} adelantado.`, real: 'Volver al reloj real',
     conv: 'Conversación con IA', conv_d: 'Cinco minutos de charla sobre un tema del curso, con correcciones y un resumen al final. Se abre en Claude.',
-    practice: 'Práctica libre', practice_d: 'Ejercicios por tipo y temática, gramática y el bonus de música.',
+    practice: 'Práctica libre', practice_d: 'Gramática, preposiciones, conjunciones, conjugaciones y vocabulario de tu nivel. Los ejercicios se mezclan solos.',
     sum_l: '¡Lección completada!', sum_r: '¡Repaso terminado!', sum_l_s: 'Estas palabras pasan al repaso y volverán mañana.', sum_r_s: 'Las que acertaste suben de nivel y tardarán más en volver.',
     acc: 'aciertos a la primera', time: 'de práctica', new_n: 'palabras nuevas', rev_n: 'palabras repasadas', to_course: 'Volver al curso',
-    test_t: 'Prueba de nivel', test_res: 'Resultado de la prueba', test_res_s: 'Las lecciones de los niveles inferiores quedan hechas y sus palabras pasan al repaso.', passed: 'Superado', todo: 'Por hacer',
+    test_t: 'Prueba de nivel', test_res: 'Resultado de la prueba', test_res_s: 'Las lecciones de niveles inferiores quedan como repaso opcional.', passed: 'Superado', todo: 'Por hacer',
     sound: 'Sonido', on: 'Activado', off: 'Desactivado', mute: 'Silenciar', unmute: 'Activar el sonido', sound_on: 'Sonido', sound_off: 'Silencio',
     s_goal: 'Objetivo diario', s_pair: 'Idioma', s_topics: 'Temas elegidos', s_test: 'Repetir la prueba de nivel', s_reset: 'Borrar mi progreso del curso', s_reset_q: '¿Seguro? Se borran el plan, la racha y todas las palabras del curso en este navegador.', yes: 'Sí, borrar', cancel: 'Cancelar', close: 'Hecho',
     when_today: 'Para repasar hoy', when_tom: 'Vuelve mañana', when_n: n => `Vuelve en ${n} días`, lvl_n: n => `Nivel ${n}`,
+    q_gap: 'Completa la frase', q_read: 'Lee y responde', q_natural: '¿Cuál suena natural?', q_type: 'Escribe la palabra que falta', test_lvl: x => `Bloque ${x}`, res_line: (ok, n) => `${ok} de ${n}`,
+    quit_x: 'Si sales ahora, la prueba no cuenta y tu nivel no cambia.', quit_p: 'El tiempo que has practicado cuenta para tu objetivo diario.',
+    opt_rev: 'Repaso opcional', avail: x => `${x} ✓`, for_now: x => `Por ahora: ${x}`,
+    none_here: x => `No te quedan lecciones nuevas de ${x} con tus temas. Añade temas en «Más temas», repasa niveles anteriores o practica con la conversación con IA.`,
+    music: 'Bonus de música', music_d: 'Listas de canciones en el idioma que estás aprendiendo.',
+    pr_s: 'Elige un tema. Cada ronda son unos doce ejercicios de tipos distintos.', theory: 'Teoría', pr_done: '¡Ronda terminada!', pr_done_s: 'La práctica libre no cambia tu repaso, pero el tiempo cuenta para tu objetivo.', again: 'Otra ronda', n_ex: 'ejercicios', words_lvl: x => `Hasta ${x}`,
     no_voice: 'Este dispositivo no tiene voz para este idioma: el audio sonará con otra voz o no sonará.', lesson_n: n => `${n} ejercicios`
   },
   en: {
@@ -61,7 +67,7 @@ const CS = {
     plan_goal: n => `${n} minutes a day`, plan_goal_d: n => n <= 5 ? 'Half a lesson a day.' : n <= 10 ? 'One lesson a day.' : n <= 15 ? 'One lesson and one review a day.' : 'Two lessons, or a lesson and several reviews.',
     plan_top: n => `${n} ${n == 1 ? 'topic' : 'topics'} chosen`, plan_top_d: 'After the essentials, in the order you ticked them.',
     plan_srs: 'Spaced review', plan_srs_d: 'Each word comes back after 1, 3, 7, 14, 30 and 90 days. Miss it and it comes back sooner.',
-    test_cta: 'Take the placement test', test_cta_d: 'Three questions per level, from A1 upwards, until it finds yours.',
+    test_cta: 'Take the placement test', test_cta_d: 'It starts at the level you chose, with six questions per level. Get five right and it moves up; otherwise it moves down, until it finds yours.',
     first: 'Start the first lesson', see: 'See the course',
     q_choice: 'What does it mean?', q_pick: w => `How do you say "${w}"?`, q_spell: 'Spell the word', q_order: 'Put the sentence in order', q_write: 'Listen and write what you hear',
     q_sent: 'Choose the translation', q_match: 'Match each word with its translation', listen: 'Listen again', show_tr: 'Show the translation', type_here: 'Type here',
@@ -78,13 +84,19 @@ const CS = {
     lv: ['', 'New', 'Recognised', 'Learning', 'Settling', 'Nearly mastered', 'Long-term memory'], back_in: n => `Back after ${n} ${n == 1 ? 'day' : 'days'}`,
     sim: 'Pretend a day has passed', sim_s: 'To try the review without waiting.', ahead: n => `The clock is ${n} ${n == 1 ? 'day' : 'days'} ahead.`, real: 'Back to the real clock',
     conv: 'AI conversation', conv_d: 'Five minutes chatting about a course topic, with corrections and a summary at the end. Opens in Claude.',
-    practice: 'Free practice', practice_d: 'Exercises by type and topic, grammar and the music bonus.',
+    practice: 'Free practice', practice_d: 'Grammar, prepositions, conjunctions, verb conjugation and vocabulary at your level. Exercises are mixed for you.',
     sum_l: 'Lesson complete!', sum_r: 'Review finished!', sum_l_s: 'These words go into your review and come back tomorrow.', sum_r_s: 'The ones you got right move up and come back later.',
     acc: 'right first time', time: 'practised', new_n: 'new words', rev_n: 'words reviewed', to_course: 'Back to the course',
-    test_t: 'Placement test', test_res: 'Test result', test_res_s: 'Lessons below your level are marked as done and their words go into your review.', passed: 'Passed', todo: 'To do',
+    test_t: 'Placement test', test_res: 'Test result', test_res_s: 'Lessons at lower levels stay available as optional review.', passed: 'Passed', todo: 'To do',
     sound: 'Sound', on: 'On', off: 'Off', mute: 'Mute', unmute: 'Turn sound on', sound_on: 'Sound', sound_off: 'Muted',
     s_goal: 'Daily goal', s_pair: 'Language', s_topics: 'Chosen topics', s_test: 'Take the placement test again', s_reset: 'Delete my course progress', s_reset_q: 'Sure? This deletes the plan, the streak and every course word in this browser.', yes: 'Yes, delete', cancel: 'Cancel', close: 'Done',
     when_today: 'Due today', when_tom: 'Back tomorrow', when_n: n => `Back in ${n} days`, lvl_n: n => `Level ${n}`,
+    q_gap: 'Complete the sentence', q_read: 'Read and answer', q_natural: 'Which one sounds natural?', q_type: 'Type the missing word', test_lvl: x => `Block ${x}`, res_line: (ok, n) => `${ok} of ${n}`,
+    quit_x: "If you leave now, the test doesn't count and your level stays the same.", quit_p: 'The time you practised counts towards your daily goal.',
+    opt_rev: 'Optional review', avail: x => `${x} ✓`, for_now: x => `For now: ${x}`,
+    none_here: x => `No new ${x} lessons left in your topics. Add topics under "More topics", review earlier levels or practise with the AI conversation.`,
+    music: 'Music bonus', music_d: 'Playlists in the language you are learning.',
+    pr_s: 'Pick a topic. Each round has about twelve exercises of different kinds.', theory: 'Theory', pr_done: 'Round complete!', pr_done_s: "Free practice doesn't change your review, but the time counts towards your goal.", again: 'Another round', n_ex: 'exercises', words_lvl: x => `Up to ${x}`,
     no_voice: 'This device has no voice for this language, so audio may use another voice or stay silent.', lesson_n: n => `${n} exercises`
   },
   da: {
@@ -102,7 +114,7 @@ const CS = {
     plan_goal: n => `${n} minutter om dagen`, plan_goal_d: n => n <= 5 ? 'En halv lektion om dagen.' : n <= 10 ? 'En lektion om dagen.' : n <= 15 ? 'En lektion og en repetition om dagen.' : 'To lektioner, eller en lektion og flere repetitioner.',
     plan_top: n => `${n} ${n == 1 ? 'valgt emne' : 'valgte emner'}`, plan_top_d: 'Efter de grundlæggende, i den rækkefølge du valgte dem.',
     plan_srs: 'Spredt repetition', plan_srs_d: 'Hvert ord kommer igen efter 1, 3, 7, 14, 30 og 90 dage. Svarer du forkert, kommer det tidligere.',
-    test_cta: 'Tag niveautesten', test_cta_d: 'Tre spørgsmål pr. niveau, fra A1 og opefter, indtil dit niveau er fundet.',
+    test_cta: 'Tag niveautesten', test_cta_d: 'Den starter på det niveau, du valgte, med seks spørgsmål pr. niveau. Fem rigtige, og den går op; ellers går den ned, indtil dit niveau er fundet.',
     first: 'Start den første lektion', see: 'Se kurset',
     q_choice: 'Hvad betyder det?', q_pick: w => `Hvordan siger man «${w}»?`, q_spell: 'Stav ordet', q_order: 'Sæt sætningen i rækkefølge', q_write: 'Lyt og skriv, hvad du hører',
     q_sent: 'Vælg oversættelsen', q_match: 'Forbind hvert ord med dets oversættelse', listen: 'Lyt igen', show_tr: 'Vis oversættelsen', type_here: 'Skriv her',
@@ -119,13 +131,19 @@ const CS = {
     lv: ['', 'Nyt', 'Genkendt', 'Under indlæring', 'Ved at sidde fast', 'Næsten lært', 'Langtidshukommelse'], back_in: n => `Kommer igen efter ${n} ${n == 1 ? 'dag' : 'dage'}`,
     sim: 'Lad som om der er gået en dag', sim_s: 'Så du kan prøve repetitionen uden at vente.', ahead: n => `Uret er ${n} ${n == 1 ? 'dag' : 'dage'} foran.`, real: 'Tilbage til det rigtige ur',
     conv: 'Samtale med AI', conv_d: 'Fem minutters snak om et emne fra kurset, med rettelser og et resumé til sidst. Åbner i Claude.',
-    practice: 'Fri træning', practice_d: 'Øvelser efter type og emne, grammatik og musikbonus.',
+    practice: 'Fri træning', practice_d: 'Grammatik, præpositioner, konjunktioner, verbalbøjning og ordforråd på dit niveau. Øvelserne blandes automatisk.',
     sum_l: 'Lektionen er klaret!', sum_r: 'Repetitionen er færdig!', sum_l_s: 'Ordene kommer med i repetitionen og dukker op igen i morgen.', sum_r_s: 'Dem, du svarede rigtigt på, rykker op og kommer senere igen.',
     acc: 'rigtige i første forsøg', time: 'øvet', new_n: 'nye ord', rev_n: 'repeterede ord', to_course: 'Tilbage til kurset',
-    test_t: 'Niveautest', test_res: 'Resultat af testen', test_res_s: 'Lektionerne under dit niveau er markeret som klaret, og deres ord kommer med i repetitionen.', passed: 'Klaret', todo: 'Mangler',
+    test_t: 'Niveautest', test_res: 'Resultat af testen', test_res_s: 'Lektionerne på lavere niveauer kan du tage som valgfri repetition.', passed: 'Klaret', todo: 'Mangler',
     sound: 'Lyd', on: 'Til', off: 'Fra', mute: 'Slå lyden fra', unmute: 'Slå lyden til', sound_on: 'Lyd', sound_off: 'Lydløs',
     s_goal: 'Dagligt mål', s_pair: 'Sprog', s_topics: 'Valgte emner', s_test: 'Tag niveautesten igen', s_reset: 'Slet mine fremskridt i kurset', s_reset_q: 'Er du sikker? Planen, din stime og alle kursets ord i denne browser bliver slettet.', yes: 'Ja, slet', cancel: 'Annuller', close: 'Færdig',
     when_today: 'Skal repeteres i dag', when_tom: 'Kommer igen i morgen', when_n: n => `Kommer igen om ${n} dage`, lvl_n: n => `Niveau ${n}`,
+    q_gap: 'Udfyld sætningen', q_read: 'Læs og svar', q_natural: 'Hvilken lyder naturlig?', q_type: 'Skriv det manglende ord', test_lvl: x => `Blok ${x}`, res_line: (ok, n) => `${ok} af ${n}`,
+    quit_x: 'Hvis du går nu, tæller testen ikke, og dit niveau ændres ikke.', quit_p: 'Den tid, du har øvet, tæller med i dit daglige mål.',
+    opt_rev: 'Valgfri repetition', avail: x => `${x} ✓`, for_now: x => `Indtil videre: ${x}`,
+    none_here: x => `Der er ikke flere nye ${x}-lektioner i dine emner. Tilføj emner under «Flere emner», repeter tidligere niveauer, eller øv dig med samtalen med AI.`,
+    music: 'Musikbonus', music_d: 'Playlister på det sprog, du lærer.',
+    pr_s: 'Vælg et emne. Hver runde har omkring tolv øvelser af forskellig slags.', theory: 'Teori', pr_done: 'Runden er klaret!', pr_done_s: 'Fri træning ændrer ikke din repetition, men tiden tæller med i dit mål.', again: 'En runde til', n_ex: 'øvelser', words_lvl: x => `Op til ${x}`,
     no_voice: 'Denne enhed har ingen stemme til sproget, så lyden bruger måske en anden stemme eller er tavs.', lesson_n: n => `${n} øvelser`
   }
 };
@@ -234,7 +252,8 @@ function onboarding() {
       <div class="list">${GOALS.map((g, i) => `<button class="card${d.goal === g ? ' sel' : ''}" data-c="obset" data-k="goal" data-v="${g}"><strong>${g} ${esc(c('min'))}</strong><small>${esc(c('goal')[i])}</small></button>`).join('')}</div>`);
   if (s === 4) {
     d.chosen ||= (CI.presets[d.why] || []).slice();
-    const row = m => `<button class="card c-tog${d.chosen.includes(m.id) ? ' sel' : ''}" data-c="obtog" data-v="${m.id}" aria-pressed="${d.chosen.includes(m.id)}"><strong>${esc(m.title[L])}</strong><small>${esc((m.levels || []).join(', '))}</small></button>`;
+    const li0 = Math.max(0, d.level ?? 0);
+    const row = m => `<button class="card c-tog${d.chosen.includes(m.id) ? ' sel' : ''}${naAt(m, li0) ? ' c-na' : ''}" data-c="obtog" data-v="${m.id}" aria-pressed="${d.chosen.includes(m.id)}"><strong>${esc(m.title[L])}</strong><small>${esc(availAt(m, li0))}</small></button>`;
     return paint(`${bar}<h1>${esc(c('top_q'))}</h1><p class="sub">${esc(c('top_s'))}</p>
       <h2 class="c-h2">${esc(c('g_core'))}</h2><p class="c-core">${CI.topics.filter(m => m.group === 'core').map(m => esc(m.title[L])).join(', ')}</p>
       <h2 class="c-h2">${esc(c('g_pick'))}</h2><div class="c-grid">${CI.topics.filter(m => m.group === 'pick').map(row).join('')}</div>
@@ -267,7 +286,11 @@ const lowest = tp => Math.min(...(topicMeta(tp)?.levels || ['C2']).map(x => CODE
 const topicDone = tp => Object.keys(CO().done).some(k => k.startsWith(tp + '@')) || CO().level > lowest(tp);
 const missing = l => (topicMeta(l.topic)?.requires || []).filter(r => !topicDone(r));
 const dueKeys = () => Object.keys(CO().srs).filter(k => CO().srs[k].due <= cnow()).sort((a, b) => CO().srs[a].due - CO().srs[b].due);
-const nextLesson = () => { const ls = lessons().filter(l => !CO().done[l.id] && !missing(l).length); return ls.find(l => l.li >= CO().level) || ls[0]; };
+// Only lessons at or above the learner's level are pending; lower ones are optional review.
+const nextLesson = () => lessons().find(l => l.li >= (CO().level || 0) && !CO().done[l.id] && !missing(l).length);
+// What a topic offers at a given level, for the topic pickers.
+const availAt = (m, li) => (m.levels || []).includes(CODES[li]) ? c('avail', CODES[li]) : c('for_now', (m.levels || []).join(', '));
+const naAt = (m, li) => !(m.levels || []).includes(CODES[li]);
 const lessonData = async id => { const [tp, code] = id.split('@'); const f = await loadTopic(tp); return f.levels[code]; };
 
 async function courseHome() {
@@ -282,9 +305,9 @@ async function courseHome() {
   const previews = {};
   await Promise.all(pathIds().concat(CI.topics.map(m => m.id)).filter((v, i, a) => a.indexOf(v) === i).map(async id => { try { const d = await loadTopic(id); previews[id] = d; } catch { } }));
   const row = l => {
-    const done = co.done[l.id], miss = missing(l), st = done ? 'done' : miss.length ? 'lock' : 'open';
+    const done = co.done[l.id], miss = missing(l), st = done ? 'done' : miss.length ? 'lock' : l.li < cur ? 'opt' : 'open';
     const d = previews[l.topic]?.levels?.[l.code], sample = d ? d.words.slice(0, 3).map(w => w[TO]).join(', ') : '';
-    const info = st === 'lock' ? c('first_req', ttl(miss[0])) : st === 'done' ? c('done') + ' · ' + sample : sample;
+    const info = st === 'lock' ? c('first_req', ttl(miss[0])) : st === 'done' ? c('done') + ' · ' + sample : st === 'opt' ? c('opt_rev') + ' · ' + sample : sample;
     return `<li class="c-st is-${st}${nl && l.id === nl.id ? ' nx' : ''}"><button data-c="lesson" data-v="${l.id}" ${st === 'lock' ? 'disabled' : ''}><i class="c-dot" aria-hidden="true">${st === 'done' ? '✓' : st === 'lock' ? '·' : ''}</i><span><strong>${esc(ttl(l.topic))}</strong><small>${esc(info)}</small></span></button></li>`;
   };
   const section = li => {
@@ -305,14 +328,16 @@ async function courseHome() {
       ${due ? `<button class="primary" data-c="review">${esc(c('review', due))}</button>` : ''}
       ${nl ? `<button class="${due ? 'card' : 'primary'}" data-c="lesson" data-v="${nl.id}">${due ? `<strong>${esc(c('go'))}: ${esc(ttl(nl.topic))} · ${nl.code}</strong>` : esc(c('go') + ': ' + ttl(nl.topic) + ' · ' + nl.code)}</button>` : ''}
     </div>
+    ${nl || cur >= 4 ? '' : `<p class="c-note">${esc(c('none_here', CODES[cur]))}</p>`}
     ${!soundOn() || hasVoice() ? '' : `<p class="c-note">${esc(c('no_voice'))}</p>`}
     ${below.length ? `<details class="c-more"><summary>${esc(c('earlier'))} (${below.map(i => CODES[i]).join(', ')})</summary>${below.map(section).join('')}</details>` : ''}
     ${CODES.map((_, i) => i).filter(i => i >= cur).map(section).join('')}
-    ${more.length ? `<details class="c-more"><summary>${esc(c('g_more'))} (${more.length})</summary><div class="list">${more.map(m => `<div class="c-addrow"><span><strong>${esc(m.title[L])}</strong><small>${esc((m.levels || []).join(', '))}${previews[m.id] ? ' · ' + Object.values(previews[m.id].levels)[0].words.slice(0, 3).map(w => w[TO]).join(', ') : ''}</small></span><button data-c="addtopic" data-v="${m.id}">+ ${esc(c('add'))}</button></div>`).join('')}</div></details>` : ''}
+    ${more.length ? `<details class="c-more"><summary>${esc(c('g_more'))} (${more.length})</summary><div class="list">${more.map(m => `<div class="c-addrow${naAt(m, cur) ? ' c-na' : ''}"><span><strong>${esc(m.title[L])}</strong><small>${esc(availAt(m, cur))}${previews[m.id] ? ' · ' + Object.values(previews[m.id].levels)[0].words.slice(0, 3).map(w => w[TO]).join(', ') : ''}</small></span><button data-c="addtopic" data-v="${m.id}">+ ${esc(c('add'))}</button></div>`).join('')}</div></details>` : ''}
     <h2 class="c-h2">${esc(c('srs_t'))}</h2><p class="sub">${esc(c('srs_s'))}</p>
     <div class="c-levels">${counts.map((n, i) => `<div class="c-lv"><span>${esc(c('lv')[i + 1])}<small>${esc(c('back_in', INT[i + 1]))}</small></span><div class="bar"><i data-pct="${n / mx * 100}"></i></div><b>${n}</b></div>`).join('')}</div>
     <p class="c-simrow"><button data-c="sim">${esc(c('sim'))}</button><small>${esc(c('sim_s'))}${C.offset ? ' ' + esc(c('ahead', C.offset)) : ''}</small></p>
     <p></p><div class="list"><a class="card c-link" href="${CONV_URL}" target="_blank" rel="noopener"><strong>${esc(c('conv'))} ↗</strong><small>${esc(c('conv_d'))}</small></a>
+    <button class="card" data-c="music"><strong>♪ ${esc(c('music'))}</strong><small>${esc(c('music_d'))}</small></button>
     <button class="card special" data-c="practice"><strong>${esc(c('practice'))}</strong><small>${esc(c('practice_d'))}</small></button></div>`);
 }
 
@@ -360,20 +385,35 @@ async function startReview() {
   });
   nextStep();
 }
+// Adaptive placement test: blocks of six items from data/course/test/<lang>.json. It starts at the
+// declared level; five right moves up a level, fewer moves down, and it stops when the next block
+// was already tested. The placed level is the one above the highest block passed.
+let TB = {};
 async function startTest() {
-  // Three questions per CEFR level, from A1 upwards; two mistakes in a level end the test.
-  const steps = [];
-  for (let li = 0; li < CODES.length; li++) {
-    const tps = some(CI.topics.filter(m => (m.levels || []).includes(CODES[li])), 3);
-    for (const m of tps) {
-      const d = (await loadTopic(m.id)).levels[CODES[li]], word = pickR(d.words);
-      steps.push({ t: 'choice', word, pool: d.words, key: m.id + '@' + CODES[li] + '|' + word.id, lvl: li });
-    }
-  }
-  sess = { mode: 'test', start: Date.now(), count: 0, graded: 0, firstOk: 0, res: {}, words: [] };
-  Q = steps; nextStep();
+  try { TB[TO] ||= await getJSON('data/course/test/' + TO + '.json'); } catch { return courseHome(); }
+  sess = { mode: 'test', start: Date.now(), count: 0, graded: 0, firstOk: 0, res: {}, words: [], lvl: Math.max(0, CO().level || 0) };
+  testBlock();
 }
-function nextStep() { tok++; if (!Q.length) return finish(); cur = Q.shift(); answered = false; st = {}; renderStep(); }
+const blank = t => esc(t).replace('___', '<span class="c-blank">____</span>');
+function testItem(it, li) {
+  const base = { t: 'x', lvl: li };
+  if (it.k === 'meaning') return { ...base, kind: 'choose', cap: c('q_choice'), prompt: it.t, speak: true, opts: it.o.map(o => o[F] || o.en), sol: it.t + ' = ' + (it.o[0][F] || it.o[0].en), sayAfter: it.t };
+  if (it.k === 'gap') { const full = it.t.replace('___', it.o[0]); return { ...base, kind: 'choose', cap: c('q_gap'), prompt: it.t, hint: it.h?.[F], opts: it.o, sol: full, sayAfter: full }; }
+  if (it.k === 'order') return { ...base, kind: 'tiles', cap: c('q_order'), sub: it.h?.[F] || it.h?.en, target: it.t, extra: it.x || [] };
+  if (it.k === 'read') return { ...base, kind: 'choose', cap: c('q_read'), text: it.t, sub: it.q[F] || it.q.en, opts: it.o.map(o => o[F] || o.en), sol: it.o[0][F] || it.o[0].en };
+  return { ...base, kind: 'choose', cap: it.q ? (it.q[F] || it.q.en) : c('q_natural'), opts: it.o, sol: it.o[0], sayAfter: it.o[0] };
+}
+function testBlock() {
+  const li = sess.lvl; sess.res[li] = { ok: 0, n: 0 };
+  Q = mix(TB[TO][CODES[li]]).map(it => testItem(it, li)); nextStep();
+}
+function testNext() {
+  // Called when a block ends: decide the next block or the result.
+  const li = sess.lvl, r = sess.res[li], pass = r.n - r.ok < 2, nx = pass ? li + 1 : li - 1;
+  if (nx >= 0 && nx < CODES.length && !sess.res[nx]) { sess.lvl = nx; testBlock(); return true; }
+  return false;
+}
+function nextStep() { tok++; if (!Q.length) { if (sess.mode === 'test' && testNext()) return; return finish(); } cur = Q.shift(); answered = false; st = {}; renderStep(); }
 
 const fbIdle = h => `<div class="c-fb" id="cfb"><span class="c-hint">${esc(h || '')}</span></div>`;
 const fbNext = (label, h) => `<div class="c-fb" id="cfb"><span class="c-hint">${esc(h || '')}</span><button class="primary" data-c="next">${esc(label)}</button></div>`;
@@ -422,12 +462,30 @@ function renderStep() {
       body = `<div class="q">${cap(c('q_sent'))}<p>${esc(s.sent[F])}</p></div><div class="list">${st.opts.map((o, i) => opt(i, o[TO])).join('')}</div>`; break;
     case 'tip':
       body = `<div class="theory"><small>${esc(c('tip'))}</small><p>${esc(s.text)}</p></div>`; fb = fbNext(c('gotit')); break;
+    case 'x': {
+      const hint = s.hint ? `<span class="hint" id="chint" hidden>${esc(s.hint)}</span>` : '';
+      const head = `<div class="q">${cap(s.cap)}${s.text ? `<p class="c-read">${esc(s.text)}</p>` : ''}${s.prompt ? `<p class="c-gapq">${blank(s.prompt)}${s.speak ? ' ' + spk(s.prompt) : ''}</p>` : ''}${s.sub ? `<p>${esc(s.sub)}</p>` : ''}${hint}</div>${s.hint ? `<p><button class="back" data-c="hint">${esc(c('show_tr'))}</button></p>` : ''}`;
+      if (s.kind === 'choose') {
+        st.opts = mix(s.opts.map((_, i) => i)); st.right = 0;
+        body = `${head}<div class="list">${st.opts.map((o, i) => opt(i, s.opts[o])).join('')}</div>`;
+        if (s.speak) init = () => say(s.prompt);
+      } else if (s.kind === 'tiles') {
+        st.target = s.target; const toks = s.target.split(' ');
+        st.tiles = mix([...toks, ...(s.extra || []).filter(x => !toks.map(cnorm).includes(cnorm(x))).slice(0, 2)]); st.built = [];
+        body = `${head}<div class="c-slots" id="cslots"></div><div class="c-pool">${st.tiles.map((x, i) => `<button class="c-tl" data-c="tile" data-i="${i}">${esc(x)}</button>`).join('')}</div>`;
+        fb = fbCheck();
+      } else {
+        body = `${head}<input type="text" id="cinp" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${esc(c('type_here'))}" placeholder="${esc(c('type_here'))}">
+          ${(CHARS[TO] || []).length ? `<div class="c-chars">${CHARS[TO].map(x => `<button data-c="char" data-v="${x}">${x}</button>`).join('')}</div>` : ''}`;
+        fb = fbCheck(); init = () => { const i = document.getElementById('cinp'); if (i) i.focus(); };
+      }
+      break; }
     case 'dialog':
       st.di = 0;
       body = `<div class="q">${cap(c('dlg_t'))}<p>${esc(c('dlg_s'))}</p></div><div class="c-chat" id="cchat"></div><div class="list" id="copts"></div>`;
       fb = fbIdle(c('dlg_wait')); init = dlgNext; break;
   }
-  paint(`<div class="toolbar"><button class="back" data-c="quit">× ${esc(c('back'))}</button><span class="c-tools">${sess.mode === 'test' ? `<span class="chip">${esc(c('test_t'))}</span>` : ''}${muteBtn()}</span></div><div class="bar"><i data-pct="${pct}"></i></div><div class="c-body">${body}</div>${fb}`);
+  paint(`<div class="toolbar"><button class="back" data-c="quit">× ${esc(c('back'))}</button><span class="c-tools">${sess.mode === 'test' ? `<span class="chip">${esc(c('test_t'))} · ${CODES[s.lvl]}</span>` : ''}${s.theory ? `<button class="chip" data-c="theory">${esc(c('theory'))}</button>` : ''}${muteBtn()}</span></div><div class="bar"><i data-pct="${pct}"></i></div><div class="c-body">${body}</div>${fb}`);
   if (init) init();
 }
 
@@ -452,6 +510,13 @@ function onOpt(i, b) {
   if (answered) return;
   const s = cur;
   if (s.t === 'dialog') return dlgPick(i, b);
+  if ('right' in st) {
+    const ok = st.opts[i] === st.right;
+    root.querySelectorAll('.c-body [data-c="opt"]').forEach((x, j) => { if (st.opts[j] === st.right) x.classList.add('ok'); });
+    if (!ok) b.classList.add('no', 'shake');
+    if (s.sayAfter) say(s.sayAfter);
+    return grade(ok, s.sol);
+  }
   const right = s.t === 'sent' ? s.sent : s.word, ok = st.opts[i] === right;
   root.querySelectorAll('.c-body [data-c="opt"]').forEach((x, j) => { if (st.opts[j] === right) x.classList.add('ok'); });
   if (!ok) b.classList.add('no', 'shake');
@@ -487,11 +552,13 @@ function tileCheck() {
   grade(ok, sp ? cur.word[TO] : st.target); say(sp ? cur.word[TO] : st.target);
 }
 function writeCheck() {
-  const inp = document.getElementById('cinp'), wd = cur.word, val = cnorm(inp.value);
-  const tg = [cnorm(wd[TO]), cnorm(core(wd[TO], TO))];
-  if (tg.includes(val)) return grade(true, wd[TO]);
-  if (tg.some(x => fold(x) === fold(val) || (x.length > 3 && lev(x, val) <= 1))) return grade(true, wd[TO], c('almost', wd[TO]));
-  grade(false, wd[TO]);
+  const inp = document.getElementById('cinp'), val = cnorm(inp.value), x = cur.t === 'x';
+  const sol = x ? cur.sol : cur.word[TO], shown = x ? cur.answers[0] : cur.word[TO];
+  const tg = x ? cur.answers.map(cnorm) : [cnorm(sol), cnorm(core(sol, TO))];
+  const done = (ok, note) => { if (ok && x && cur.sayAfter) say(cur.sayAfter); grade(ok, sol, note); };
+  if (tg.includes(val)) return done(true);
+  if (tg.some(t => fold(t) === fold(val) || (t.length > 3 && lev(t, val) <= 1))) return done(true, c('almost', shown));
+  done(false);
 }
 const bub = (who, line) => `<div class="c-bub ${who}"><span>${esc(line[TO])}<small>${esc(line[F])}</small></span>${who === 'b' ? spk(line[TO], 'xs') : ''}</div>`;
 function dlgNext() {
@@ -514,23 +581,21 @@ function finish() {
   const secs = Math.min(1800, Math.round((Date.now() - sess.start) / 1000)); addTime(secs);
   const co = CO(), acc = sess.graded ? Math.round(sess.firstOk / sess.graded * 100) : 100;
   if (sess.mode === 'test') {
-    const res = sess.res, tested = Object.keys(res).map(Number).sort((a, b) => a - b);
-    const failed = tested.find(li => res[li].n - res[li].ok >= 2);
-    const placed = Math.min(5, failed ?? (tested.length ? tested[tested.length - 1] + 1 : 0));
+    const res = sess.res, tested = Object.keys(res).map(Number).sort((x, y) => x - y);
+    const passed = tested.filter(li => res[li].n - res[li].ok < 2);
+    const placed = Math.min(5, passed.length ? Math.max(...passed) + 1 : 0);
     sess = null;
-    return (async () => {
-      co.level = placed;
-      for (const l of lessons().filter(x => x.li < placed)) {
-        co.done[l.id] = true;
-        const d = await lessonData(l.id);
-        d.words.forEach(x => { const k = l.id + '|' + x.id; if (!co.srs[k]) co.srs[k] = { lvl: 3, due: cnow() + INT[3] * DAY }; });
-      }
-      csave();
-      paint(`<h1>${esc(c('your_lvl', lvName(placed)))}</h1><p class="sub">${esc(c('L')[placed][1])}</p><p class="sub">${esc(c('test_res_s'))}</p>
-        <h2 class="c-h2">${esc(c('tested'))}</h2>
-        <ol class="c-path">${tested.map(li => { const ok = res[li].n - res[li].ok < 2; return `<li class="c-st ${ok ? 'is-done' : 'is-open'}"><button disabled><i class="c-dot">${ok ? '✓' : ''}</i><span><strong>${esc(lvName(li))}</strong><small>${res[li].ok} / ${res[li].n} · ${esc(ok ? c('passed') : c('todo'))}</small></span></button></li>`; }).join('')}</ol>
-        <p><button class="primary" data-c="home">${esc(c('to_course'))}</button></p>`);
-    })();
+    co.level = placed; csave();
+    return paint(`<h1>${esc(c('your_lvl', lvName(placed)))}</h1><p class="sub">${esc(c('L')[placed][1])}</p>${placed ? `<p class="sub">${esc(c('test_res_s'))}</p>` : ''}
+      <h2 class="c-h2">${esc(c('tested'))}</h2>
+      <ol class="c-path">${tested.map(li => { const ok = res[li].n - res[li].ok < 2; return `<li class="c-st ${ok ? 'is-done' : 'is-open'}"><button disabled><i class="c-dot">${ok ? '✓' : ''}</i><span><strong>${esc(lvName(li))}</strong><small>${esc(c('res_line', res[li].ok, res[li].n))} · ${esc(ok ? c('passed') : c('todo'))}</small></span></button></li>`; }).join('')}</ol>
+      <p><button class="primary" data-c="home">${esc(c('to_course'))}</button></p>`);
+  }
+  if (sess.mode === 'practice') {
+    const n = sess.graded, id = sess.cat; sess = null; csave();
+    return paint(`<h1>${esc(c('pr_done'))}</h1><p class="sub">${esc(c('pr_done_s'))}</p>
+      <div class="c-stats"><div><b>${acc}%</b>${esc(c('acc'))}</div><div><b>${secs < 60 ? secs + ' s' : Math.round(secs / 60) + ' min'}</b>${esc(c('time'))}</div><div><b>${n}</b>${esc(c('n_ex'))}</div></div>
+      <div class="list"><button class="primary" data-c="prcat" data-v="${esc(id)}">${esc(c('again'))}</button><button class="card" data-c="practice"><strong>${esc(c('practice'))}</strong></button><button class="card" data-c="home"><strong>${esc(c('to_course'))}</strong></button></div>`);
   }
   let up = '';
   if (sess.mode === 'lesson') {
@@ -552,6 +617,80 @@ function wordRow(w, key) {
   return `<li><span><strong>${esc(w[TO])}</strong><small>${esc(w[F])}</small><small>${esc(when)}</small></span><span class="c-wr"><span class="chip">${esc(c('lvl_n', r.lvl))}</span>${spk(w[TO])}</span></li>`;
 }
 
+/* ---------- free practice: grammar categories, vocabulary and sentences, no SRS ---------- */
+
+let PR = null;
+const PG = {};
+async function practiceHome() {
+  closeModal(); L = F;
+  try { PR ||= await getJSON('data/practice.json'); } catch { return courseHome(); }
+  const li = CO().level || 0;
+  const cats = PR.categories.filter(k => k.kind || (k.sources[TO] || []).length);
+  paint(`<button class="back" data-c="home">← ${esc(c('back'))}</button><h1>${esc(c('practice'))}</h1><p class="sub">${esc(c('pr_s'))}</p>
+    <div class="list">${cats.map(k => `<button class="card" data-c="prcat" data-v="${esc(k.id)}"><strong>${esc(k.title[L] || k.title.en)}</strong><small>${esc(k.desc[L] || k.desc.en)}${k.kind ? ' · ' + esc(c('words_lvl', CODES[li])) : ''}</small></button>`).join('')}</div>`);
+}
+const fillGap = ex => ex.sentence.replace('___', ex.answer[0]).replace(/\s*\([^)]*\)\s*$/, '').trim();
+async function grammarItems(cat) {
+  const out = [];
+  for (const f of cat.sources[TO] || []) {
+    const g = PG[f] ||= await getJSON('data/' + f);
+    const th = g.theory?.[F] || g.theory?.en || [];
+    g.exercises.forEach(ex => out.push({ ex, th, title: g.title?.[F] || g.title?.en || '', file: f, sibs: g.exercises }));
+  }
+  return out;
+}
+function grammarSteps(items) {
+  // Each exercise is shown as one of four kinds; the kind is chosen for the learner, not by them.
+  const N = 12, pool = items.length >= N ? some(items, N) : [...mix(items), ...mix(items)].slice(0, N);
+  const fulls = items.map(it => fillGap(it.ex)), used = { gch: 0, gty: 0, gord: 0, gtr: 0 }, seen = new Map();
+  return pool.map(it => {
+    const ex = it.ex, full = fillGap(ex), tr = ex.tr?.[F] || ex.tr?.en || '';
+    let opts = ex.options && ex.options.length > 1 ? [ex.answer[0], ...ex.options.filter(o => o !== ex.answer[0])] : null;
+    if (!opts) { const oth = [...new Set(it.sibs.map(x => x.answer[0]).filter(a => a !== ex.answer[0]))]; if (oth.length >= 2) opts = [ex.answer[0], ...some(oth, 3)]; }
+    const kinds = ['gty'];
+    if (opts) kinds.push('gch');
+    const wc = full.split(' ').length; if (wc >= 3 && wc <= 10) kinds.push('gord');
+    if (tr && fulls.filter(f => f !== full).length >= 3) kinds.push('gtr');
+    const prev = seen.get(ex); const ks = kinds.filter(k => k !== prev);
+    const k = (ks.length ? ks : kinds).sort((a, b) => used[a] - used[b] || Math.random() - .5)[0];
+    used[k]++; seen.set(ex, k);
+    const base = { t: 'x', theory: { title: it.title, lines: it.th } };
+    if (k === 'gch') return { ...base, kind: 'choose', cap: c('q_gap'), prompt: ex.sentence, hint: tr, opts: opts.slice(0, 4), sol: full, sayAfter: full };
+    if (k === 'gty') return { ...base, kind: 'type', cap: c('q_type'), prompt: ex.sentence, hint: tr, answers: ex.answer, sol: full, sayAfter: full };
+    if (k === 'gord') {
+      const toks = full.split(' ').map(cnorm), extra = some([...new Set(fulls.filter(f => f !== full).flatMap(f => f.split(' ')))].filter(w => !toks.includes(cnorm(w)) && w === w.toLowerCase() && !/[.,!?¿¡]/.test(w)), 2);
+      return { ...base, kind: 'tiles', cap: c('q_order'), sub: tr, target: full, extra };
+    }
+    return { ...base, kind: 'choose', cap: c('q_sent'), sub: tr, opts: [full, ...some([...new Set(fulls.filter(f => f !== full))], 3)], sol: full, sayAfter: full };
+  });
+}
+async function levelContent() {
+  // Words and sentences from every topic up to the learner's level.
+  const li = CO().level || 0, W = [], S = [];
+  await Promise.all(CI.topics.map(async m => {
+    try { const f = await loadTopic(m.id); CODES.slice(0, li + 1).forEach(code => { const d = f.levels[code]; if (d) { W.push(...d.words); S.push(...d.sentences); } }); } catch { }
+  }));
+  return { W, S };
+}
+async function startPractice(id) {
+  try { PR ||= await getJSON('data/practice.json'); } catch { return courseHome(); }
+  const cat = PR.categories.find(k => k.id === id); if (!cat) return practiceHome();
+  let steps = [];
+  if (cat.kind === 'vocab') {
+    const { W } = await levelContent(), ws = some(W, 10), off = Math.floor(Math.random() * 4);
+    steps = ws.map((word, i) => {
+      const kinds = ['choice', 'pick']; if (spellable(word[TO])) kinds.push('spell'); if (nwords(word[TO]) <= 3) kinds.push('write');
+      return { t: kinds[(i + off) % kinds.length], word, pool: W };
+    });
+    steps.splice(5, 0, { t: 'match', ws: some(W.filter(w => !ws.includes(w)), 5) });
+  } else if (cat.kind === 'phrases') {
+    const { S } = await levelContent(), ss = some(S.filter(x => nwords(x[TO]) <= 10), 10);
+    steps = ss.map((sent, i) => i % 2 ? { t: 'sent', sent, spool: [sent, ...some(S.filter(x => x !== sent), 3)] } : { t: 'order', sent, spool: S });
+  } else steps = grammarSteps(await grammarItems(cat));
+  sess = { mode: 'practice', cat: id, start: Date.now(), count: 0, graded: 0, firstOk: 0, words: [] };
+  Q = steps; nextStep();
+}
+
 /* ---------- settings ---------- */
 
 function openSettings(confirmReset) {
@@ -562,7 +701,7 @@ function openSettings(confirmReset) {
     <p class="c-lab">${esc(c('sound'))}</p><div class="c-row"><button class="${soundOn() ? 'sel' : ''}" data-c="setsound" data-v="1" aria-pressed="${soundOn()}">${esc(c('on'))}</button><button class="${soundOn() ? '' : 'sel'}" data-c="setsound" data-v="0" aria-pressed="${!soundOn()}">${esc(c('off'))}</button></div>
     <p class="c-lab">${esc(c('s_level'))}</p><div class="c-row">${CODES.map((x, i) => `<button class="${(co.level || 0) === i ? 'sel' : ''}" data-c="setlevel" data-v="${i}">${x}</button>`).join('')}</div>
     <p class="c-lab">${esc(c('s_pair'))}</p><div class="c-row">${INDEX.pairs.map(p => `<button class="${p.id === C.pair ? 'sel' : ''}" data-c="setpair" data-v="${esc(p.id)}">${esc(p.label)}</button>`).join('')}</div>
-    <p class="c-lab">${esc(c('s_topics'))}</p><div class="c-grid">${opts.map(m => `<button class="c-tog${co.chosen.includes(m.id) ? ' sel' : ''}" data-c="settog" data-v="${m.id}" aria-pressed="${co.chosen.includes(m.id)}">${esc(m.title[L])}</button>`).join('')}</div>
+    <p class="c-lab">${esc(c('s_topics'))}</p><div class="c-grid">${opts.map(m => `<button class="c-tog${co.chosen.includes(m.id) ? ' sel' : ''}${naAt(m, co.level || 0) ? ' c-na' : ''}" data-c="settog" data-v="${m.id}" aria-pressed="${co.chosen.includes(m.id)}">${esc(m.title[L])}<small>${esc(availAt(m, co.level || 0))}</small></button>`).join('')}</div>
     ${C.offset ? `<p class="c-note">${esc(c('ahead', C.offset))} <button class="back" data-c="realclock">${esc(c('real'))}</button></p>` : ''}
     <div class="list c-gap"><button data-c="test">${esc(c('s_test'))}</button>
     ${confirmReset ? `<p>${esc(c('s_reset_q'))}</p><div class="c-row"><button data-c="settings">${esc(c('cancel'))}</button><button class="primary" data-c="reset2">${esc(c('yes'))}</button></div>` : `<button class="back" data-c="reset1">${esc(c('s_reset'))}</button>`}</div>
@@ -574,7 +713,7 @@ function openSettings(confirmReset) {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-c]'); if (!b || b.disabled) return;
   const a = b.dataset.c, v = b.dataset.v;
-  if (a === 'ovbg') { if (e.target === b) { closeModal(); courseHome(); } return; }
+  if (a === 'ovbg') { if (e.target === b) { closeModal(); if (!sess) courseHome(); } return; }
   if (b.tagName !== 'BUTTON') return;
   switch (a) {
     case 'say': return say(b.dataset.txt);
@@ -592,19 +731,22 @@ document.addEventListener('click', e => {
     case 'review': return startReview();
     case 'test': closeModal(); return startTest();
     case 'home': return courseHome();
-    case 'practice': return pairScreen(PAIR);
+    case 'practice': return practiceHome();
+    case 'prcat': return startPractice(v);
+    case 'music': return bonus(PAIR);
+    case 'theory': { const th = cur && cur.theory; if (!th) return; return modal(`<h2>${esc(th.title)}</h2>${th.lines.map(x => `<p>${esc(x)}</p>`).join('')}<p><button class="primary" data-c="closeonly">${esc(c('gotit'))}</button></p>`); }
     case 'addtopic': CO().chosen.push(v); csave(); return courseHome();
     case 'sim': C.offset++; csave(); return courseHome();
     case 'opt': return onOpt(+b.dataset.i, b);
     case 'm': return onMatch(b);
     case 'tile': if (answered || st.built.includes(+b.dataset.i)) return; st.built.push(+b.dataset.i); return tiles();
     case 'untile': if (answered) return; st.built.splice(+b.dataset.i, 1); return tiles();
-    case 'check': return cur.t === 'write' ? writeCheck() : tileCheck();
+    case 'check': return cur.t === 'write' || cur.kind === 'type' ? writeCheck() : tileCheck();
     case 'hint': { const h = document.getElementById('chint'); if (h) h.hidden = false; b.remove(); return; }
     case 'char': { const inp = document.getElementById('cinp'); const s0 = inp.selectionStart ?? inp.value.length, s1 = inp.selectionEnd ?? s0; inp.value = inp.value.slice(0, s0) + v + inp.value.slice(s1); inp.focus(); inp.setSelectionRange(s0 + 1, s0 + 1); document.getElementById('ccheck').disabled = false; return; }
     case 'next': sess.count++; return nextStep();
     case 'cont': if (lastOk || sess.mode === 'test') sess.count++; return nextStep();
-    case 'quit': return modal(`<h2>${esc(c('quit_t'))}</h2><p>${esc(sess.mode === 'lesson' ? c('quit_l') : c('quit_r'))}</p><div class="c-row"><button data-c="quit2">${esc(c('quit_y'))}</button><button class="primary" data-c="closeonly">${esc(c('keep'))}</button></div>`);
+    case 'quit': return modal(`<h2>${esc(c('quit_t'))}</h2><p>${esc(c({ lesson: 'quit_l', test: 'quit_x', practice: 'quit_p' }[sess.mode] || 'quit_r'))}</p><div class="c-row"><button data-c="quit2">${esc(c('quit_y'))}</button><button class="primary" data-c="closeonly">${esc(c('keep'))}</button></div>`);
     case 'quit2': addTime(Math.min(1800, Math.round((Date.now() - sess.start) / 1000))); csave(); sess = null; tok++; safe(() => speechSynthesis.cancel()); return courseHome();
     case 'closeonly': return closeModal();
     case 'settings': return openSettings();

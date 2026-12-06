@@ -184,6 +184,168 @@
      "en": "What are you doing at the weekend?"
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "in-a-week",
+     "es": "dentro de una semana",
+     "da": "om en uge",
+     "en": "in a week"
+    },
+    {
+     "id": "two-days-ago",
+     "es": "hace dos días",
+     "da": "for to dage siden",
+     "en": "two days ago"
+    },
+    {
+     "id": "at-the-beginning-of-the-month",
+     "es": "a principios de mes",
+     "da": "i starten af måneden",
+     "en": "at the beginning of the month"
+    },
+    {
+     "id": "at-the-end-of-the-year",
+     "es": "a finales de año",
+     "da": "i slutningen af året",
+     "en": "at the end of the year"
+    },
+    {
+     "id": "the-deadline",
+     "es": "el plazo",
+     "da": "fristen",
+     "en": "the deadline"
+    },
+    {
+     "id": "to-postpone",
+     "es": "aplazar",
+     "da": "at udsætte",
+     "en": "to postpone"
+    },
+    {
+     "id": "every-other-week",
+     "es": "cada dos semanas",
+     "da": "hver anden uge",
+     "en": "every other week"
+    },
+    {
+     "id": "now-and-then",
+     "es": "de vez en cuando",
+     "da": "en gang imellem",
+     "en": "now and then"
+    },
+    {
+     "id": "punctual",
+     "es": "puntual",
+     "da": "punktlig",
+     "en": "punctual"
+    },
+    {
+     "id": "the-calendar",
+     "es": "el calendario",
+     "da": "kalenderen",
+     "en": "the calendar"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "La reunión se ha aplazado hasta el lunes.",
+     "da": "Mødet er blevet udsat til mandag.",
+     "en": "The meeting has been postponed until Monday."
+    },
+    {
+     "es": "Nos vimos hace dos semanas.",
+     "da": "Vi sås for to uger siden.",
+     "en": "We saw each other two weeks ago."
+    },
+    {
+     "es": "El plazo termina a finales de mes.",
+     "da": "Fristen udløber i slutningen af måneden.",
+     "en": "The deadline is at the end of the month."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-expiry-date",
+     "es": "la fecha de caducidad",
+     "da": "udløbsdatoen",
+     "en": "the expiry date"
+    },
+    {
+     "id": "in-advance",
+     "es": "de antemano",
+     "da": "på forhånd",
+     "en": "in advance"
+    },
+    {
+     "id": "in-the-long-run",
+     "es": "a la larga",
+     "da": "i det lange løb",
+     "en": "in the long run"
+    },
+    {
+     "id": "for-the-time-being",
+     "es": "de momento",
+     "da": "indtil videre",
+     "en": "for the time being"
+    },
+    {
+     "id": "as-soon-as-possible",
+     "es": "cuanto antes",
+     "da": "hurtigst muligt",
+     "en": "as soon as possible"
+    },
+    {
+     "id": "as-soon-as",
+     "es": "en cuanto",
+     "da": "så snart",
+     "en": "as soon as"
+    },
+    {
+     "id": "in-the-meantime",
+     "es": "mientras tanto",
+     "da": "i mellemtiden",
+     "en": "in the meantime"
+    },
+    {
+     "id": "in-the-short-term",
+     "es": "a corto plazo",
+     "da": "på kort sigt",
+     "en": "in the short term"
+    },
+    {
+     "id": "to-extend",
+     "es": "prorrogar",
+     "da": "at forlænge",
+     "en": "to extend"
+    },
+    {
+     "id": "to-be-up-to-date",
+     "es": "estar al día",
+     "da": "at være opdateret",
+     "en": "to be up to date"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Te aviso en cuanto lo sepa.",
+     "da": "Jeg giver dig besked, så snart jeg ved det.",
+     "en": "I'll let you know as soon as I know."
+    },
+    {
+     "es": "Gracias de antemano.",
+     "da": "Tak på forhånd.",
+     "en": "Thanks in advance."
+    },
+    {
+     "es": "A la larga, vale la pena.",
+     "da": "I det lange løb er det det værd.",
+     "en": "In the long run, it's worth it."
+    }
+   ]
   }
  }
 }

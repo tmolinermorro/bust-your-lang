@@ -1,0 +1,630 @@
+{
+ "A1": [
+  {
+   "k": "meaning",
+   "t": "thank you",
+   "o": [
+    {
+     "es": "gracias",
+     "da": "tak"
+    },
+    {
+     "es": "perdón",
+     "da": "undskyld"
+    },
+    {
+     "es": "hola",
+     "da": "hej"
+    },
+    {
+     "es": "adiós",
+     "da": "farvel"
+    }
+   ]
+  },
+  {
+   "k": "meaning",
+   "t": "What's your name?",
+   "o": [
+    {
+     "es": "¿Cómo te llamas?",
+     "da": "Hvad hedder du?"
+    },
+    {
+     "es": "¿De dónde eres?",
+     "da": "Hvor kommer du fra?"
+    },
+    {
+     "es": "¿Cuántos años tienes?",
+     "da": "Hvor gammel er du?"
+    },
+    {
+     "es": "¿Dónde vives?",
+     "da": "Hvor bor du?"
+    }
+   ]
+  },
+  {
+   "k": "meaning",
+   "t": "tomorrow",
+   "o": [
+    {
+     "es": "mañana",
+     "da": "i morgen"
+    },
+    {
+     "es": "ayer",
+     "da": "i går"
+    },
+    {
+     "es": "hoy",
+     "da": "i dag"
+    },
+    {
+     "es": "esta noche",
+     "da": "i aften"
+    }
+   ]
+  },
+  {
+   "k": "gap",
+   "t": "I ___ from Spain.",
+   "o": [
+    "am",
+    "is",
+    "are",
+    "have"
+   ],
+   "h": {
+    "es": "Soy de España.",
+    "da": "Jeg er fra Spanien."
+   }
+  },
+  {
+   "k": "gap",
+   "t": "She ___ two brothers.",
+   "o": [
+    "has",
+    "have",
+    "is",
+    "are"
+   ],
+   "h": {
+    "es": "Ella tiene dos hermanos.",
+    "da": "Hun har to brødre."
+   }
+  },
+  {
+   "k": "order",
+   "t": "How much is the bread?",
+   "x": [
+    "are",
+    "a"
+   ],
+   "h": {
+    "es": "¿Cuánto cuesta el pan?",
+    "da": "Hvad koster brødet?"
+   }
+  }
+ ],
+ "A2": [
+  {
+   "k": "meaning",
+   "t": "I'm lost.",
+   "o": [
+    {
+     "es": "Me he perdido.",
+     "da": "Jeg er faret vild."
+    },
+    {
+     "es": "Estoy cansado.",
+     "da": "Jeg er træt."
+    },
+    {
+     "es": "Tengo prisa.",
+     "da": "Jeg har travlt."
+    },
+    {
+     "es": "Estoy enfermo.",
+     "da": "Jeg er syg."
+    }
+   ]
+  },
+  {
+   "k": "meaning",
+   "t": "half past two",
+   "o": [
+    {
+     "es": "las dos y media",
+     "da": "halv tre"
+    },
+    {
+     "es": "la una y media",
+     "da": "halv to"
+    },
+    {
+     "es": "las dos y cuarto",
+     "da": "kvart over to"
+    },
+    {
+     "es": "las tres menos cuarto",
+     "da": "kvart i tre"
+    }
+   ]
+  },
+  {
+   "k": "gap",
+   "t": "Yesterday I ___ to the cinema with my friends.",
+   "o": [
+    "went",
+    "go",
+    "goes",
+    "going"
+   ],
+   "h": {
+    "es": "Ayer fui al cine con mis amigos.",
+    "da": "I går gik jeg i biografen med mine venner."
+   }
+  },
+  {
+   "k": "gap",
+   "t": "My sister ___ in London.",
+   "o": [
+    "lives",
+    "live",
+    "living",
+    "is live"
+   ],
+   "h": {
+    "es": "Mi hermana vive en Londres.",
+    "da": "Min søster bor i London."
+   }
+  },
+  {
+   "k": "order",
+   "t": "At the weekend we go to the beach.",
+   "x": [
+    "in",
+    "goes"
+   ],
+   "h": {
+    "es": "El fin de semana vamos a la playa.",
+    "da": "I weekenden tager vi til stranden."
+   }
+  },
+  {
+   "k": "read",
+   "t": "Emma lives in Bristol. She works at a hospital and cycles to work every day. In the evenings she reads or watches films.",
+   "q": {
+    "es": "¿Cómo va Emma al trabajo?",
+    "da": "Hvordan kommer Emma på arbejde?"
+   },
+   "o": [
+    {
+     "es": "En bici",
+     "da": "På cykel"
+    },
+    {
+     "es": "En autobús",
+     "da": "Med bus"
+    },
+    {
+     "es": "En coche",
+     "da": "I bil"
+    },
+    {
+     "es": "Andando",
+     "da": "Til fods"
+    }
+   ]
+  }
+ ],
+ "B1": [
+  {
+   "k": "meaning",
+   "t": "It doesn't matter.",
+   "o": [
+    {
+     "es": "No pasa nada.",
+     "da": "Det gør ikke noget."
+    },
+    {
+     "es": "No funciona.",
+     "da": "Det virker ikke."
+    },
+    {
+     "es": "No lo sé.",
+     "da": "Det ved jeg ikke."
+    },
+    {
+     "es": "No está aquí.",
+     "da": "Den er her ikke."
+    }
+   ]
+  },
+  {
+   "k": "gap",
+   "t": "If I had more time, I ___ travel more.",
+   "o": [
+    "would",
+    "will",
+    "am",
+    "did"
+   ],
+   "h": {
+    "es": "Si tuviera más tiempo, viajaría más.",
+    "da": "Hvis jeg havde mere tid, ville jeg rejse mere."
+   }
+  },
+  {
+   "k": "gap",
+   "t": "I've lived here ___ 2019.",
+   "o": [
+    "since",
+    "for",
+    "from",
+    "during"
+   ],
+   "h": {
+    "es": "Vivo aquí desde 2019.",
+    "da": "Jeg har boet her siden 2019."
+   }
+  },
+  {
+   "k": "order",
+   "t": "I have been learning Danish for two years.",
+   "x": [
+    "since",
+    "am"
+   ],
+   "h": {
+    "es": "Llevo dos años aprendiendo danés.",
+    "da": "Jeg har lært dansk i to år."
+   }
+  },
+  {
+   "k": "read",
+   "t": "Dear Andrew, thanks for inviting me to your birthday on Saturday. Unfortunately I can't come, because I'm going to my sister's wedding in York. I hope you have a lovely day. Best wishes, Sophie",
+   "q": {
+    "es": "¿Por qué no puede ir Sophie?",
+    "da": "Hvorfor kan Sophie ikke komme?"
+   },
+   "o": [
+    {
+     "es": "Va a la boda de su hermana.",
+     "da": "Hun skal til sin søsters bryllup."
+    },
+    {
+     "es": "Está enferma.",
+     "da": "Hun er syg."
+    },
+    {
+     "es": "Tiene que trabajar.",
+     "da": "Hun skal arbejde."
+    },
+    {
+     "es": "Está de viaje en el extranjero.",
+     "da": "Hun er på rejse i udlandet."
+    }
+   ]
+  },
+  {
+   "k": "read",
+   "t": "From next month, a monthly travel pass will cost £5 more. Students and pensioners will keep their discount, but only if they buy the pass in the app.",
+   "q": {
+    "es": "¿Quién sigue teniendo descuento?",
+    "da": "Hvem får stadig rabat?"
+   },
+   "o": [
+    {
+     "es": "Estudiantes y jubilados que compran en la app",
+     "da": "Studerende og pensionister, der køber i appen"
+    },
+    {
+     "es": "Todos los viajeros",
+     "da": "Alle passagerer"
+    },
+    {
+     "es": "Solo los estudiantes",
+     "da": "Kun studerende"
+    },
+    {
+     "es": "Nadie",
+     "da": "Ingen"
+    }
+   ]
+  }
+ ],
+ "B2": [
+  {
+   "k": "meaning",
+   "t": "It's not my cup of tea.",
+   "o": [
+    {
+     "es": "No es lo mío.",
+     "da": "Det er ikke min kop te."
+    },
+    {
+     "es": "No es mi taza.",
+     "da": "Det er ikke min kop."
+    },
+    {
+     "es": "No me gusta el té.",
+     "da": "Jeg kan ikke lide te."
+    },
+    {
+     "es": "No es asunto mío.",
+     "da": "Det rager ikke mig."
+    }
+   ]
+  },
+  {
+   "k": "gap",
+   "t": "The project ___ approved by management last week.",
+   "o": [
+    "was",
+    "is",
+    "has",
+    "were"
+   ],
+   "h": {
+    "es": "El proyecto fue aprobado por la dirección la semana pasada.",
+    "da": "Projektet blev godkendt af ledelsen i sidste uge."
+   }
+  },
+  {
+   "k": "gap",
+   "t": "The more I practise, ___ I get.",
+   "o": [
+    "the better",
+    "better",
+    "the best",
+    "more better"
+   ],
+   "h": {
+    "es": "Cuanto más practico, mejor me sale.",
+    "da": "Jo mere jeg øver mig, jo bedre bliver jeg."
+   }
+  },
+  {
+   "k": "read",
+   "t": "Many British workers now work from home one or two days a week. Studies suggest they are just as productive, although quite a few miss the social side of the office.",
+   "q": {
+    "es": "Según el texto, ¿qué echan de menos muchos?",
+    "da": "Hvad savner mange ifølge teksten?"
+   },
+   "o": [
+    {
+     "es": "El lado social de la oficina",
+     "da": "Det sociale på kontoret"
+    },
+    {
+     "es": "La productividad",
+     "da": "Produktiviteten"
+    },
+    {
+     "es": "Trabajar desde casa",
+     "da": "At arbejde hjemme"
+    },
+    {
+     "es": "Un sueldo más alto",
+     "da": "En højere løn"
+    }
+   ]
+  },
+  {
+   "k": "natural",
+   "o": [
+    "I'm looking forward to seeing you.",
+    "I'm looking forward to see you.",
+    "I'm looking forward for seeing you."
+   ]
+  },
+  {
+   "k": "natural",
+   "o": [
+    "She has lived here for five years.",
+    "She lives here since five years.",
+    "She is living here since five years."
+   ]
+  }
+ ],
+ "C1": [
+  {
+   "k": "meaning",
+   "t": "to splash out",
+   "o": [
+    {
+     "es": "tirar la casa por la ventana",
+     "da": "at bruge løs af pengene"
+    },
+    {
+     "es": "salpicar a alguien",
+     "da": "at sprøjte på nogen"
+    },
+    {
+     "es": "mudarse",
+     "da": "at flytte"
+    },
+    {
+     "es": "limpiar",
+     "da": "at gøre rent"
+    }
+   ]
+  },
+  {
+   "k": "gap",
+   "t": "Had I known, I would never ___ yes.",
+   "o": [
+    "have said",
+    "said",
+    "say",
+    "had said"
+   ],
+   "h": {
+    "es": "De haberlo sabido, nunca habría dicho que sí.",
+    "da": "Havde jeg vidst det, ville jeg aldrig have sagt ja."
+   }
+  },
+  {
+   "k": "read",
+   "t": "The meeting overran by an hour, as usual, because the director wanted to 'say a few words'.",
+   "q": {
+    "es": "¿Qué da a entender el autor?",
+    "da": "Hvad antyder forfatteren?"
+   },
+   "o": [
+    {
+     "es": "Que el director suele hablar más de la cuenta",
+     "da": "At direktøren plejer at tale for meget"
+    },
+    {
+     "es": "Que la reunión fue más corta",
+     "da": "At mødet var kortere"
+    },
+    {
+     "es": "Que el director habló poco",
+     "da": "At direktøren talte kort"
+    },
+    {
+     "es": "Que fue la primera vez",
+     "da": "At det var første gang"
+    }
+   ]
+  },
+  {
+   "k": "natural",
+   "o": [
+    "We apologise for any inconvenience caused.",
+    "Sorry about the mess, mate.",
+    "Oops, our bad!"
+   ],
+   "q": {
+    "es": "¿Cuál es la más adecuada en una carta formal?",
+    "da": "Hvilken passer bedst i et formelt brev?"
+   }
+  },
+  {
+   "k": "natural",
+   "o": [
+    "Apparently, he has forgotten about the meeting.",
+    "Apparently, he has forgotten the meeting about.",
+    "Apparent, he has forgotten about the meeting."
+   ]
+  },
+  {
+   "k": "natural",
+   "o": [
+    "to make a decision",
+    "to do a decision",
+    "to have a decide"
+   ],
+   "q": {
+    "es": "¿Qué combinación es la correcta?",
+    "da": "Hvilken forbindelse er korrekt?"
+   }
+  }
+ ],
+ "C2": [
+  {
+   "k": "meaning",
+   "t": "I smell a rat.",
+   "o": [
+    {
+     "es": "Aquí hay gato encerrado.",
+     "da": "Der er ugler i mosen."
+    },
+    {
+     "es": "Huele a rata.",
+     "da": "Det lugter af rotte."
+    },
+    {
+     "es": "Tengo hambre.",
+     "da": "Jeg er sulten."
+    },
+    {
+     "es": "Hay un animal en casa.",
+     "da": "Der er et dyr i huset."
+    }
+   ]
+  },
+  {
+   "k": "meaning",
+   "t": "to have your head in the clouds",
+   "o": [
+    {
+     "es": "estar en las nubes",
+     "da": "at være fraværende"
+    },
+    {
+     "es": "volar",
+     "da": "at flyve"
+    },
+    {
+     "es": "estar muy contento",
+     "da": "at være meget glad"
+    },
+    {
+     "es": "estar de vacaciones",
+     "da": "at være på ferie"
+    }
+   ]
+  },
+  {
+   "k": "gap",
+   "t": "She is bent ___ learning Chinese.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "h": {
+    "es": "Está empeñada en aprender chino.",
+    "da": "Hun er opsat på at lære kinesisk."
+   }
+  },
+  {
+   "k": "read",
+   "t": "'Brilliant,' he said, as the train was cancelled for the third time that week.",
+   "q": {
+    "es": "¿Qué siente él realmente?",
+    "da": "Hvordan har han det i virkeligheden?"
+   },
+   "o": [
+    {
+     "es": "Está harto.",
+     "da": "Han er træt af det."
+    },
+    {
+     "es": "Está encantado.",
+     "da": "Han er begejstret."
+    },
+    {
+     "es": "Le da igual.",
+     "da": "Han er ligeglad."
+    },
+    {
+     "es": "Está sorprendido.",
+     "da": "Han er overrasket."
+    }
+   ]
+  },
+  {
+   "k": "natural",
+   "o": [
+    "He didn't bat an eyelid.",
+    "He didn't bat an eyebrow.",
+    "He didn't blink an eyelid."
+   ]
+  },
+  {
+   "k": "natural",
+   "o": [
+    "That's a likely story!",
+    "That's a probable story!",
+    "That's a likely history!"
+   ]
+  }
+ ]
+}

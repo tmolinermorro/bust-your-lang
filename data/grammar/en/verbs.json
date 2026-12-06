@@ -1,0 +1,191 @@
+{
+ "title": {
+  "es": "Verbos",
+  "en": "Verbs",
+  "da": "Verber"
+ },
+ "theory": {
+  "es": [
+   "En presente simple, la tercera persona (he, she, it) añade -s: I work, she works.",
+   "El pasado regular añade -ed (worked), pero muchos verbos frecuentes son irregulares: go → went, have → had, be → was/were.",
+   "El present perfect (have + participio) une pasado y presente: I have lived here for two years."
+  ],
+  "da": [
+   "I nutid får tredje person (he, she, it) -s: I work, she works.",
+   "Regelmæssig datid får -ed (worked), men mange almindelige verber er uregelmæssige: go → went, have → had, be → was/were.",
+   "Present perfect (have + kort tillægsform) forbinder fortid og nutid: I have lived here for two years."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "She ___ in a bank.",
+   "answer": [
+    "works"
+   ],
+   "options": [
+    "works",
+    "work",
+    "working",
+    "is work"
+   ],
+   "tr": {
+    "es": "Trabaja en un banco.",
+    "da": "Hun arbejder i en bank."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Yesterday we ___ to the beach.",
+   "answer": [
+    "went"
+   ],
+   "options": [
+    "went",
+    "go",
+    "goes",
+    "gone"
+   ],
+   "tr": {
+    "es": "Ayer fuimos a la playa.",
+    "da": "I går tog vi til stranden."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I ___ never been to Japan.",
+   "answer": [
+    "have"
+   ],
+   "options": [
+    "have",
+    "has",
+    "am",
+    "did"
+   ],
+   "tr": {
+    "es": "Nunca he estado en Japón.",
+    "da": "Jeg har aldrig været i Japan."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "They ___ dinner when I called.",
+   "answer": [
+    "were having"
+   ],
+   "options": [
+    "were having",
+    "are having",
+    "have",
+    "has"
+   ],
+   "tr": {
+    "es": "Estaban cenando cuando llamé.",
+    "da": "De var ved at spise aftensmad, da jeg ringede."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ you like coffee?",
+   "answer": [
+    "Do"
+   ],
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "tr": {
+    "es": "¿Te gusta el café?",
+    "da": "Kan du lide kaffe?"
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "He ___ like spicy food.",
+   "answer": [
+    "doesn't"
+   ],
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "tr": {
+    "es": "No le gusta la comida picante.",
+    "da": "Han kan ikke lide stærk mad."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I'm ___ to visit my parents next week.",
+   "answer": [
+    "going"
+   ],
+   "options": [
+    "going",
+    "go",
+    "goes",
+    "gone"
+   ],
+   "tr": {
+    "es": "Voy a visitar a mis padres la semana que viene.",
+    "da": "Jeg skal besøge mine forældre i næste uge."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "We ___ here since 2020.",
+   "answer": [
+    "have lived"
+   ],
+   "options": [
+    "have lived",
+    "live",
+    "are living",
+    "lived"
+   ],
+   "tr": {
+    "es": "Vivimos aquí desde 2020.",
+    "da": "Vi har boet her siden 2020."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "She ___ a letter last night.",
+   "answer": [
+    "wrote"
+   ],
+   "options": [
+    "wrote",
+    "writes",
+    "written",
+    "write"
+   ],
+   "tr": {
+    "es": "Anoche escribió una carta.",
+    "da": "I aftes skrev hun et brev."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "If it rains, we ___ stay at home.",
+   "answer": [
+    "will"
+   ],
+   "options": [
+    "will",
+    "would",
+    "are",
+    "did"
+   ],
+   "tr": {
+    "es": "Si llueve, nos quedaremos en casa.",
+    "da": "Hvis det regner, bliver vi hjemme."
+   }
+  }
+ ]
+}

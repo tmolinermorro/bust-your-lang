@@ -207,6 +207,191 @@
      }
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "i-would-like",
+     "es": "me gustaría",
+     "da": "jeg kunne godt tænke mig",
+     "en": "I would like"
+    },
+    {
+     "id": "i-should",
+     "es": "debería",
+     "da": "jeg burde",
+     "en": "I should"
+    },
+    {
+     "id": "i-could",
+     "es": "podría",
+     "da": "jeg kunne",
+     "en": "I could"
+    },
+    {
+     "id": "i-used-to",
+     "es": "solía",
+     "da": "jeg plejede at",
+     "en": "I used to"
+    },
+    {
+     "id": "i-ve-just-arrived",
+     "es": "acabo de llegar",
+     "da": "jeg er lige kommet",
+     "en": "I've just arrived"
+    },
+    {
+     "id": "i-m-about-to",
+     "es": "estoy a punto de",
+     "da": "jeg er lige ved at",
+     "en": "I'm about to"
+    },
+    {
+     "id": "to-stop-smoking",
+     "es": "dejar de fumar",
+     "da": "at holde op med at ryge",
+     "en": "to stop smoking"
+    },
+    {
+     "id": "to-keep-working",
+     "es": "seguir trabajando",
+     "da": "at blive ved med at arbejde",
+     "en": "to keep working"
+    },
+    {
+     "id": "to-try-again",
+     "es": "volver a intentarlo",
+     "da": "at prøve igen",
+     "en": "to try again"
+    },
+    {
+     "id": "to-feel-like",
+     "es": "tener ganas de",
+     "da": "at have lyst til",
+     "en": "to feel like"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "De pequeño solía jugar en la calle.",
+     "da": "Som barn plejede jeg at lege på gaden.",
+     "en": "As a child I used to play in the street."
+    },
+    {
+     "es": "Deberías descansar un poco.",
+     "da": "Du burde hvile dig lidt.",
+     "en": "You should rest a bit."
+    },
+    {
+     "es": "Acabo de llegar a casa.",
+     "da": "Jeg er lige kommet hjem.",
+     "en": "I've just got home."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "Los modales (kan, vil, skal, må, bør) van seguidos del infinitivo sin «at»: jeg vil rejse, du bør hvile dig.",
+      "en": "Modal verbs (kan, vil, skal, må, bør) take the infinitive without \"at\": jeg vil rejse, du bør hvile dig."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "«Debería» (burde) og «podría» (kunne) er betinget måde: blødere end «debo» og «puedo».",
+      "en": "«Debería» (should) and «podría» (could) are conditional: softer than «debo» and «puedo»."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "«Used to» habla de costumbres del pasado: I used to play = solía jugar.",
+      "da": "«Used to» bruges om vaner i fortiden: I used to play = jeg plejede at lege."
+     }
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "it-is-said-that",
+     "es": "se dice que",
+     "da": "man siger, at",
+     "en": "it is said that"
+    },
+    {
+     "id": "was-built",
+     "es": "fue construido",
+     "da": "blev bygget",
+     "en": "was built"
+    },
+    {
+     "id": "even-if-it-rains",
+     "es": "aunque llueva",
+     "da": "selv om det regner",
+     "en": "even if it rains"
+    },
+    {
+     "id": "in-case",
+     "es": "en caso de que",
+     "da": "i tilfælde af, at",
+     "en": "in case"
+    },
+    {
+     "id": "he-told-me-he-would-come",
+     "es": "me dijo que vendría",
+     "da": "han sagde, at han ville komme",
+     "en": "he told me he would come"
+    },
+    {
+     "id": "i-would-have-gone",
+     "es": "habría ido",
+     "da": "jeg ville være taget af sted",
+     "en": "I would have gone"
+    },
+    {
+     "id": "i-wish",
+     "es": "ojalá",
+     "da": "gid",
+     "en": "I wish"
+    },
+    {
+     "id": "unless",
+     "es": "a no ser que",
+     "da": "medmindre",
+     "en": "unless"
+    },
+    {
+     "id": "to-realise",
+     "es": "darse cuenta de",
+     "da": "at blive klar over",
+     "en": "to realise"
+    },
+    {
+     "id": "to-become",
+     "es": "llegar a ser",
+     "da": "at blive",
+     "en": "to become"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Se dice que el restaurante es muy bueno.",
+     "da": "Man siger, at restauranten er meget god.",
+     "en": "It is said that the restaurant is very good."
+    },
+    {
+     "es": "Iremos aunque llueva.",
+     "da": "Vi tager af sted, selv om det regner.",
+     "en": "We'll go even if it rains."
+    },
+    {
+     "es": "Me dijo que vendría más tarde.",
+     "da": "Han sagde, at han ville komme senere.",
+     "en": "He told me he would come later."
+    }
+   ]
   }
  }
 }

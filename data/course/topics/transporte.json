@@ -161,6 +161,168 @@
      "en": "I cycle to work."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "the-tram",
+     "es": "el tranvía",
+     "da": "letbanen",
+     "en": "the tram"
+    },
+    {
+     "id": "the-seat",
+     "es": "el asiento",
+     "da": "sædet",
+     "en": "the seat"
+    },
+    {
+     "id": "the-seatbelt",
+     "es": "el cinturón",
+     "da": "sikkerhedsselen",
+     "en": "the seatbelt"
+    },
+    {
+     "id": "to-park",
+     "es": "aparcar",
+     "da": "at parkere",
+     "en": "to park"
+    },
+    {
+     "id": "to-change-trains",
+     "es": "hacer transbordo",
+     "da": "at skifte",
+     "en": "to change trains"
+    },
+    {
+     "id": "to-have-a-stopover",
+     "es": "hacer escala",
+     "da": "at mellemlande",
+     "en": "to have a stopover"
+    },
+    {
+     "id": "to-check-in-your-suitcase",
+     "es": "facturar la maleta",
+     "da": "at checke kufferten ind",
+     "en": "to check in your suitcase"
+    },
+    {
+     "id": "the-gate",
+     "es": "la puerta de embarque",
+     "da": "gaten",
+     "en": "the gate"
+    },
+    {
+     "id": "the-traffic-jam",
+     "es": "el atasco",
+     "da": "trafikproppen",
+     "en": "the traffic jam"
+    },
+    {
+     "id": "the-travel-card",
+     "es": "la tarjeta de transporte",
+     "da": "rejsekortet",
+     "en": "the travel card"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Tienes que hacer transbordo en Fredericia.",
+     "da": "Du skal skifte i Fredericia.",
+     "en": "You have to change at Fredericia."
+    },
+    {
+     "es": "Hay mucho atasco en la autopista.",
+     "da": "Der er lang kø på motorvejen.",
+     "en": "There's heavy traffic on the motorway."
+    },
+    {
+     "es": "¿Dónde puedo aparcar?",
+     "da": "Hvor kan jeg parkere?",
+     "en": "Where can I park?"
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-toll",
+     "es": "el peaje",
+     "da": "bompengene",
+     "en": "the toll"
+    },
+    {
+     "id": "the-roundabout",
+     "es": "la rotonda",
+     "da": "rundkørslen",
+     "en": "the roundabout"
+    },
+    {
+     "id": "the-rest-area",
+     "es": "el área de descanso",
+     "da": "rastepladsen",
+     "en": "the rest area"
+    },
+    {
+     "id": "the-pothole",
+     "es": "el bache",
+     "da": "hullet i vejen",
+     "en": "the pothole"
+    },
+    {
+     "id": "customs",
+     "es": "la aduana",
+     "da": "tolden",
+     "en": "customs"
+    },
+    {
+     "id": "the-cycle-lane",
+     "es": "el carril bici",
+     "da": "cykelstien",
+     "en": "the cycle lane"
+    },
+    {
+     "id": "to-overtake",
+     "es": "adelantar",
+     "da": "at overhale",
+     "en": "to overtake"
+    },
+    {
+     "id": "the-fine",
+     "es": "la multa",
+     "da": "bøden",
+     "en": "the fine"
+    },
+    {
+     "id": "to-cancel-a-flight",
+     "es": "cancelar un vuelo",
+     "da": "at aflyse en flyafgang",
+     "en": "to cancel a flight"
+    },
+    {
+     "id": "the-connection",
+     "es": "la conexión",
+     "da": "forbindelsen",
+     "en": "the connection"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "En la rotonda, toma la segunda salida.",
+     "da": "Tag den anden afkørsel i rundkørslen.",
+     "en": "At the roundabout, take the second exit."
+    },
+    {
+     "es": "Me pusieron una multa por exceso de velocidad.",
+     "da": "Jeg fik en fartbøde.",
+     "en": "I got a speeding fine."
+    },
+    {
+     "es": "Han cancelado nuestro vuelo y hemos perdido la conexión.",
+     "da": "Vores fly er blevet aflyst, og vi har mistet forbindelsen.",
+     "en": "Our flight has been cancelled and we've missed our connection."
+    }
+   ]
   }
  }
 }

@@ -161,6 +161,168 @@
      "en": "What is the dish of the day?"
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "home-made-food",
+     "es": "la comida casera",
+     "da": "hjemmelavet mad",
+     "en": "home-made food"
+    },
+    {
+     "id": "seafood",
+     "es": "el marisco",
+     "da": "skaldyrene",
+     "en": "seafood"
+    },
+    {
+     "id": "the-spices",
+     "es": "las especias",
+     "da": "krydderierne",
+     "en": "the spices"
+    },
+    {
+     "id": "to-take-the-order",
+     "es": "tomar nota",
+     "da": "at tage imod bestillingen",
+     "en": "to take the order"
+    },
+    {
+     "id": "the-starter",
+     "es": "el primer plato",
+     "da": "forretten",
+     "en": "the starter"
+    },
+    {
+     "id": "the-main-course",
+     "es": "el segundo plato",
+     "da": "hovedretten",
+     "en": "the main course"
+    },
+    {
+     "id": "rare",
+     "es": "poco hecho",
+     "da": "rød",
+     "en": "rare"
+    },
+    {
+     "id": "well-done",
+     "es": "muy hecho",
+     "da": "gennemstegt",
+     "en": "well done"
+    },
+    {
+     "id": "a-healthy-diet",
+     "es": "la alimentación sana",
+     "da": "sund kost",
+     "en": "a healthy diet"
+    },
+    {
+     "id": "what-s-in-this-dish",
+     "es": "¿Qué lleva este plato?",
+     "da": "Hvad er der i den her ret?",
+     "en": "What's in this dish?"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "¿Ya han pedido?",
+     "da": "Har I bestilt?",
+     "en": "Have you ordered yet?"
+    },
+    {
+     "es": "La carne, poco hecha, por favor.",
+     "da": "Bøffen rød, tak.",
+     "en": "The steak rare, please."
+    },
+    {
+     "es": "Me encanta la comida casera de mi abuela.",
+     "da": "Jeg elsker min mormors hjemmelavede mad.",
+     "en": "I love my grandmother's home cooking."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "low-in-salt",
+     "es": "bajo en sal",
+     "da": "saltfattig",
+     "en": "low in salt"
+    },
+    {
+     "id": "nuts",
+     "es": "los frutos secos",
+     "da": "nødderne",
+     "en": "nuts"
+    },
+    {
+     "id": "wholemeal-bread",
+     "es": "el pan integral",
+     "da": "fuldkornsbrødet",
+     "en": "wholemeal bread"
+    },
+    {
+     "id": "the-buffet",
+     "es": "el bufé",
+     "da": "buffeten",
+     "en": "the buffet"
+    },
+    {
+     "id": "generous",
+     "es": "abundante",
+     "da": "rigelig",
+     "en": "generous"
+    },
+    {
+     "id": "to-have-an-appetite",
+     "es": "tener apetito",
+     "da": "at have appetit",
+     "en": "to have an appetite"
+    },
+    {
+     "id": "heavy",
+     "es": "indigesto",
+     "da": "tung",
+     "en": "heavy"
+    },
+    {
+     "id": "the-intolerance",
+     "es": "la intolerancia",
+     "da": "intolerancen",
+     "en": "the intolerance"
+    },
+    {
+     "id": "the-chef-s-recommendation",
+     "es": "la recomendación del chef",
+     "da": "kokkens anbefaling",
+     "en": "the chef's recommendation"
+    },
+    {
+     "id": "to-be-finger-licking-good",
+     "es": "estar para chuparse los dedos",
+     "da": "at være til at slikke fingre efter",
+     "en": "to be finger-licking good"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Las raciones son muy abundantes.",
+     "da": "Portionerne er meget rigelige.",
+     "en": "The portions are very generous."
+    },
+    {
+     "es": "Tengo intolerancia a la lactosa.",
+     "da": "Jeg har laktoseintolerans.",
+     "en": "I'm lactose intolerant."
+    },
+    {
+     "es": "La paella estaba para chuparse los dedos.",
+     "da": "Paellaen var til at slikke fingre efter.",
+     "en": "The paella was finger-licking good."
+    }
+   ]
   }
  }
 }

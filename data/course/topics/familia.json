@@ -161,6 +161,168 @@
      "en": "He is my best friend."
     }
    ]
+  },
+  "B1": {
+   "words": [
+    {
+     "id": "the-cohabiting-partner",
+     "es": "la pareja de hecho",
+     "da": "samleveren",
+     "en": "the cohabiting partner"
+    },
+    {
+     "id": "to-adopt",
+     "es": "adoptar",
+     "da": "at adoptere",
+     "en": "to adopt"
+    },
+    {
+     "id": "to-bring-up",
+     "es": "educar",
+     "da": "at opdrage",
+     "en": "to bring up"
+    },
+    {
+     "id": "to-argue",
+     "es": "discutir",
+     "da": "at skændes",
+     "en": "to argue"
+    },
+    {
+     "id": "to-not-get-on",
+     "es": "llevarse mal",
+     "da": "at komme dårligt ud af det med hinanden",
+     "en": "to not get on"
+    },
+    {
+     "id": "to-break-up-with-someone",
+     "es": "romper con alguien",
+     "da": "at slå op med nogen",
+     "en": "to break up with someone"
+    },
+    {
+     "id": "to-go-out-with-someone",
+     "es": "salir con alguien",
+     "da": "at komme sammen med nogen",
+     "en": "to go out with someone"
+    },
+    {
+     "id": "the-parents-in-law",
+     "es": "los suegros",
+     "da": "svigerforældrene",
+     "en": "the parents-in-law"
+    },
+    {
+     "id": "the-nephew",
+     "es": "el sobrino",
+     "da": "nevøen",
+     "en": "the nephew"
+    },
+    {
+     "id": "to-miss",
+     "es": "echar de menos",
+     "da": "at savne",
+     "en": "to miss"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Llevan diez años juntos, pero no están casados.",
+     "da": "De har været sammen i ti år, men de er ikke gift.",
+     "en": "They've been together for ten years, but they're not married."
+    },
+    {
+     "es": "Echo mucho de menos a mi familia.",
+     "da": "Jeg savner min familie meget.",
+     "en": "I miss my family a lot."
+    },
+    {
+     "es": "Mi hermano rompió con su novia.",
+     "da": "Min bror slog op med sin kæreste.",
+     "en": "My brother broke up with his girlfriend."
+    }
+   ]
+  },
+  "B2": {
+   "words": [
+    {
+     "id": "the-spouse",
+     "es": "el cónyuge",
+     "da": "ægtefællen",
+     "en": "the spouse"
+    },
+    {
+     "id": "the-brother-in-law",
+     "es": "el cuñado",
+     "da": "svogeren",
+     "en": "the brother-in-law"
+    },
+    {
+     "id": "the-daughter-in-law",
+     "es": "la nuera",
+     "da": "svigerdatteren",
+     "en": "the daughter-in-law"
+    },
+    {
+     "id": "the-son-in-law",
+     "es": "el yerno",
+     "da": "svigersønnen",
+     "en": "the son-in-law"
+    },
+    {
+     "id": "the-large-family",
+     "es": "la familia numerosa",
+     "da": "den store familie",
+     "en": "the large family"
+    },
+    {
+     "id": "to-inherit",
+     "es": "heredar",
+     "da": "at arve",
+     "en": "to inherit"
+    },
+    {
+     "id": "to-be-engaged",
+     "es": "estar prometido",
+     "da": "at være forlovet",
+     "en": "to be engaged"
+    },
+    {
+     "id": "the-in-laws",
+     "es": "la familia política",
+     "da": "svigerfamilien",
+     "en": "the in-laws"
+    },
+    {
+     "id": "custody",
+     "es": "la custodia",
+     "da": "forældremyndigheden",
+     "en": "custody"
+    },
+    {
+     "id": "to-look-like",
+     "es": "parecerse a",
+     "da": "at ligne",
+     "en": "to look like"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Se parece mucho a su abuela.",
+     "da": "Hun ligner sin mormor meget.",
+     "en": "She looks a lot like her grandmother."
+    },
+    {
+     "es": "Están prometidos y se casan en junio.",
+     "da": "De er forlovede og skal giftes i juni.",
+     "en": "They're engaged and getting married in June."
+    },
+    {
+     "es": "Heredó la casa de sus padres.",
+     "da": "Hun arvede huset efter sine forældre.",
+     "en": "She inherited her parents' house."
+    }
+   ]
   }
  }
 }
