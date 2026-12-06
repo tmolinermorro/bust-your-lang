@@ -1,7 +1,13 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
+    {
+     "id": "to-be-ill",
+     "es": "estar enfermo",
+     "da": "at være syg",
+     "en": "to be ill"
+    },
     {
      "id": "the-doctor",
      "es": "el médico",
@@ -15,10 +21,73 @@
      "en": "the pharmacy"
     },
     {
-     "id": "the-head",
-     "es": "la cabeza",
-     "da": "hovedet",
-     "en": "the head"
+     "id": "the-hospital",
+     "es": "el hospital",
+     "da": "hospitalet",
+     "en": "the hospital"
+    },
+    {
+     "id": "the-nurse",
+     "es": "la enfermera",
+     "da": "sygeplejersken",
+     "en": "the nurse"
+    },
+    {
+     "id": "the-eye",
+     "es": "el ojo",
+     "da": "øjet",
+     "en": "the eye"
+    },
+    {
+     "id": "the-nose",
+     "es": "la nariz",
+     "da": "næsen",
+     "en": "the nose"
+    },
+    {
+     "id": "to-have-a-shower",
+     "es": "ducharse",
+     "da": "at gå i bad",
+     "en": "to have a shower"
+    },
+    {
+     "id": "to-wash-your-hands",
+     "es": "lavarse las manos",
+     "da": "at vaske hænder",
+     "en": "to wash your hands"
+    },
+    {
+     "id": "the-soap",
+     "es": "el jabón",
+     "da": "sæben",
+     "en": "the soap"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Estoy enfermo.",
+     "da": "Jeg er syg.",
+     "en": "I'm ill."
+    },
+    {
+     "es": "Voy a la farmacia.",
+     "da": "Jeg går på apoteket.",
+     "en": "I'm going to the pharmacy."
+    },
+    {
+     "es": "Lávate las manos.",
+     "da": "Vask dine hænder.",
+     "en": "Wash your hands."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "i-have-a-headache",
+     "es": "me duele la cabeza",
+     "da": "jeg har ondt i hovedet",
+     "en": "I have a headache"
     },
     {
      "id": "the-stomach",
@@ -27,10 +96,22 @@
      "en": "the stomach"
     },
     {
-     "id": "fever",
-     "es": "fiebre",
-     "da": "feber",
-     "en": "fever"
+     "id": "to-have-a-fever",
+     "es": "tener fiebre",
+     "da": "at have feber",
+     "en": "to have a fever"
+    },
+    {
+     "id": "the-flu",
+     "es": "la gripe",
+     "da": "influenza",
+     "en": "the flu"
+    },
+    {
+     "id": "the-cough",
+     "es": "la tos",
+     "da": "hosten",
+     "en": "the cough"
     },
     {
      "id": "a-cold",
@@ -39,22 +120,22 @@
      "en": "a cold"
     },
     {
+     "id": "to-take-medicine",
+     "es": "tomar un medicamento",
+     "da": "at tage medicin",
+     "en": "to take medicine"
+    },
+    {
      "id": "the-prescription",
      "es": "la receta",
      "da": "recepten",
      "en": "the prescription"
     },
     {
-     "id": "it-hurts",
-     "es": "me duele",
-     "da": "det gør ondt",
-     "en": "it hurts"
-    },
-    {
-     "id": "ill",
-     "es": "enfermo",
-     "da": "syg",
-     "en": "ill"
+     "id": "to-feel-unwell",
+     "es": "sentirse mal",
+     "da": "at have det dårligt",
+     "en": "to feel unwell"
     },
     {
      "id": "a-doctor-s-appointment",
@@ -70,14 +151,14 @@
      "en": "I have a headache."
     },
     {
-     "es": "Hoy estoy enfermo.",
-     "da": "Jeg er syg i dag.",
-     "en": "I'm ill today."
+     "es": "Tengo fiebre y tos.",
+     "da": "Jeg har feber og hoste.",
+     "en": "I have a fever and a cough."
     },
     {
-     "es": "¿Dónde está la farmacia?",
-     "da": "Hvor er apoteket?",
-     "en": "Where is the pharmacy?"
+     "es": "Tengo que tomar este medicamento dos veces al día.",
+     "da": "Jeg skal tage den her medicin to gange om dagen.",
+     "en": "I have to take this medicine twice a day."
     }
    ]
   }

@@ -1,5 +1,86 @@
 {
  "levels": {
+  "A1": {
+   "words": [
+    {
+     "id": "the-spring",
+     "es": "la primavera",
+     "da": "foråret",
+     "en": "the spring"
+    },
+    {
+     "id": "the-summer",
+     "es": "el verano",
+     "da": "sommeren",
+     "en": "the summer"
+    },
+    {
+     "id": "the-autumn",
+     "es": "el otoño",
+     "da": "efteråret",
+     "en": "the autumn"
+    },
+    {
+     "id": "the-winter",
+     "es": "el invierno",
+     "da": "vinteren",
+     "en": "the winter"
+    },
+    {
+     "id": "it-s-raining",
+     "es": "llueve",
+     "da": "det regner",
+     "en": "it's raining"
+    },
+    {
+     "id": "it-s-snowing",
+     "es": "nieva",
+     "da": "det sner",
+     "en": "it's snowing"
+    },
+    {
+     "id": "it-s-cold",
+     "es": "hace frío",
+     "da": "det er koldt",
+     "en": "it's cold"
+    },
+    {
+     "id": "it-s-warm",
+     "es": "hace calor",
+     "da": "det er varmt",
+     "en": "it's warm"
+    },
+    {
+     "id": "it-s-sunny",
+     "es": "hace sol",
+     "da": "solen skinner",
+     "en": "it's sunny"
+    },
+    {
+     "id": "the-weather-is-nice",
+     "es": "hace buen tiempo",
+     "da": "det er godt vejr",
+     "en": "the weather is nice"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Hoy hace buen tiempo.",
+     "da": "I dag er det godt vejr.",
+     "en": "The weather is nice today."
+    },
+    {
+     "es": "En invierno hace frío.",
+     "da": "Om vinteren er det koldt.",
+     "en": "In winter it's cold."
+    },
+    {
+     "es": "Llueve mucho.",
+     "da": "Det regner meget.",
+     "en": "It rains a lot."
+    }
+   ]
+  },
   "A2": {
    "words": [
     {
@@ -15,64 +96,64 @@
      "en": "the snow"
     },
     {
+     "id": "the-fog",
+     "es": "la niebla",
+     "da": "tågen",
+     "en": "the fog"
+    },
+    {
+     "id": "the-thunderstorm",
+     "es": "la tormenta",
+     "da": "tordenvejret",
+     "en": "the thunderstorm"
+    },
+    {
+     "id": "the-cloud",
+     "es": "la nube",
+     "da": "skyen",
+     "en": "the cloud"
+    },
+    {
      "id": "the-wind",
      "es": "el viento",
      "da": "vinden",
      "en": "the wind"
     },
     {
-     "id": "the-sun",
-     "es": "el sol",
-     "da": "solen",
-     "en": "the sun"
+     "id": "cloudy",
+     "es": "nublado",
+     "da": "overskyet",
+     "en": "cloudy"
     },
     {
-     "id": "it-s-cold",
-     "es": "hace frío",
-     "da": "det er koldt",
-     "en": "it's cold"
+     "id": "the-weather-is-bad",
+     "es": "hace mal tiempo",
+     "da": "det er dårligt vejr",
+     "en": "the weather is bad"
     },
     {
-     "id": "it-s-warm",
-     "es": "hace calor",
-     "da": "det er varmt",
-     "en": "it's warm"
+     "id": "below-zero",
+     "es": "bajo cero",
+     "da": "minusgrader",
+     "en": "below zero"
     },
     {
-     "id": "the-winter",
-     "es": "el invierno",
-     "da": "vinteren",
-     "en": "the winter"
-    },
-    {
-     "id": "the-summer",
-     "es": "el verano",
-     "da": "sommeren",
-     "en": "the summer"
-    },
-    {
-     "id": "the-spring",
-     "es": "la primavera",
-     "da": "foråret",
-     "en": "the spring"
-    },
-    {
-     "id": "the-autumn",
-     "es": "el otoño",
-     "da": "efteråret",
-     "en": "the autumn"
+     "id": "the-weather-forecast",
+     "es": "el pronóstico del tiempo",
+     "da": "vejrudsigten",
+     "en": "the weather forecast"
     }
    ],
    "sentences": [
     {
-     "es": "Hoy llueve mucho.",
-     "da": "Det regner meget i dag.",
-     "en": "It's raining a lot today."
+     "es": "Hay mucha niebla esta mañana.",
+     "da": "Der er meget tåge her til morgen.",
+     "en": "It's very foggy this morning."
     },
     {
-     "es": "En invierno hace frío.",
-     "da": "Om vinteren er det koldt.",
-     "en": "In winter it's cold."
+     "es": "Mañana va a nevar.",
+     "da": "I morgen kommer der sne.",
+     "en": "It's going to snow tomorrow."
     },
     {
      "es": "Hace mucho viento.",

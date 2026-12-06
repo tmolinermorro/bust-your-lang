@@ -1,7 +1,13 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
+    {
+     "id": "the-house",
+     "es": "la casa",
+     "da": "huset",
+     "en": "the house"
+    },
     {
      "id": "the-flat",
      "es": "el piso",
@@ -9,16 +15,10 @@
      "en": "the flat"
     },
     {
-     "id": "the-rent",
-     "es": "el alquiler",
-     "da": "huslejen",
-     "en": "the rent"
-    },
-    {
-     "id": "the-neighbour",
-     "es": "el vecino",
-     "da": "naboen",
-     "en": "the neighbour"
+     "id": "the-room",
+     "es": "la habitación",
+     "da": "værelset",
+     "en": "the room"
     },
     {
      "id": "the-kitchen",
@@ -33,16 +33,103 @@
      "en": "the bathroom"
     },
     {
-     "id": "the-bedroom",
-     "es": "el dormitorio",
-     "da": "soveværelset",
-     "en": "the bedroom"
+     "id": "the-living-room",
+     "es": "el salón",
+     "da": "stuen",
+     "en": "the living room"
     },
     {
-     "id": "the-key",
-     "es": "la llave",
-     "da": "nøglen",
-     "en": "the key"
+     "id": "the-window",
+     "es": "la ventana",
+     "da": "vinduet",
+     "en": "the window"
+    },
+    {
+     "id": "the-door",
+     "es": "la puerta",
+     "da": "døren",
+     "en": "the door"
+    },
+    {
+     "id": "the-bed",
+     "es": "la cama",
+     "da": "sengen",
+     "en": "the bed"
+    },
+    {
+     "id": "to-rent",
+     "es": "alquilar",
+     "da": "at leje",
+     "en": "to rent"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Vivo en un piso pequeño.",
+     "da": "Jeg bor i en lille lejlighed.",
+     "en": "I live in a small flat."
+    },
+    {
+     "es": "La cocina es muy grande.",
+     "da": "Køkkenet er meget stort.",
+     "en": "The kitchen is very big."
+    },
+    {
+     "es": "Quiero alquilar una habitación.",
+     "da": "Jeg vil gerne leje et værelse.",
+     "en": "I'd like to rent a room."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-look-for-a-flat",
+     "es": "buscar piso",
+     "da": "at lede efter en lejlighed",
+     "en": "to look for a flat"
+    },
+    {
+     "id": "to-share-a-flat",
+     "es": "compartir piso",
+     "da": "at dele lejlighed",
+     "en": "to share a flat"
+    },
+    {
+     "id": "to-move-house",
+     "es": "mudarse",
+     "da": "at flytte",
+     "en": "to move house"
+    },
+    {
+     "id": "the-landlord",
+     "es": "el propietario",
+     "da": "udlejeren",
+     "en": "the landlord"
+    },
+    {
+     "id": "furnished",
+     "es": "amueblado",
+     "da": "møbleret",
+     "en": "furnished"
+    },
+    {
+     "id": "the-rent",
+     "es": "el alquiler",
+     "da": "huslejen",
+     "en": "the rent"
+    },
+    {
+     "id": "the-neighbour",
+     "es": "el vecino",
+     "da": "naboen",
+     "en": "the neighbour"
+    },
+    {
+     "id": "the-fridge",
+     "es": "la nevera",
+     "da": "køleskabet",
+     "en": "the fridge"
     },
     {
      "id": "the-washing-machine",
@@ -55,12 +142,6 @@
      "es": "la calefacción",
      "da": "varmen",
      "en": "the heating"
-    },
-    {
-     "id": "the-landlord",
-     "es": "el casero",
-     "da": "udlejeren",
-     "en": "the landlord"
     }
    ],
    "sentences": [

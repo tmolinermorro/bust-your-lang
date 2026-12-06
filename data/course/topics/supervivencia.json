@@ -80,6 +80,87 @@
      "en": "What does this word mean?"
     }
    ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "can-you-write-it-down",
+     "es": "¿Me lo puedes escribir?",
+     "da": "Kan du skrive det ned?",
+     "en": "Can you write it down?"
+    },
+    {
+     "id": "how-do-you-spell-it",
+     "es": "¿Cómo se escribe?",
+     "da": "Hvordan staver man det?",
+     "en": "How do you spell it?"
+    },
+    {
+     "id": "i-m-lost",
+     "es": "me he perdido",
+     "da": "jeg er faret vild",
+     "en": "I'm lost"
+    },
+    {
+     "id": "i-don-t-know",
+     "es": "no lo sé",
+     "da": "det ved jeg ikke",
+     "en": "I don't know"
+    },
+    {
+     "id": "again",
+     "es": "otra vez",
+     "da": "en gang til",
+     "en": "again"
+    },
+    {
+     "id": "can-you-help-me",
+     "es": "¿Me puedes ayudar?",
+     "da": "Kan du hjælpe mig?",
+     "en": "Can you help me?"
+    },
+    {
+     "id": "what-does-that-mean",
+     "es": "¿Qué quiere decir eso?",
+     "da": "Hvad vil det sige?",
+     "en": "What does that mean?"
+    },
+    {
+     "id": "to-call-the-police",
+     "es": "llamar a la policía",
+     "da": "at ringe til politiet",
+     "en": "to call the police"
+    },
+    {
+     "id": "the-emergency-room",
+     "es": "urgencias",
+     "da": "skadestuen",
+     "en": "the emergency room"
+    },
+    {
+     "id": "the-emergency-number",
+     "es": "el número de emergencias",
+     "da": "alarmnummeret",
+     "en": "the emergency number"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Perdona, me he perdido.",
+     "da": "Undskyld, jeg er faret vild.",
+     "en": "Excuse me, I'm lost."
+    },
+    {
+     "es": "¿Puedes repetirlo más despacio?",
+     "da": "Kan du gentage det lidt langsommere?",
+     "en": "Can you repeat it more slowly?"
+    },
+    {
+     "es": "En caso de emergencia, llama al 112.",
+     "da": "Ring 112, hvis der er en nødsituation.",
+     "en": "In an emergency, call 112."
+    }
+   ]
   }
  }
 }

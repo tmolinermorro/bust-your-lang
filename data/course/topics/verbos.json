@@ -103,6 +103,110 @@
      }
     }
    ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "i-have-eaten",
+     "es": "he comido",
+     "da": "jeg har spist",
+     "en": "I have eaten"
+    },
+    {
+     "id": "yesterday-i-worked",
+     "es": "ayer trabajé",
+     "da": "i går arbejdede jeg",
+     "en": "yesterday I worked"
+    },
+    {
+     "id": "we-went-to-the-cinema",
+     "es": "fuimos al cine",
+     "da": "vi gik i biografen",
+     "en": "we went to the cinema"
+    },
+    {
+     "id": "i-had",
+     "es": "tenía",
+     "da": "jeg havde",
+     "en": "I had"
+    },
+    {
+     "id": "i-was",
+     "es": "estuve",
+     "da": "jeg var",
+     "en": "I was"
+    },
+    {
+     "id": "i-m-going-to",
+     "es": "voy a …",
+     "da": "jeg skal …",
+     "en": "I'm going to …"
+    },
+    {
+     "id": "i-want",
+     "es": "quiero",
+     "da": "jeg vil",
+     "en": "I want"
+    },
+    {
+     "id": "i-can",
+     "es": "puedo",
+     "da": "jeg kan",
+     "en": "I can"
+    },
+    {
+     "id": "i-have-to",
+     "es": "tengo que",
+     "da": "jeg er nødt til at",
+     "en": "I have to"
+    },
+    {
+     "id": "i-know",
+     "es": "sé",
+     "da": "jeg ved",
+     "en": "I know"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Ayer fui al médico.",
+     "da": "I går var jeg hos lægen.",
+     "en": "Yesterday I went to the doctor."
+    },
+    {
+     "es": "Mañana voy a trabajar en casa.",
+     "da": "I morgen skal jeg arbejde hjemme.",
+     "en": "Tomorrow I'm going to work from home."
+    },
+    {
+     "es": "Tengo que comprar pan.",
+     "da": "Jeg er nødt til at købe brød.",
+     "en": "I have to buy bread."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "El pasado regular danés suele acabar en -ede o -te: arbejdede, spiste. «Har + participio» se usa casi como en español: jeg har spist = he comido.",
+      "en": "The regular Danish past usually ends in -ede or -te: arbejdede, spiste. \"Har + participle\" works much like English: jeg har spist = I have eaten."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "Spansk datid: «ayer trabajé» (i går arbejdede jeg). Førnutid som på dansk: «he comido» = jeg har spist.",
+      "en": "Spanish past: «ayer trabajé» (yesterday I worked). The present perfect works like English: «he comido» = I have eaten."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "El pasado regular inglés acaba en -ed (worked), pero muchos verbos comunes son irregulares: went, had, was.",
+      "da": "Engelsk regelmæssig datid ender på -ed (worked), men mange almindelige verber er uregelmæssige: went, had, was."
+     }
+    }
+   ]
   }
  }
 }

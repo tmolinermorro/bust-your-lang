@@ -1,60 +1,60 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
     {
-     "id": "happy",
-     "es": "feliz",
+     "id": "nice",
+     "es": "simpático",
+     "da": "sød",
+     "en": "nice"
+    },
+    {
+     "id": "unfriendly",
+     "es": "antipático",
+     "da": "usympatisk",
+     "en": "unfriendly"
+    },
+    {
+     "id": "cheerful",
+     "es": "alegre",
      "da": "glad",
-     "en": "happy"
+     "en": "cheerful"
     },
     {
-     "id": "sad",
-     "es": "triste",
-     "da": "ked af det",
-     "en": "sad"
+     "id": "shy",
+     "es": "tímido",
+     "da": "genert",
+     "en": "shy"
     },
     {
-     "id": "nervous",
-     "es": "nervioso",
-     "da": "nervøs",
-     "en": "nervous"
+     "id": "serious",
+     "es": "serio",
+     "da": "seriøs",
+     "en": "serious"
     },
     {
-     "id": "angry",
-     "es": "enfadado",
-     "da": "vred",
-     "en": "angry"
+     "id": "clever",
+     "es": "inteligente",
+     "da": "klog",
+     "en": "clever"
     },
     {
-     "id": "surprised",
-     "es": "sorprendido",
-     "da": "overrasket",
-     "en": "surprised"
+     "id": "hard-working",
+     "es": "trabajador",
+     "da": "flittig",
+     "en": "hard-working"
     },
     {
-     "id": "i-like",
-     "es": "me gusta",
-     "da": "jeg kan lide",
-     "en": "I like"
+     "id": "funny",
+     "es": "divertido",
+     "da": "sjov",
+     "en": "funny"
     },
     {
-     "id": "i-don-t-like",
-     "es": "no me gusta",
-     "da": "jeg kan ikke lide",
-     "en": "I don't like"
-    },
-    {
-     "id": "i-think",
-     "es": "creo que",
-     "da": "jeg synes",
-     "en": "I think"
-    },
-    {
-     "id": "i-m-scared",
-     "es": "tengo miedo",
-     "da": "jeg er bange",
-     "en": "I'm scared"
+     "id": "calm",
+     "es": "tranquilo",
+     "da": "rolig",
+     "en": "calm"
     },
     {
      "id": "i-m-fine",
@@ -65,7 +65,88 @@
    ],
    "sentences": [
     {
-     "es": "Hoy estoy muy feliz.",
+     "es": "Mi hermana es muy simpática.",
+     "da": "Min søster er meget sød.",
+     "en": "My sister is very nice."
+    },
+    {
+     "es": "Soy un poco tímido.",
+     "da": "Jeg er lidt genert.",
+     "en": "I'm a bit shy."
+    },
+    {
+     "es": "¿Qué tal? Estoy bien.",
+     "da": "Hvordan går det? Jeg har det godt.",
+     "en": "How are you? I'm fine."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "sad",
+     "es": "triste",
+     "da": "ked af det",
+     "en": "sad"
+    },
+    {
+     "id": "happy",
+     "es": "contento",
+     "da": "glad",
+     "en": "happy"
+    },
+    {
+     "id": "angry",
+     "es": "enfadado",
+     "da": "vred",
+     "en": "angry"
+    },
+    {
+     "id": "nervous",
+     "es": "nervioso",
+     "da": "nervøs",
+     "en": "nervous"
+    },
+    {
+     "id": "worried",
+     "es": "preocupado",
+     "da": "bekymret",
+     "en": "worried"
+    },
+    {
+     "id": "i-love",
+     "es": "me encanta",
+     "da": "jeg elsker",
+     "en": "I love"
+    },
+    {
+     "id": "i-hate",
+     "es": "odio",
+     "da": "jeg hader",
+     "en": "I hate"
+    },
+    {
+     "id": "i-m-scared",
+     "es": "tengo miedo",
+     "da": "jeg er bange",
+     "en": "I'm scared"
+    },
+    {
+     "id": "i-think",
+     "es": "creo que",
+     "da": "jeg synes",
+     "en": "I think"
+    },
+    {
+     "id": "i-don-t-like",
+     "es": "no me gusta",
+     "da": "jeg kan ikke lide",
+     "en": "I don't like"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Hoy estoy muy contento.",
      "da": "Jeg er meget glad i dag.",
      "en": "I'm very happy today."
     },

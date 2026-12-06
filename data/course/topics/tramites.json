@@ -1,5 +1,86 @@
 {
  "levels": {
+  "A1": {
+   "words": [
+    {
+     "id": "the-name",
+     "es": "el nombre",
+     "da": "navnet",
+     "en": "the name"
+    },
+    {
+     "id": "the-surname",
+     "es": "el apellido",
+     "da": "efternavnet",
+     "en": "the surname"
+    },
+    {
+     "id": "to-sign",
+     "es": "firmar",
+     "da": "at skrive under",
+     "en": "to sign"
+    },
+    {
+     "id": "the-address",
+     "es": "la dirección",
+     "da": "adressen",
+     "en": "the address"
+    },
+    {
+     "id": "the-postcode",
+     "es": "el código postal",
+     "da": "postnummeret",
+     "en": "the postcode"
+    },
+    {
+     "id": "the-phone-number",
+     "es": "el número de teléfono",
+     "da": "telefonnummeret",
+     "en": "the phone number"
+    },
+    {
+     "id": "the-date-of-birth",
+     "es": "la fecha de nacimiento",
+     "da": "fødselsdatoen",
+     "en": "the date of birth"
+    },
+    {
+     "id": "the-nationality",
+     "es": "la nacionalidad",
+     "da": "nationaliteten",
+     "en": "the nationality"
+    },
+    {
+     "id": "the-bank",
+     "es": "el banco",
+     "da": "banken",
+     "en": "the bank"
+    },
+    {
+     "id": "the-credit-card",
+     "es": "la tarjeta de crédito",
+     "da": "kreditkortet",
+     "en": "the credit card"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "¿Cuál es tu dirección?",
+     "da": "Hvad er din adresse?",
+     "en": "What is your address?"
+    },
+    {
+     "es": "Firma aquí, por favor.",
+     "da": "Skriv under her, tak.",
+     "en": "Sign here, please."
+    },
+    {
+     "es": "Mi fecha de nacimiento es el 5 de mayo.",
+     "da": "Min fødselsdato er den 5. maj.",
+     "en": "My date of birth is the 5th of May."
+    }
+   ]
+  },
   "A2": {
    "words": [
     {
@@ -27,10 +108,10 @@
      "en": "the signature"
     },
     {
-     "id": "the-address",
-     "es": "la dirección",
-     "da": "adressen",
-     "en": "the address"
+     "id": "the-cash-machine",
+     "es": "el cajero automático",
+     "da": "pengeautomaten",
+     "en": "the cash machine"
     },
     {
      "id": "the-id-number",

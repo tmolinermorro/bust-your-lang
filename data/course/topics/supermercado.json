@@ -1,7 +1,19 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
+    {
+     "id": "the-supermarket",
+     "es": "el supermercado",
+     "da": "supermarkedet",
+     "en": "the supermarket"
+    },
+    {
+     "id": "to-buy",
+     "es": "comprar",
+     "da": "at købe",
+     "en": "to buy"
+    },
     {
      "id": "the-bread",
      "es": "el pan",
@@ -9,10 +21,16 @@
      "en": "the bread"
     },
     {
-     "id": "the-cheese",
-     "es": "el queso",
-     "da": "osten",
-     "en": "the cheese"
+     "id": "the-milk",
+     "es": "la leche",
+     "da": "mælken",
+     "en": "the milk"
+    },
+    {
+     "id": "the-eggs",
+     "es": "los huevos",
+     "da": "æggene",
+     "en": "the eggs"
     },
     {
      "id": "the-fruit",
@@ -22,15 +40,90 @@
     },
     {
      "id": "the-vegetables",
-     "es": "las verduras",
+     "es": "la verdura",
      "da": "grøntsagerne",
      "en": "the vegetables"
     },
     {
-     "id": "the-eggs",
-     "es": "los huevos",
-     "da": "æggene",
-     "en": "the eggs"
+     "id": "the-water",
+     "es": "el agua",
+     "da": "vandet",
+     "en": "the water"
+    },
+    {
+     "id": "open",
+     "es": "abierto",
+     "da": "åben",
+     "en": "open"
+    },
+    {
+     "id": "closed",
+     "es": "cerrado",
+     "da": "lukket",
+     "en": "closed"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Compro pan y leche.",
+     "da": "Jeg køber brød og mælk.",
+     "en": "I'm buying bread and milk."
+    },
+    {
+     "es": "¿El supermercado está abierto?",
+     "da": "Har supermarkedet åbent?",
+     "en": "Is the supermarket open?"
+    },
+    {
+     "es": "Necesito fruta y verdura.",
+     "da": "Jeg har brug for frugt og grøntsager.",
+     "en": "I need fruit and vegetables."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-do-the-shopping",
+     "es": "hacer la compra",
+     "da": "at handle ind",
+     "en": "to do the shopping"
+    },
+    {
+     "id": "the-cheese",
+     "es": "el queso",
+     "da": "osten",
+     "en": "the cheese"
+    },
+    {
+     "id": "the-butter",
+     "es": "la mantequilla",
+     "da": "smørret",
+     "en": "the butter"
+    },
+    {
+     "id": "the-chicken",
+     "es": "el pollo",
+     "da": "kyllingen",
+     "en": "the chicken"
+    },
+    {
+     "id": "the-potatoes",
+     "es": "las patatas",
+     "da": "kartoflerne",
+     "en": "the potatoes"
+    },
+    {
+     "id": "the-apples",
+     "es": "las manzanas",
+     "da": "æblerne",
+     "en": "the apples"
+    },
+    {
+     "id": "the-rice",
+     "es": "el arroz",
+     "da": "risen",
+     "en": "the rice"
     },
     {
      "id": "the-bag",
@@ -49,18 +142,6 @@
      "es": "la oferta",
      "da": "tilbuddet",
      "en": "the offer"
-    },
-    {
-     "id": "the-meat",
-     "es": "la carne",
-     "da": "kødet",
-     "en": "the meat"
-    },
-    {
-     "id": "the-fish",
-     "es": "el pescado",
-     "da": "fisken",
-     "en": "the fish"
     }
    ],
    "sentences": [
@@ -75,9 +156,9 @@
      "en": "The cheese is on offer."
     },
     {
-     "es": "Compro pan y huevos.",
-     "da": "Jeg køber brød og æg.",
-     "en": "I'm buying bread and eggs."
+     "es": "Hoy hago la compra para toda la semana.",
+     "da": "I dag handler jeg ind til hele ugen.",
+     "en": "Today I'm doing the shopping for the whole week."
     }
    ]
   }

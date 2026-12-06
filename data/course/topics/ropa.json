@@ -1,13 +1,7 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
-    {
-     "id": "the-jacket",
-     "es": "la chaqueta",
-     "da": "jakken",
-     "en": "the jacket"
-    },
     {
      "id": "the-trousers",
      "es": "los pantalones",
@@ -15,10 +9,28 @@
      "en": "the trousers"
     },
     {
-     "id": "the-t-shirt",
-     "es": "la camiseta",
-     "da": "T-shirten",
-     "en": "the T-shirt"
+     "id": "the-jeans",
+     "es": "los vaqueros",
+     "da": "cowboybukserne",
+     "en": "the jeans"
+    },
+    {
+     "id": "the-skirt",
+     "es": "la falda",
+     "da": "nederdelen",
+     "en": "the skirt"
+    },
+    {
+     "id": "the-shirt",
+     "es": "la camisa",
+     "da": "skjorten",
+     "en": "the shirt"
+    },
+    {
+     "id": "the-jumper",
+     "es": "el jersey",
+     "da": "sweateren",
+     "en": "the jumper"
     },
     {
      "id": "the-shoes",
@@ -27,28 +39,10 @@
      "en": "the shoes"
     },
     {
-     "id": "the-hat",
-     "es": "el gorro",
-     "da": "huen",
-     "en": "the hat"
-    },
-    {
-     "id": "the-scarf",
-     "es": "la bufanda",
-     "da": "halstørklædet",
-     "en": "the scarf"
-    },
-    {
-     "id": "the-size",
-     "es": "la talla",
-     "da": "størrelsen",
-     "en": "the size"
-    },
-    {
-     "id": "the-gloves",
-     "es": "los guantes",
-     "da": "handskerne",
-     "en": "the gloves"
+     "id": "the-bag",
+     "es": "el bolso",
+     "da": "tasken",
+     "en": "the bag"
     },
     {
      "id": "red",
@@ -61,6 +55,93 @@
      "es": "azul",
      "da": "blå",
      "en": "blue"
+    },
+    {
+     "id": "black",
+     "es": "negro",
+     "da": "sort",
+     "en": "black"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Llevo unos vaqueros azules.",
+     "da": "Jeg har blå cowboybukser på.",
+     "en": "I'm wearing blue jeans."
+    },
+    {
+     "es": "Me gusta esta camisa.",
+     "da": "Jeg kan godt lide den her skjorte.",
+     "en": "I like this shirt."
+    },
+    {
+     "es": "¿Cuánto cuesta el jersey?",
+     "da": "Hvad koster sweateren?",
+     "en": "How much is the jumper?"
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-try-on",
+     "es": "probarse",
+     "da": "at prøve",
+     "en": "to try on"
+    },
+    {
+     "id": "the-fitting-room",
+     "es": "el probador",
+     "da": "prøverummet",
+     "en": "the fitting room"
+    },
+    {
+     "id": "the-size",
+     "es": "la talla",
+     "da": "størrelsen",
+     "en": "the size"
+    },
+    {
+     "id": "the-jacket",
+     "es": "la chaqueta",
+     "da": "jakken",
+     "en": "the jacket"
+    },
+    {
+     "id": "the-gloves",
+     "es": "los guantes",
+     "da": "handskerne",
+     "en": "the gloves"
+    },
+    {
+     "id": "the-scarf",
+     "es": "la bufanda",
+     "da": "halstørklædet",
+     "en": "the scarf"
+    },
+    {
+     "id": "the-hat",
+     "es": "el gorro",
+     "da": "huen",
+     "en": "the hat"
+    },
+    {
+     "id": "the-boots",
+     "es": "las botas",
+     "da": "støvlerne",
+     "en": "the boots"
+    },
+    {
+     "id": "the-socks",
+     "es": "los calcetines",
+     "da": "sokkerne",
+     "en": "the socks"
+    },
+    {
+     "id": "to-put-on",
+     "es": "ponerse",
+     "da": "at tage på",
+     "en": "to put on"
     }
    ],
    "sentences": [
@@ -75,9 +156,9 @@
      "en": "I need a rain jacket."
     },
     {
-     "es": "Me gustan los zapatos azules.",
-     "da": "Jeg kan godt lide de blå sko.",
-     "en": "I like the blue shoes."
+     "es": "¿Puedo probármelo?",
+     "da": "Må jeg prøve den?",
+     "en": "Can I try it on?"
     }
    ]
   }

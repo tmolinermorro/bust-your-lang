@@ -1,7 +1,13 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
+    {
+     "id": "to-work",
+     "es": "trabajar",
+     "da": "at arbejde",
+     "en": "to work"
+    },
     {
      "id": "the-job",
      "es": "el trabajo",
@@ -9,34 +15,10 @@
      "en": "the job"
     },
     {
-     "id": "a-meeting",
-     "es": "una reunión",
-     "da": "et møde",
-     "en": "a meeting"
-    },
-    {
-     "id": "a-colleague",
-     "es": "un compañero de trabajo",
-     "da": "en kollega",
-     "en": "a colleague"
-    },
-    {
-     "id": "the-boss",
-     "es": "el jefe",
-     "da": "chefen",
-     "en": "the boss"
-    },
-    {
-     "id": "the-holidays",
-     "es": "las vacaciones",
-     "da": "ferien",
-     "en": "the holidays"
-    },
-    {
-     "id": "the-salary",
-     "es": "el sueldo",
-     "da": "lønnen",
-     "en": "the salary"
+     "id": "the-company",
+     "es": "la empresa",
+     "da": "firmaet",
+     "en": "the company"
     },
     {
      "id": "the-office",
@@ -45,16 +27,115 @@
      "en": "the office"
     },
     {
+     "id": "the-boss",
+     "es": "el jefe",
+     "da": "chefen",
+     "en": "the boss"
+    },
+    {
+     "id": "the-teacher",
+     "es": "el profesor",
+     "da": "læreren",
+     "en": "the teacher"
+    },
+    {
+     "id": "the-engineer",
+     "es": "el ingeniero",
+     "da": "ingeniøren",
+     "en": "the engineer"
+    },
+    {
+     "id": "the-holidays",
+     "es": "las vacaciones",
+     "da": "ferien",
+     "en": "the holidays"
+    },
+    {
+     "id": "to-be-unemployed",
+     "es": "estar en paro",
+     "da": "at være arbejdsløs",
+     "en": "to be unemployed"
+    },
+    {
+     "id": "the-colleague",
+     "es": "el compañero",
+     "da": "kollegaen",
+     "en": "the colleague"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Trabajo en una oficina.",
+     "da": "Jeg arbejder på et kontor.",
+     "en": "I work in an office."
+    },
+    {
+     "es": "Mi jefe es simpático.",
+     "da": "Min chef er sød.",
+     "en": "My boss is nice."
+    },
+    {
+     "es": "En verano tengo vacaciones.",
+     "da": "Om sommeren har jeg ferie.",
+     "en": "In summer I have holidays."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "a-meeting",
+     "es": "una reunión",
+     "da": "et møde",
+     "en": "a meeting"
+    },
+    {
+     "id": "the-customer",
+     "es": "el cliente",
+     "da": "kunden",
+     "en": "the customer"
+    },
+    {
+     "id": "a-job-interview",
+     "es": "una entrevista de trabajo",
+     "da": "en jobsamtale",
+     "en": "a job interview"
+    },
+    {
+     "id": "the-cv",
+     "es": "el currículum",
+     "da": "CV'et",
+     "en": "the CV"
+    },
+    {
+     "id": "the-salary",
+     "es": "el sueldo",
+     "da": "lønnen",
+     "en": "the salary"
+    },
+    {
      "id": "an-email",
      "es": "un correo electrónico",
      "da": "en e-mail",
      "en": "an email"
     },
     {
-     "id": "the-break",
-     "es": "la pausa",
-     "da": "pausen",
-     "en": "the break"
+     "id": "to-answer-the-phone",
+     "es": "contestar al teléfono",
+     "da": "at tage telefonen",
+     "en": "to answer the phone"
+    },
+    {
+     "id": "the-factory",
+     "es": "la fábrica",
+     "da": "fabrikken",
+     "en": "the factory"
+    },
+    {
+     "id": "retired",
+     "es": "jubilado",
+     "da": "pensioneret",
+     "en": "retired"
     },
     {
      "id": "the-contract",
@@ -70,9 +151,9 @@
      "en": "I have a meeting at ten."
     },
     {
-     "es": "Mi compañero está de vacaciones.",
-     "da": "Min kollega er på ferie.",
-     "en": "My colleague is on holiday."
+     "es": "Mañana tengo una entrevista de trabajo.",
+     "da": "I morgen skal jeg til jobsamtale.",
+     "en": "Tomorrow I have a job interview."
     },
     {
      "es": "Te mando un correo.",

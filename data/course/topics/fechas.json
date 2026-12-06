@@ -103,6 +103,87 @@
      }
     }
    ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "january",
+     "es": "enero",
+     "da": "januar",
+     "en": "January"
+    },
+    {
+     "id": "february",
+     "es": "febrero",
+     "da": "februar",
+     "en": "February"
+    },
+    {
+     "id": "march",
+     "es": "marzo",
+     "da": "marts",
+     "en": "March"
+    },
+    {
+     "id": "april",
+     "es": "abril",
+     "da": "april",
+     "en": "April"
+    },
+    {
+     "id": "june",
+     "es": "junio",
+     "da": "juni",
+     "en": "June"
+    },
+    {
+     "id": "august",
+     "es": "agosto",
+     "da": "august",
+     "en": "August"
+    },
+    {
+     "id": "december",
+     "es": "diciembre",
+     "da": "december",
+     "en": "December"
+    },
+    {
+     "id": "next-week",
+     "es": "la semana que viene",
+     "da": "i næste uge",
+     "en": "next week"
+    },
+    {
+     "id": "the-day-after-tomorrow",
+     "es": "pasado mañana",
+     "da": "i overmorgen",
+     "en": "the day after tomorrow"
+    },
+    {
+     "id": "the-weekend",
+     "es": "el fin de semana",
+     "da": "weekenden",
+     "en": "the weekend"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Mi cumpleaños es el 3 de marzo.",
+     "da": "Min fødselsdag er den 3. marts.",
+     "en": "My birthday is on the 3rd of March."
+    },
+    {
+     "es": "Nos vamos de vacaciones en agosto.",
+     "da": "Vi tager på ferie i august.",
+     "en": "We're going on holiday in August."
+    },
+    {
+     "es": "¿Qué haces el fin de semana?",
+     "da": "Hvad laver du i weekenden?",
+     "en": "What are you doing at the weekend?"
+    }
+   ]
   }
  }
 }

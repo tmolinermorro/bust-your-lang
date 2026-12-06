@@ -1,7 +1,19 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
+    {
+     "id": "the-family",
+     "es": "la familia",
+     "da": "familien",
+     "en": "the family"
+    },
+    {
+     "id": "the-parents",
+     "es": "los padres",
+     "da": "forældrene",
+     "en": "the parents"
+    },
     {
      "id": "the-mother",
      "es": "la madre",
@@ -39,6 +51,81 @@
      "en": "the daughter"
     },
     {
+     "id": "the-grandfather",
+     "es": "el abuelo",
+     "da": "bedstefaren",
+     "en": "the grandfather"
+    },
+    {
+     "id": "the-husband",
+     "es": "el marido",
+     "da": "manden",
+     "en": "the husband"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Mi familia es grande.",
+     "da": "Min familie er stor.",
+     "en": "My family is big."
+    },
+    {
+     "es": "Tengo un hermano y una hermana.",
+     "da": "Jeg har en bror og en søster.",
+     "en": "I have a brother and a sister."
+    },
+    {
+     "es": "Mis padres viven en España.",
+     "da": "Mine forældre bor i Spanien.",
+     "en": "My parents live in Spain."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "the-baby",
+     "es": "el bebé",
+     "da": "babyen",
+     "en": "the baby"
+    },
+    {
+     "id": "to-get-married",
+     "es": "casarse",
+     "da": "at blive gift",
+     "en": "to get married"
+    },
+    {
+     "id": "to-get-divorced",
+     "es": "divorciarse",
+     "da": "at blive skilt",
+     "en": "to get divorced"
+    },
+    {
+     "id": "only-child",
+     "es": "hijo único",
+     "da": "enebarn",
+     "en": "only child"
+    },
+    {
+     "id": "the-twins",
+     "es": "los gemelos",
+     "da": "tvillingerne",
+     "en": "the twins"
+    },
+    {
+     "id": "the-cousin",
+     "es": "el primo",
+     "da": "fætteren",
+     "en": "the cousin"
+    },
+    {
+     "id": "the-grandparents",
+     "es": "los abuelos",
+     "da": "bedsteforældrene",
+     "en": "the grandparents"
+    },
+    {
      "id": "the-partner",
      "es": "la pareja",
      "da": "kæresten",
@@ -51,16 +138,10 @@
      "en": "a friend"
     },
     {
-     "id": "the-grandparents",
-     "es": "los abuelos",
-     "da": "bedsteforældrene",
-     "en": "the grandparents"
-    },
-    {
-     "id": "tall",
-     "es": "alto",
-     "da": "høj",
-     "en": "tall"
+     "id": "nice",
+     "es": "simpático",
+     "da": "sød",
+     "en": "nice"
     }
    ],
    "sentences": [
@@ -70,9 +151,9 @@
      "en": "I have two siblings."
     },
     {
-     "es": "Mi madre vive en España.",
-     "da": "Min mor bor i Spanien.",
-     "en": "My mother lives in Spain."
+     "es": "Se casaron el año pasado.",
+     "da": "De blev gift sidste år.",
+     "en": "They got married last year."
     },
     {
      "es": "Es mi mejor amigo.",

@@ -1,6 +1,6 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
     {
      "id": "the-train",
@@ -15,10 +15,34 @@
      "en": "the bus"
     },
     {
-     "id": "the-bike",
-     "es": "la bicicleta",
-     "da": "cyklen",
-     "en": "the bike"
+     "id": "the-car",
+     "es": "el coche",
+     "da": "bilen",
+     "en": "the car"
+    },
+    {
+     "id": "the-plane",
+     "es": "el avión",
+     "da": "flyet",
+     "en": "the plane"
+    },
+    {
+     "id": "the-taxi",
+     "es": "el taxi",
+     "da": "taxaen",
+     "en": "the taxi"
+    },
+    {
+     "id": "the-station",
+     "es": "la estación",
+     "da": "stationen",
+     "en": "the station"
+    },
+    {
+     "id": "the-bus-stop",
+     "es": "la parada de autobús",
+     "da": "busstoppestedet",
+     "en": "the bus stop"
     },
     {
      "id": "the-ticket",
@@ -27,10 +51,49 @@
      "en": "the ticket"
     },
     {
-     "id": "the-station",
-     "es": "la estación",
-     "da": "stationen",
-     "en": "the station"
+     "id": "the-airport",
+     "es": "el aeropuerto",
+     "da": "lufthavnen",
+     "en": "the airport"
+    },
+    {
+     "id": "the-street",
+     "es": "la calle",
+     "da": "gaden",
+     "en": "the street"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "¿Dónde está la estación?",
+     "da": "Hvor er stationen?",
+     "en": "Where is the station?"
+    },
+    {
+     "es": "Voy en autobús.",
+     "da": "Jeg tager bussen.",
+     "en": "I'm taking the bus."
+    },
+    {
+     "es": "Un billete, por favor.",
+     "da": "En billet, tak.",
+     "en": "A ticket, please."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-take-the-train",
+     "es": "coger el tren",
+     "da": "at tage toget",
+     "en": "to take the train"
+    },
+    {
+     "id": "a-return-ticket",
+     "es": "un billete de ida y vuelta",
+     "da": "en returbillet",
+     "en": "a return ticket"
     },
     {
      "id": "the-platform",
@@ -45,22 +108,40 @@
      "en": "the delay"
     },
     {
-     "id": "the-stop",
-     "es": "la parada",
-     "da": "stoppestedet",
-     "en": "the stop"
+     "id": "the-timetable",
+     "es": "el horario",
+     "da": "køreplanen",
+     "en": "the timetable"
     },
     {
-     "id": "the-car",
-     "es": "el coche",
-     "da": "bilen",
-     "en": "the car"
+     "id": "to-miss-the-train",
+     "es": "perder el tren",
+     "da": "at komme for sent til toget",
+     "en": "to miss the train"
+    },
+    {
+     "id": "the-bike",
+     "es": "la bicicleta",
+     "da": "cyklen",
+     "en": "the bike"
+    },
+    {
+     "id": "to-cycle",
+     "es": "montar en bici",
+     "da": "at cykle",
+     "en": "to cycle"
     },
     {
      "id": "to-the-left",
      "es": "a la izquierda",
      "da": "til venstre",
      "en": "to the left"
+    },
+    {
+     "id": "to-the-right",
+     "es": "a la derecha",
+     "da": "til højre",
+     "en": "to the right"
     }
    ],
    "sentences": [
@@ -70,9 +151,9 @@
      "en": "The train is delayed."
     },
     {
-     "es": "Un billete a Aarhus, por favor.",
-     "da": "En billet til Aarhus, tak.",
-     "en": "A ticket to Aarhus, please."
+     "es": "Un billete de ida y vuelta a Aarhus, por favor.",
+     "da": "En returbillet til Aarhus, tak.",
+     "en": "A return ticket to Aarhus, please."
     },
     {
      "es": "Voy al trabajo en bici.",

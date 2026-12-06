@@ -103,6 +103,110 @@
      }
     }
    ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "thirty",
+     "es": "treinta",
+     "da": "tredive",
+     "en": "thirty"
+    },
+    {
+     "id": "forty",
+     "es": "cuarenta",
+     "da": "fyrre",
+     "en": "forty"
+    },
+    {
+     "id": "fifty",
+     "es": "cincuenta",
+     "da": "halvtreds",
+     "en": "fifty"
+    },
+    {
+     "id": "a-thousand",
+     "es": "mil",
+     "da": "tusind",
+     "en": "a thousand"
+    },
+    {
+     "id": "first",
+     "es": "primero",
+     "da": "første",
+     "en": "first"
+    },
+    {
+     "id": "second",
+     "es": "segundo",
+     "da": "anden",
+     "en": "second"
+    },
+    {
+     "id": "half-past-two",
+     "es": "las dos y media",
+     "da": "halv tre",
+     "en": "half past two"
+    },
+    {
+     "id": "quarter-past-three",
+     "es": "las tres y cuarto",
+     "da": "kvart over tre",
+     "en": "quarter past three"
+    },
+    {
+     "id": "expensive",
+     "es": "caro",
+     "da": "dyr",
+     "en": "expensive"
+    },
+    {
+     "id": "cheap",
+     "es": "barato",
+     "da": "billig",
+     "en": "cheap"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "El tren sale a las dos y media.",
+     "da": "Toget kører halv tre.",
+     "en": "The train leaves at half past two."
+    },
+    {
+     "es": "Vivo en el segundo piso.",
+     "da": "Jeg bor på anden sal.",
+     "en": "I live on the second floor."
+    },
+    {
+     "es": "Es demasiado caro.",
+     "da": "Det er for dyrt.",
+     "en": "It's too expensive."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "Ojo con la hora: «halv tre» son las 2:30, media hora ANTES de las tres.",
+      "en": "Careful with the time: \"halv tre\" is 2:30, half an hour BEFORE three."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "På spansk hedder 2.30 «las dos y media»: to og en halv, ikke halv tre.",
+      "en": "Spanish says «las dos y media» (two and a half) for 2:30."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En inglés las 2:30 son «half past two»: media hora después de las dos.",
+      "da": "På engelsk er 2.30 «half past two»: en halv time over to."
+     }
+    }
+   ]
   }
  }
 }

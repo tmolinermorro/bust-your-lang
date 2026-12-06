@@ -1,24 +1,99 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
     {
-     "id": "the-cinema",
-     "es": "el cine",
-     "da": "biografen",
-     "en": "the cinema"
+     "id": "to-watch-tv",
+     "es": "ver la televisión",
+     "da": "at se fjernsyn",
+     "en": "to watch TV"
+    },
+    {
+     "id": "to-listen-to-music",
+     "es": "escuchar música",
+     "da": "at høre musik",
+     "en": "to listen to music"
+    },
+    {
+     "id": "to-read",
+     "es": "leer",
+     "da": "at læse",
+     "en": "to read"
+    },
+    {
+     "id": "to-go-to-the-cinema",
+     "es": "ir al cine",
+     "da": "at gå i biografen",
+     "en": "to go to the cinema"
+    },
+    {
+     "id": "the-theatre",
+     "es": "el teatro",
+     "da": "teatret",
+     "en": "the theatre"
+    },
+    {
+     "id": "the-park",
+     "es": "el parque",
+     "da": "parken",
+     "en": "the park"
+    },
+    {
+     "id": "to-dance",
+     "es": "bailar",
+     "da": "at danse",
+     "en": "to dance"
+    },
+    {
+     "id": "to-sing",
+     "es": "cantar",
+     "da": "at synge",
+     "en": "to sing"
+    },
+    {
+     "id": "a-film",
+     "es": "una película",
+     "da": "en film",
+     "en": "a film"
     },
     {
      "id": "a-concert",
      "es": "un concierto",
      "da": "en koncert",
      "en": "a concert"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Me gusta leer.",
+     "da": "Jeg kan godt lide at læse.",
+     "en": "I like reading."
     },
     {
-     "id": "a-party",
-     "es": "una fiesta",
-     "da": "en fest",
-     "en": "a party"
+     "es": "Esta noche vemos una película.",
+     "da": "I aften ser vi en film.",
+     "en": "Tonight we're watching a film."
+    },
+    {
+     "es": "Vamos al parque.",
+     "da": "Vi går i parken.",
+     "en": "We're going to the park."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "free-time",
+     "es": "el tiempo libre",
+     "da": "fritiden",
+     "en": "free time"
+    },
+    {
+     "id": "the-hobby",
+     "es": "la afición",
+     "da": "hobbyen",
+     "en": "the hobby"
     },
     {
      "id": "to-meet-up",
@@ -27,40 +102,46 @@
      "en": "to meet up"
     },
     {
+     "id": "to-invite",
+     "es": "invitar",
+     "da": "at invitere",
+     "en": "to invite"
+    },
+    {
+     "id": "to-go-out-with-friends",
+     "es": "salir con amigos",
+     "da": "at gå ud med venner",
+     "en": "to go out with friends"
+    },
+    {
+     "id": "the-ticket",
+     "es": "la entrada",
+     "da": "billetten",
+     "en": "the ticket"
+    },
+    {
+     "id": "an-exhibition",
+     "es": "una exposición",
+     "da": "en udstilling",
+     "en": "an exhibition"
+    },
+    {
+     "id": "a-party",
+     "es": "una fiesta",
+     "da": "en fest",
+     "en": "a party"
+    },
+    {
      "id": "the-weekend",
      "es": "el fin de semana",
      "da": "weekenden",
      "en": "the weekend"
     },
     {
-     "id": "do-you-have-time",
-     "es": "¿Tienes tiempo?",
-     "da": "Har du tid?",
-     "en": "Do you have time?"
-    },
-    {
-     "id": "maybe",
-     "es": "tal vez",
-     "da": "måske",
-     "en": "maybe"
-    },
-    {
-     "id": "a-book",
-     "es": "un libro",
-     "da": "en bog",
-     "en": "a book"
-    },
-    {
-     "id": "a-museum",
-     "es": "un museo",
-     "da": "et museum",
-     "en": "a museum"
-    },
-    {
-     "id": "fun",
-     "es": "divertido",
-     "da": "sjovt",
-     "en": "fun"
+     "id": "do-you-have-plans",
+     "es": "¿Tienes planes?",
+     "da": "Har du planer?",
+     "en": "Do you have plans?"
     }
    ],
    "sentences": [

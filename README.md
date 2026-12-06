@@ -33,6 +33,12 @@ The course home links to a separate page on claude.ai ("BYL Conversación", URL 
 
 Each word and sentence is written once in the three languages and works for every pair. Lessons expect 10 words and 3 sentences; `tips` (per target language) and `dialog` are optional. Keep `id`s stable: the review uses them. Write nouns with their article (en/et, el/la/un/una, a/the) and verbs with at/to.
 
+### Native review
+
+Each target language has a review sheet on claude.ai (BYL gennemgang dansk, BYL revisión español, BYL review English) with every word, sentence, dialogue line and grammar note, its CEFR level, topic, a verdict (OK / fix / unsure), a correction and a comment. The `ID` column (`topic@level|wordId`, `|s1` for sentences, `|d1.1` for dialogue lines, `|t1` for notes) says where each correction goes in `data/course/topics/<topic>.json`.
+
+A1–A2 vocabulary follows the Plan Curricular del Instituto Cervantes (Niveles de referencia, nociones específicas A1–A2); Danish and English follow the same concepts and still need native review.
+
 ## Free practice
 
 Language pair > type of exercise > topic.

@@ -103,6 +103,87 @@
      }
     }
    ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-introduce-someone",
+     "es": "presentar a alguien",
+     "da": "at præsentere nogen",
+     "en": "to introduce someone"
+    },
+    {
+     "id": "the-surname",
+     "es": "el apellido",
+     "da": "efternavnet",
+     "en": "the surname"
+    },
+    {
+     "id": "how-old-are-you",
+     "es": "¿Cuántos años tienes?",
+     "da": "Hvor gammel er du?",
+     "en": "How old are you?"
+    },
+    {
+     "id": "to-be-born",
+     "es": "nacer",
+     "da": "at blive født",
+     "en": "to be born"
+    },
+    {
+     "id": "married",
+     "es": "casado",
+     "da": "gift",
+     "en": "married"
+    },
+    {
+     "id": "single",
+     "es": "soltero",
+     "da": "single",
+     "en": "single"
+    },
+    {
+     "id": "what-do-you-do",
+     "es": "¿A qué te dedicas?",
+     "da": "Hvad laver du?",
+     "en": "What do you do?"
+    },
+    {
+     "id": "i-work-as",
+     "es": "trabajo de …",
+     "da": "jeg arbejder som …",
+     "en": "I work as …"
+    },
+    {
+     "id": "to-live-together",
+     "es": "vivir juntos",
+     "da": "at bo sammen",
+     "en": "to live together"
+    },
+    {
+     "id": "see-you",
+     "es": "¡Hasta luego!",
+     "da": "Vi ses!",
+     "en": "See you!"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Te presento a mi pareja.",
+     "da": "Det her er min kæreste.",
+     "en": "This is my partner."
+    },
+    {
+     "es": "Nací en Valencia en 1990.",
+     "da": "Jeg blev født i Valencia i 1990.",
+     "en": "I was born in Valencia in 1990."
+    },
+    {
+     "es": "Trabajo como profesora.",
+     "da": "Jeg arbejder som lærer.",
+     "en": "I work as a teacher."
+    }
+   ]
   }
  }
 }

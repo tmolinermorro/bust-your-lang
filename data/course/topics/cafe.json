@@ -227,6 +227,87 @@
      }
     }
    ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-have-a-drink",
+     "es": "tomar algo",
+     "da": "at få noget at drikke",
+     "en": "to have a drink"
+    },
+    {
+     "id": "an-orange-juice",
+     "es": "un zumo de naranja",
+     "da": "en appelsinjuice",
+     "en": "an orange juice"
+    },
+    {
+     "id": "a-herbal-tea",
+     "es": "una infusión",
+     "da": "en urtete",
+     "en": "a herbal tea"
+    },
+    {
+     "id": "a-cup",
+     "es": "una taza",
+     "da": "en kop",
+     "en": "a cup"
+    },
+    {
+     "id": "a-bottle-of-water",
+     "es": "una botella de agua",
+     "da": "en flaske vand",
+     "en": "a bottle of water"
+    },
+    {
+     "id": "a-piece-of-cake",
+     "es": "un trozo de tarta",
+     "da": "et stykke kage",
+     "en": "a piece of cake"
+    },
+    {
+     "id": "to-go",
+     "es": "para llevar",
+     "da": "med ud",
+     "en": "to go"
+    },
+    {
+     "id": "for-here",
+     "es": "para tomar aquí",
+     "da": "til her",
+     "en": "for here"
+    },
+    {
+     "id": "i-m-hungry",
+     "es": "tengo hambre",
+     "da": "jeg er sulten",
+     "en": "I'm hungry"
+    },
+    {
+     "id": "i-m-thirsty",
+     "es": "tengo sed",
+     "da": "jeg er tørstig",
+     "en": "I'm thirsty"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "¿Para tomar aquí o para llevar?",
+     "da": "Til her eller med ud?",
+     "en": "For here or to go?"
+    },
+    {
+     "es": "Tengo hambre, ¿pedimos algo?",
+     "da": "Jeg er sulten, skal vi bestille noget?",
+     "en": "I'm hungry, shall we order something?"
+    },
+    {
+     "es": "Una taza de té y un trozo de tarta, por favor.",
+     "da": "En kop te og et stykke kage, tak.",
+     "en": "A cup of tea and a piece of cake, please."
+    }
+   ]
   }
  }
 }

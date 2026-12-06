@@ -1,7 +1,13 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
+    {
+     "id": "to-do-sport",
+     "es": "hacer deporte",
+     "da": "at dyrke sport",
+     "en": "to do sport"
+    },
     {
      "id": "to-run",
      "es": "correr",
@@ -15,16 +21,91 @@
      "en": "to swim"
     },
     {
+     "id": "to-ski",
+     "es": "esquiar",
+     "da": "at stå på ski",
+     "en": "to ski"
+    },
+    {
+     "id": "to-play-football",
+     "es": "jugar al fútbol",
+     "da": "at spille fodbold",
+     "en": "to play football"
+    },
+    {
+     "id": "to-play-tennis",
+     "es": "jugar al tenis",
+     "da": "at spille tennis",
+     "en": "to play tennis"
+    },
+    {
+     "id": "the-mountain",
+     "es": "la montaña",
+     "da": "bjerget",
+     "en": "the mountain"
+    },
+    {
+     "id": "the-countryside",
+     "es": "el campo",
+     "da": "landet",
+     "en": "the countryside"
+    },
+    {
+     "id": "the-ball",
+     "es": "la pelota",
+     "da": "bolden",
+     "en": "the ball"
+    },
+    {
+     "id": "the-match",
+     "es": "el partido",
+     "da": "kampen",
+     "en": "the match"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Me gusta nadar.",
+     "da": "Jeg kan godt lide at svømme.",
+     "en": "I like swimming."
+    },
+    {
+     "es": "Juego al fútbol los sábados.",
+     "da": "Jeg spiller fodbold om lørdagen.",
+     "en": "I play football on Saturdays."
+    },
+    {
+     "es": "Corro por la mañana.",
+     "da": "Jeg løber om morgenen.",
+     "en": "I run in the morning."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
      "id": "the-gym",
      "es": "el gimnasio",
      "da": "fitnesscentret",
      "en": "the gym"
     },
     {
-     "id": "the-mountain-bike",
-     "es": "la bici de montaña",
-     "da": "mountainbiken",
-     "en": "the mountain bike"
+     "id": "the-swimming-pool",
+     "es": "la piscina",
+     "da": "svømmehallen",
+     "en": "the swimming pool"
+    },
+    {
+     "id": "to-go-hiking",
+     "es": "hacer senderismo",
+     "da": "at vandre",
+     "en": "to go hiking"
+    },
+    {
+     "id": "to-go-on-a-trip",
+     "es": "ir de excursión",
+     "da": "at tage på tur",
+     "en": "to go on a trip"
     },
     {
      "id": "the-forest",
@@ -33,10 +114,16 @@
      "en": "the forest"
     },
     {
-     "id": "the-mountain",
-     "es": "la montaña",
-     "da": "bjerget",
-     "en": "the mountain"
+     "id": "the-rucksack",
+     "es": "la mochila",
+     "da": "rygsækken",
+     "en": "the rucksack"
+    },
+    {
+     "id": "the-hiking-boots",
+     "es": "las botas de montaña",
+     "da": "vandrestøvlerne",
+     "en": "the hiking boots"
     },
     {
      "id": "the-training",
@@ -55,12 +142,6 @@
      "es": "el mapa",
      "da": "kortet",
      "en": "the map"
-    },
-    {
-     "id": "the-tent",
-     "es": "la tienda de campaña",
-     "da": "teltet",
-     "en": "the tent"
     }
    ],
    "sentences": [

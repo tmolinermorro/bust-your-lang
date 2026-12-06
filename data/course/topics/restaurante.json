@@ -1,42 +1,12 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
     {
-     "id": "the-menu",
-     "es": "la carta",
-     "da": "menukortet",
-     "en": "the menu"
-    },
-    {
-     "id": "the-bill",
-     "es": "la cuenta",
-     "da": "regningen",
-     "en": "the bill"
-    },
-    {
-     "id": "the-waiter",
-     "es": "el camarero",
-     "da": "tjeneren",
-     "en": "the waiter"
-    },
-    {
-     "id": "a-table",
-     "es": "una mesa",
-     "da": "et bord",
-     "en": "a table"
-    },
-    {
-     "id": "the-tip",
-     "es": "la propina",
-     "da": "drikkepengene",
-     "en": "the tip"
-    },
-    {
-     "id": "vegetarian",
-     "es": "vegetariano",
-     "da": "vegetar",
-     "en": "vegetarian"
+     "id": "the-breakfast",
+     "es": "el desayuno",
+     "da": "morgenmaden",
+     "en": "the breakfast"
     },
     {
      "id": "the-dinner",
@@ -45,22 +15,52 @@
      "en": "the dinner"
     },
     {
+     "id": "the-meat",
+     "es": "la carne",
+     "da": "kødet",
+     "en": "the meat"
+    },
+    {
+     "id": "the-fish",
+     "es": "el pescado",
+     "da": "fisken",
+     "en": "the fish"
+    },
+    {
+     "id": "the-soup",
+     "es": "la sopa",
+     "da": "suppen",
+     "en": "the soup"
+    },
+    {
+     "id": "the-salad",
+     "es": "la ensalada",
+     "da": "salaten",
+     "en": "the salad"
+    },
+    {
      "id": "the-dessert",
      "es": "el postre",
      "da": "desserten",
      "en": "the dessert"
     },
     {
-     "id": "delicious",
-     "es": "delicioso",
-     "da": "lækkert",
-     "en": "delicious"
+     "id": "the-waiter",
+     "es": "el camarero",
+     "da": "tjeneren",
+     "en": "the waiter"
     },
     {
-     "id": "a-beer",
-     "es": "una cerveza",
-     "da": "en øl",
-     "en": "a beer"
+     "id": "the-bill",
+     "es": "la cuenta",
+     "da": "regningen",
+     "en": "the bill"
+    },
+    {
+     "id": "the-wine",
+     "es": "el vino",
+     "da": "vinen",
+     "en": "the wine"
     }
    ],
    "sentences": [
@@ -70,14 +70,95 @@
      "en": "The bill, please."
     },
     {
-     "es": "¿Tienen una mesa para dos?",
-     "da": "Har I et bord til to?",
-     "en": "Do you have a table for two?"
+     "es": "Quiero pescado y ensalada.",
+     "da": "Jeg vil gerne have fisk og salat.",
+     "en": "I'd like fish and salad."
+    },
+    {
+     "es": "¿Vino o cerveza?",
+     "da": "Vin eller øl?",
+     "en": "Wine or beer?"
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-book-a-table",
+     "es": "reservar una mesa",
+     "da": "at bestille bord",
+     "en": "to book a table"
+    },
+    {
+     "id": "the-menu",
+     "es": "la carta",
+     "da": "menukortet",
+     "en": "the menu"
+    },
+    {
+     "id": "the-dish-of-the-day",
+     "es": "el plato del día",
+     "da": "dagens ret",
+     "en": "the dish of the day"
+    },
+    {
+     "id": "vegetarian",
+     "es": "vegetariano",
+     "da": "vegetar",
+     "en": "vegetarian"
+    },
+    {
+     "id": "the-tip",
+     "es": "la propina",
+     "da": "drikkepengene",
+     "en": "the tip"
+    },
+    {
+     "id": "delicious",
+     "es": "delicioso",
+     "da": "lækkert",
+     "en": "delicious"
+    },
+    {
+     "id": "spicy",
+     "es": "picante",
+     "da": "stærk",
+     "en": "spicy"
+    },
+    {
+     "id": "gluten-free",
+     "es": "sin gluten",
+     "da": "glutenfri",
+     "en": "gluten-free"
+    },
+    {
+     "id": "to-order",
+     "es": "pedir",
+     "da": "at bestille",
+     "en": "to order"
+    },
+    {
+     "id": "to-cook",
+     "es": "cocinar",
+     "da": "at lave mad",
+     "en": "to cook"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Quiero reservar una mesa para dos.",
+     "da": "Jeg vil gerne bestille et bord til to.",
+     "en": "I'd like to book a table for two."
     },
     {
      "es": "Soy vegetariana.",
      "da": "Jeg er vegetar.",
      "en": "I'm a vegetarian."
+    },
+    {
+     "es": "¿Cuál es el plato del día?",
+     "da": "Hvad er dagens ret?",
+     "en": "What is the dish of the day?"
     }
    ]
   }

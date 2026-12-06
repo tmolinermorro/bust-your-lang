@@ -1,24 +1,12 @@
 {
  "levels": {
-  "A2": {
+  "A1": {
    "words": [
     {
-     "id": "the-airport",
-     "es": "el aeropuerto",
-     "da": "lufthavnen",
-     "en": "the airport"
-    },
-    {
-     "id": "the-plane",
-     "es": "el avión",
-     "da": "flyet",
-     "en": "the plane"
-    },
-    {
-     "id": "the-hotel",
-     "es": "el hotel",
-     "da": "hotellet",
-     "en": "the hotel"
+     "id": "the-passport",
+     "es": "el pasaporte",
+     "da": "passet",
+     "en": "the passport"
     },
     {
      "id": "the-suitcase",
@@ -27,22 +15,109 @@
      "en": "the suitcase"
     },
     {
-     "id": "the-passport",
-     "es": "el pasaporte",
-     "da": "passet",
-     "en": "the passport"
+     "id": "the-map",
+     "es": "el mapa",
+     "da": "kortet",
+     "en": "the map"
     },
     {
-     "id": "the-room",
-     "es": "la habitación",
-     "da": "værelset",
-     "en": "the room"
+     "id": "the-hotel",
+     "es": "el hotel",
+     "da": "hotellet",
+     "en": "the hotel"
+    },
+    {
+     "id": "the-double-room",
+     "es": "la habitación doble",
+     "da": "dobbeltværelset",
+     "en": "the double room"
     },
     {
      "id": "the-beach",
      "es": "la playa",
      "da": "stranden",
      "en": "the beach"
+    },
+    {
+     "id": "the-campsite",
+     "es": "el camping",
+     "da": "campingpladsen",
+     "en": "the campsite"
+    },
+    {
+     "id": "the-holidays",
+     "es": "las vacaciones",
+     "da": "ferien",
+     "en": "the holidays"
+    },
+    {
+     "id": "to-travel",
+     "es": "viajar",
+     "da": "at rejse",
+     "en": "to travel"
+    },
+    {
+     "id": "the-tourist",
+     "es": "el turista",
+     "da": "turisten",
+     "en": "the tourist"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Me gusta viajar.",
+     "da": "Jeg kan godt lide at rejse.",
+     "en": "I like travelling."
+    },
+    {
+     "es": "Una habitación doble, por favor.",
+     "da": "Et dobbeltværelse, tak.",
+     "en": "A double room, please."
+    },
+    {
+     "es": "Vamos a la playa.",
+     "da": "Vi tager til stranden.",
+     "en": "We're going to the beach."
+    }
+   ]
+  },
+  "A2": {
+   "words": [
+    {
+     "id": "to-pack-your-suitcase",
+     "es": "hacer la maleta",
+     "da": "at pakke kufferten",
+     "en": "to pack your suitcase"
+    },
+    {
+     "id": "a-booking",
+     "es": "una reserva",
+     "da": "en reservation",
+     "en": "a booking"
+    },
+    {
+     "id": "the-travel-insurance",
+     "es": "el seguro de viaje",
+     "da": "rejseforsikringen",
+     "en": "the travel insurance"
+    },
+    {
+     "id": "an-excursion",
+     "es": "una excursión",
+     "da": "en udflugt",
+     "en": "an excursion"
+    },
+    {
+     "id": "the-tour-guide",
+     "es": "el guía turístico",
+     "da": "guiden",
+     "en": "the tour guide"
+    },
+    {
+     "id": "breakfast-included",
+     "es": "el desayuno incluido",
+     "da": "morgenmad inkluderet",
+     "en": "breakfast included"
     },
     {
      "id": "the-centre",
@@ -57,10 +132,16 @@
      "en": "straight ahead"
     },
     {
-     "id": "a-booking",
-     "es": "una reserva",
-     "da": "en reservation",
-     "en": "a booking"
+     "id": "to-miss-the-flight",
+     "es": "perder el vuelo",
+     "da": "at misse flyet",
+     "en": "to miss the flight"
+    },
+    {
+     "id": "the-reception",
+     "es": "la recepción",
+     "da": "receptionen",
+     "en": "the reception"
     }
    ],
    "sentences": [
