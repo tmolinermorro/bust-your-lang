@@ -71,6 +71,12 @@
       "hint": "backpack",
       "answer": [
         "mochila"
+      ],
+      "options": [
+        "mochila",
+        "valle",
+        "glaciar",
+        "niebla"
       ]
     },
     {
@@ -79,6 +85,12 @@
       "hint": "fog",
       "answer": [
         "niebla"
+      ],
+      "options": [
+        "niebla",
+        "cima",
+        "brújula",
+        "ladera"
       ]
     },
     {
@@ -87,6 +99,12 @@
       "hint": "compass",
       "answer": [
         "brújula"
+      ],
+      "options": [
+        "brújula",
+        "mochila",
+        "niebla",
+        "glaciar"
       ]
     },
     {
@@ -95,6 +113,12 @@
       "hint": "glacier",
       "answer": [
         "glaciar"
+      ],
+      "options": [
+        "glaciar",
+        "mochila",
+        "brújula",
+        "mapa"
       ]
     },
     {

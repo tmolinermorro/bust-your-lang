@@ -1,10 +1,87 @@
 {
   "title": "Saludos y números",
   "exercises": [
-    { "type": "match", "pairs": [["uno","en"],["dos","to"],["tres","tre"],["cuatro","fire"],["cinco","fem"]] },
-    { "type": "match", "pairs": [["hola","hej"],["adiós","farvel"],["sí","ja"],["no","nej"],["gracias","tak"]] },
-    { "type": "translate", "prompt": "Dos gatos", "answer": ["To katte"] },
-    { "type": "fill", "sentence": "Jeg har ___ katte", "hint": "tres", "answer": ["tre"] },
-    { "type": "choice", "prompt": "¿Qué significa «farvel»?", "options": ["adiós","hola","gracias","por favor"], "answer": 0 }
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "uno",
+          "en"
+        ],
+        [
+          "dos",
+          "to"
+        ],
+        [
+          "tres",
+          "tre"
+        ],
+        [
+          "cuatro",
+          "fire"
+        ],
+        [
+          "cinco",
+          "fem"
+        ]
+      ]
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hola",
+          "hej"
+        ],
+        [
+          "adiós",
+          "farvel"
+        ],
+        [
+          "sí",
+          "ja"
+        ],
+        [
+          "no",
+          "nej"
+        ],
+        [
+          "gracias",
+          "tak"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Dos gatos",
+      "answer": [
+        "To katte"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har ___ katte",
+      "hint": "tres",
+      "answer": [
+        "tre"
+      ],
+      "options": [
+        "tre",
+        "to",
+        "fire",
+        "fem"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Qué significa «farvel»?",
+      "options": [
+        "adiós",
+        "hola",
+        "gracias",
+        "por favor"
+      ],
+      "answer": 0
+    }
   ]
 }

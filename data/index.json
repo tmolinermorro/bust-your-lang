@@ -50,7 +50,8 @@
           "kind": "Topic"
         }
       ],
-      "from": "es"
+      "from": "es",
+      "to": "da"
     },
     {
       "id": "da-es",
@@ -97,7 +98,8 @@
           "title": "Flirt med humor",
           "kind": "Topic"
         }
-      ]
+      ],
+      "to": "es"
     },
     {
       "id": "en-da",
@@ -139,7 +141,8 @@
           "kind": "Topic"
         }
       ],
-      "from": "en"
+      "from": "en",
+      "to": "da"
     },
     {
       "id": "en-es",
@@ -186,7 +189,94 @@
           "kind": "Topic"
         }
       ],
-      "from": "en"
+      "from": "en",
+      "to": "es"
     }
-  ]
+  ],
+  "grammar": {
+    "da": [
+      {
+        "file": "grammar/da/nutid.json",
+        "title": {
+          "es": "Presente",
+          "en": "Present tense",
+          "da": "Nutid"
+        }
+      },
+      {
+        "file": "grammar/da/datid.json",
+        "title": {
+          "es": "Pasado",
+          "en": "Past tense",
+          "da": "Datid"
+        }
+      },
+      {
+        "file": "grammar/da/genus.json",
+        "title": {
+          "es": "Género: en / et",
+          "en": "Gender: en / et",
+          "da": "Køn: en / et"
+        }
+      },
+      {
+        "file": "grammar/da/flertal.json",
+        "title": {
+          "es": "Plural",
+          "en": "Plural",
+          "da": "Flertal"
+        }
+      },
+      {
+        "file": "grammar/da/praepositioner.json",
+        "title": {
+          "es": "Preposiciones",
+          "en": "Prepositions",
+          "da": "Præpositioner"
+        }
+      }
+    ],
+    "es": [
+      {
+        "file": "grammar/es/presente.json",
+        "title": {
+          "es": "Presente regular",
+          "en": "Regular present",
+          "da": "Nutid, regelmæssige verber"
+        }
+      },
+      {
+        "file": "grammar/es/irregulares.json",
+        "title": {
+          "es": "Verbos irregulares frecuentes",
+          "en": "Common irregular verbs",
+          "da": "Almindelige uregelmæssige verber"
+        }
+      },
+      {
+        "file": "grammar/es/ser-estar.json",
+        "title": {
+          "es": "Ser y estar",
+          "en": "Ser and estar",
+          "da": "Ser og estar"
+        }
+      },
+      {
+        "file": "grammar/es/genero.json",
+        "title": {
+          "es": "Género y concordancia",
+          "en": "Gender and agreement",
+          "da": "Køn og kongruens"
+        }
+      },
+      {
+        "file": "grammar/es/preposiciones.json",
+        "title": {
+          "es": "Preposiciones",
+          "en": "Prepositions",
+          "da": "Præpositioner"
+        }
+      }
+    ]
+  }
 }

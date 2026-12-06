@@ -1,13 +1,106 @@
 {
   "title": "Basics 1",
   "exercises": [
-    { "type": "match", "pairs": [["perro","hund"],["casa","hus"],["gato","kat"],["agua","vand"],["pan","brød"]] },
-    { "type": "translate", "prompt": "Tengo un perro", "answer": ["Jeg har en hund"] },
-    { "type": "translate", "prompt": "La casa es grande", "answer": ["Huset er stort"] },
-    { "type": "translate", "prompt": "Buenos días", "answer": ["Godmorgen","God morgen"] },
-    { "type": "fill", "sentence": "Jeg ___ en hund", "hint": "at have (tener)", "answer": ["har"] },
-    { "type": "fill", "sentence": "Jeg ___ kaffe", "hint": "at drikke (beber)", "answer": ["drikker"] },
-    { "type": "fill", "sentence": "Vi ___ glade", "hint": "at være (ser/estar)", "answer": ["er"], "note": "En danés el verbo no cambia según la persona: jeg er, du er, vi er." },
-    { "type": "choice", "prompt": "¿Cómo se dice «gracias» en danés?", "options": ["tak","hej","ja","nej"], "answer": 0 }
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "perro",
+          "hund"
+        ],
+        [
+          "casa",
+          "hus"
+        ],
+        [
+          "gato",
+          "kat"
+        ],
+        [
+          "agua",
+          "vand"
+        ],
+        [
+          "pan",
+          "brød"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Tengo un perro",
+      "answer": [
+        "Jeg har en hund"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "La casa es grande",
+      "answer": [
+        "Huset er stort"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Buenos días",
+      "answer": [
+        "Godmorgen",
+        "God morgen"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg ___ en hund",
+      "hint": "at have (tener)",
+      "answer": [
+        "har"
+      ],
+      "options": [
+        "har",
+        "er",
+        "hedder",
+        "kan"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg ___ kaffe",
+      "hint": "at drikke (beber)",
+      "answer": [
+        "drikker"
+      ],
+      "options": [
+        "drikker",
+        "spiser",
+        "læser",
+        "sover"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vi ___ glade",
+      "hint": "at være (ser/estar)",
+      "answer": [
+        "er"
+      ],
+      "note": "En danés el verbo no cambia según la persona: jeg er, du er, vi er.",
+      "options": [
+        "er",
+        "har",
+        "kan",
+        "skal"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "¿Cómo se dice «gracias» en danés?",
+      "options": [
+        "tak",
+        "hej",
+        "ja",
+        "nej"
+      ],
+      "answer": 0
+    }
   ]
 }

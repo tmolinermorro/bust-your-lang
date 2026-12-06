@@ -1,0 +1,98 @@
+{
+  "title": {
+    "es": "Verbos irregulares frecuentes",
+    "en": "Common irregular verbs",
+    "da": "Almindelige uregelmæssige verber"
+  },
+  "theory": {
+    "da": [
+      "Ir (gå): voy, vas, va, vamos, vais, van. Tener (have): tengo, tienes, tiene, tenemos, tenéis, tienen. Hacer (gøre): hago, haces, hace…",
+      "Querer (ville) og poder (kunne) ændrer stavelsen i stammen: quiero, quieres, quiere, queremos… / puedo, puedes, puede, podemos…",
+      "Formerne med nosotros og vosotros er mere regelmæssige end de andre."
+    ],
+    "en": [
+      "Ir (to go): voy, vas, va, vamos, vais, van. Tener (to have): tengo, tienes, tiene, tenemos, tenéis, tienen. Hacer (to do/make): hago, haces, hace…",
+      "Querer (to want) and poder (can) change the stem vowel: quiero, quieres, quiere, queremos… / puedo, puedes, puede, podemos…",
+      "The nosotros and vosotros forms are more regular than the rest."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "fill",
+      "sentence": "Yo ___ a Aarhus mañana. (ir)",
+      "answer": [
+        "voy"
+      ],
+      "tr": {
+        "da": "Jeg tager til Aarhus i morgen.",
+        "en": "I am going to Aarhus tomorrow."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Tú ___ un perro. (tener)",
+      "answer": [
+        "tienes"
+      ],
+      "tr": {
+        "da": "Du har en hund.",
+        "en": "You have a dog."
+      },
+      "options": [
+        "tienes",
+        "tenes",
+        "tengas"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Yo ___ la cena. (hacer)",
+      "answer": [
+        "hago"
+      ],
+      "tr": {
+        "da": "Jeg laver aftensmad.",
+        "en": "I make dinner."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Ella ___ un café. (querer)",
+      "answer": [
+        "quiere"
+      ],
+      "tr": {
+        "da": "Hun vil have en kaffe.",
+        "en": "She wants a coffee."
+      },
+      "options": [
+        "quiere",
+        "queres",
+        "quere"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "¿___ ayudarme? (tú, poder)",
+      "answer": [
+        "Puedes",
+        "puedes"
+      ],
+      "tr": {
+        "da": "Kan du hjælpe mig?",
+        "en": "Can you help me?"
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Nosotros ___ a la montaña. (ir)",
+      "answer": [
+        "vamos"
+      ],
+      "tr": {
+        "da": "Vi tager til bjergene.",
+        "en": "We go to the mountains."
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "title": {
+    "es": "Género y concordancia",
+    "en": "Gender and agreement",
+    "da": "Køn og kongruens"
+  },
+  "theory": {
+    "da": [
+      "Alle navneord er hankøn eller hunkøn. Bestemt kendeord: el / la (flertal los / las). Ubestemt: un / una (flertal unos / unas).",
+      "Ord på -o er som regel hankøn og ord på -a hunkøn, men der er undtagelser: el día, la mano.",
+      "Tillægsord retter sig efter navneordet i køn og tal: un gato pequeño, una casa pequeña, unos gatos pequeños."
+    ],
+    "en": [
+      "Every noun is masculine or feminine. Definite article: el / la (plural los / las). Indefinite: un / una (plural unos / unas).",
+      "Words ending in -o are usually masculine and those in -a feminine, with exceptions: el día, la mano.",
+      "Adjectives agree with the noun in gender and number: un gato pequeño, una casa pequeña, unos gatos pequeños."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "fill",
+      "sentence": "___ casa es grande.",
+      "answer": [
+        "La"
+      ],
+      "tr": {
+        "da": "Huset er stort.",
+        "en": "The house is big."
+      },
+      "options": [
+        "La",
+        "El"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "___ libro es nuevo.",
+      "answer": [
+        "El"
+      ],
+      "tr": {
+        "da": "Bogen er ny.",
+        "en": "The book is new."
+      },
+      "options": [
+        "El",
+        "La"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tengo ___ perro negro.",
+      "answer": [
+        "un"
+      ],
+      "tr": {
+        "da": "Jeg har en sort hund.",
+        "en": "I have a black dog."
+      },
+      "options": [
+        "un",
+        "una"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Ella es muy ___. (alto)",
+      "answer": [
+        "alta"
+      ],
+      "tr": {
+        "da": "Hun er meget høj.",
+        "en": "She is very tall."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Los gatos son ___. (pequeño)",
+      "answer": [
+        "pequeños"
+      ],
+      "tr": {
+        "da": "Kattene er små.",
+        "en": "The cats are small."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "___ manos están frías.",
+      "answer": [
+        "Las"
+      ],
+      "tr": {
+        "da": "Hænderne er kolde.",
+        "en": "The hands are cold."
+      },
+      "options": [
+        "Las",
+        "Los",
+        "La"
+      ]
+    }
+  ]
+}

@@ -71,6 +71,12 @@
       "hint": "arnés",
       "answer": [
         "sele"
+      ],
+      "options": [
+        "sele",
+        "overhæng",
+        "rute",
+        "revne"
       ]
     },
     {
@@ -79,6 +85,12 @@
       "hint": "magnesio",
       "answer": [
         "kalk"
+      ],
+      "options": [
+        "kalk",
+        "overhæng",
+        "rute",
+        "revne"
       ]
     },
     {
@@ -87,14 +99,26 @@
       "hint": "casco",
       "answer": [
         "hjelm"
+      ],
+      "options": [
+        "hjelm",
+        "rute",
+        "greb",
+        "revne"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Det her ___ er meget langt",
+      "sentence": "Jeg binder ___ fast til selen",
       "hint": "cuerda",
       "answer": [
         "tov"
+      ],
+      "options": [
+        "tov",
+        "kalk",
+        "revne",
+        "rute"
       ]
     },
     {

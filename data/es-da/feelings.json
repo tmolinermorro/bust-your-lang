@@ -71,14 +71,26 @@
       "hint": "orgulloso",
       "answer": [
         "stolt"
+      ],
+      "options": [
+        "stolt",
+        "rolig",
+        "glad",
+        "ked af det"
       ]
     },
     {
       "type": "fill",
-      "sentence": "I dag er jeg meget ___",
+      "sentence": "Jeg sov kun tre timer, så i dag er jeg meget ___",
       "hint": "cansado",
       "answer": [
         "træt"
+      ],
+      "options": [
+        "træt",
+        "glad",
+        "stolt",
+        "rolig"
       ]
     },
     {
@@ -87,6 +99,12 @@
       "hint": "nervioso",
       "answer": [
         "nervøs"
+      ],
+      "options": [
+        "nervøs",
+        "træt",
+        "stolt",
+        "ensom"
       ]
     },
     {
@@ -95,6 +113,12 @@
       "hint": "abrazo",
       "answer": [
         "kram"
+      ],
+      "options": [
+        "kram",
+        "ked af det",
+        "rolig",
+        "stolt"
       ]
     },
     {

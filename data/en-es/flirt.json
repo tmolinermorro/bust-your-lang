@@ -67,34 +67,58 @@
     },
     {
       "type": "fill",
-      "sentence": "Tienes una ___ preciosa",
+      "sentence": "Tienes una ___ en la cara que te queda genial",
       "hint": "smile",
       "answer": [
         "sonrisa"
+      ],
+      "options": [
+        "sonrisa",
+        "abrazo",
+        "beso",
+        "chiste"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Me pierdo en tus ___",
-      "hint": "eyes",
+      "sentence": "Cuéntame otro ___, que me haces reír",
+      "hint": "joke",
       "answer": [
-        "ojos"
+        "chiste"
+      ],
+      "options": [
+        "chiste",
+        "abrazo",
+        "sonrisa",
+        "beso"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Ha sido un ___ muy bonito",
+      "sentence": "Me ha dicho un ___ sobre mi pelo: dice que me queda genial",
       "hint": "compliment",
       "answer": [
         "cumplido"
+      ],
+      "options": [
+        "cumplido",
+        "abrazo",
+        "beso",
+        "guiño"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Me gustaría darte un ___",
+      "sentence": "Estás triste, así que me gustaría darte un ___ fuerte",
       "hint": "hug",
       "answer": [
         "abrazo"
+      ],
+      "options": [
+        "abrazo",
+        "cumplido",
+        "chiste",
+        "guiño"
       ]
     },
     {

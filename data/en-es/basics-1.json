@@ -1,11 +1,84 @@
 {
   "title": "Basics 1",
   "exercises": [
-    { "type": "match", "pairs": [["dog","perro"],["house","casa"],["cat","gato"],["water","agua"],["bread","pan"]] },
-    { "type": "translate", "prompt": "I have a dog", "answer": ["Tengo un perro","Yo tengo un perro"] },
-    { "type": "translate", "prompt": "The house is big", "answer": ["La casa es grande"] },
-    { "type": "fill", "sentence": "Yo ___ un perro", "hint": "tener (to have)", "answer": ["tengo"] },
-    { "type": "fill", "sentence": "Nosotros ___ en casa", "hint": "estar (to be, for location)", "answer": ["estamos"] },
-    { "type": "choice", "prompt": "How do you say “thank you”?", "options": ["gracias","hola","sí","no"], "answer": 0 }
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "dog",
+          "perro"
+        ],
+        [
+          "house",
+          "casa"
+        ],
+        [
+          "cat",
+          "gato"
+        ],
+        [
+          "water",
+          "agua"
+        ],
+        [
+          "bread",
+          "pan"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "I have a dog",
+      "answer": [
+        "Tengo un perro",
+        "Yo tengo un perro"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "The house is big",
+      "answer": [
+        "La casa es grande"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Yo ___ un perro",
+      "hint": "tener (to have)",
+      "answer": [
+        "tengo"
+      ],
+      "options": [
+        "tengo",
+        "tienes",
+        "tenemos",
+        "tiene"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Nosotros ___ en casa",
+      "hint": "estar (to be, for location)",
+      "answer": [
+        "estamos"
+      ],
+      "options": [
+        "estamos",
+        "estoy",
+        "están",
+        "somos"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "How do you say “thank you”?",
+      "options": [
+        "gracias",
+        "hola",
+        "sí",
+        "no"
+      ],
+      "answer": 0
+    }
   ]
 }

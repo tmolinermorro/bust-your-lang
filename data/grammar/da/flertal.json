@@ -1,0 +1,97 @@
+{
+  "title": {
+    "es": "Plural",
+    "en": "Plural",
+    "da": "Flertal"
+  },
+  "theory": {
+    "es": [
+      "Hay tres terminaciones de plural: -er (en bil → biler), -e (et hus → huse) o ninguna (et barn → børn).",
+      "Las palabras que acaban en -e suelen añadir solo -r: en pige → piger.",
+      "Algunas son irregulares y se aprenden de memoria: en mand → mænd, et barn → børn."
+    ],
+    "en": [
+      "There are three plural endings: -er (en bil → biler), -e (et hus → huse) or none (et barn → børn).",
+      "Words ending in -e usually add just -r: en pige → piger.",
+      "Some are irregular and must be memorised: en mand → mænd, et barn → børn."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "fill",
+      "sentence": "Jeg har to ___. (en bil)",
+      "answer": [
+        "biler"
+      ],
+      "tr": {
+        "es": "Tengo dos coches.",
+        "en": "I have two cars."
+      },
+      "options": [
+        "biler",
+        "bile",
+        "bil"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vi har tre ___. (et hus)",
+      "answer": [
+        "huse"
+      ],
+      "tr": {
+        "es": "Tenemos tres casas.",
+        "en": "We have three houses."
+      },
+      "options": [
+        "huse",
+        "huser",
+        "hus"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Der er fire ___ i klassen. (en pige)",
+      "answer": [
+        "piger"
+      ],
+      "tr": {
+        "es": "Hay cuatro chicas en la clase.",
+        "en": "There are four girls in the class."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Der er mange ___ her. (en mand)",
+      "answer": [
+        "mænd"
+      ],
+      "tr": {
+        "es": "Aquí hay muchos hombres.",
+        "en": "There are many men here."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "To ___ leger i haven. (et barn)",
+      "answer": [
+        "børn"
+      ],
+      "tr": {
+        "es": "Dos niños juegan en el jardín.",
+        "en": "Two children are playing in the garden."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg har to ___. (en kat)",
+      "answer": [
+        "katte"
+      ],
+      "tr": {
+        "es": "Tengo dos gatos.",
+        "en": "I have two cats."
+      }
+    }
+  ]
+}

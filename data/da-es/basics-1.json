@@ -54,6 +54,12 @@
       "hint": "at have (tener)",
       "answer": [
         "tengo"
+      ],
+      "options": [
+        "tengo",
+        "tienes",
+        "tenemos",
+        "tiene"
       ]
     },
     {
@@ -62,6 +68,12 @@
       "hint": "at drikke (beber)",
       "answer": [
         "bebo"
+      ],
+      "options": [
+        "bebo",
+        "bebes",
+        "bebe",
+        "bebemos"
       ]
     },
     {
@@ -71,7 +83,13 @@
       "answer": [
         "somos"
       ],
-      "note": "Spansk har to verber for “at være”: ser (egenskaber) og estar (sted og tilstand)."
+      "note": "Spansk har to verber for “at være”: ser (egenskaber) og estar (sted og tilstand).",
+      "options": [
+        "somos",
+        "soy",
+        "eres",
+        "son"
+      ]
     },
     {
       "type": "choice",

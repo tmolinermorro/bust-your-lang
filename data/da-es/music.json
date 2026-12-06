@@ -71,6 +71,12 @@
       "hint": "guitar",
       "answer": [
         "guitarra"
+      ],
+      "options": [
+        "guitarra",
+        "volumen",
+        "eco",
+        "auriculares"
       ]
     },
     {
@@ -79,6 +85,12 @@
       "hint": "ekko",
       "answer": [
         "eco"
+      ],
+      "options": [
+        "eco",
+        "guitarra",
+        "altavoz",
+        "auriculares"
       ]
     },
     {
@@ -87,6 +99,12 @@
       "hint": "højttaler",
       "answer": [
         "altavoz"
+      ],
+      "options": [
+        "altavoz",
+        "melodía",
+        "acorde",
+        "ritmo"
       ]
     },
     {
@@ -95,6 +113,12 @@
       "hint": "støj",
       "answer": [
         "ruido"
+      ],
+      "options": [
+        "ruido",
+        "acorde",
+        "auriculares",
+        "altavoz"
       ]
     },
     {

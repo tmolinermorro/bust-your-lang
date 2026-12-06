@@ -1,0 +1,99 @@
+{
+  "title": {
+    "es": "Género: en / et",
+    "en": "Gender: en / et",
+    "da": "Køn: en / et"
+  },
+  "theory": {
+    "es": [
+      "El danés tiene dos géneros: común (en) y neutro (et). Casi tres de cada cuatro palabras son “en”, así que conviene aprender cada palabra con su artículo.",
+      "El artículo indefinido va delante: en hund, et hus.",
+      "El artículo definido es un sufijo: en bil → bilen, et hus → huset."
+    ],
+    "en": [
+      "Danish has two genders: common (en) and neuter (et). About three words in four are “en”, so learn each word with its article.",
+      "The indefinite article goes in front: en hund, et hus.",
+      "The definite article is a suffix: en bil → bilen, et hus → huset."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "fill",
+      "sentence": "Jeg har ___ hund.",
+      "answer": [
+        "en"
+      ],
+      "tr": {
+        "es": "Tengo un perro.",
+        "en": "I have a dog."
+      },
+      "options": [
+        "en",
+        "et"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vi bor i ___ hus.",
+      "answer": [
+        "et"
+      ],
+      "tr": {
+        "es": "Vivimos en una casa.",
+        "en": "We live in a house."
+      },
+      "options": [
+        "en",
+        "et"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Bil___ er rød. (en bil)",
+      "answer": [
+        "en"
+      ],
+      "tr": {
+        "es": "El coche es rojo.",
+        "en": "The car is red."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Hus___ er stort. (et hus)",
+      "answer": [
+        "et"
+      ],
+      "tr": {
+        "es": "La casa es grande.",
+        "en": "The house is big."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Hun har ___ cykel.",
+      "answer": [
+        "en"
+      ],
+      "tr": {
+        "es": "Ella tiene una bici.",
+        "en": "She has a bike."
+      },
+      "options": [
+        "en",
+        "et"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Det er ___ barn. (et barn)",
+      "answer": [
+        "et"
+      ],
+      "tr": {
+        "es": "Es un niño.",
+        "en": "It is a child."
+      }
+    }
+  ]
+}

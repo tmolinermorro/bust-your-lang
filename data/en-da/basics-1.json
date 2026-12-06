@@ -1,11 +1,84 @@
 {
   "title": "Basics 1",
   "exercises": [
-    { "type": "match", "pairs": [["dog","hund"],["house","hus"],["cat","kat"],["water","vand"],["bread","brød"]] },
-    { "type": "translate", "prompt": "I have a dog", "answer": ["Jeg har en hund"] },
-    { "type": "translate", "prompt": "The house is big", "answer": ["Huset er stort"] },
-    { "type": "fill", "sentence": "Jeg ___ en hund", "hint": "at have (to have)", "answer": ["har"] },
-    { "type": "fill", "sentence": "Vi ___ glade", "hint": "at være (to be)", "answer": ["er"], "note": "Danish verbs don’t change by person: jeg er, du er, vi er." },
-    { "type": "choice", "prompt": "How do you say “thank you”?", "options": ["tak","hej","ja","nej"], "answer": 0 }
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "dog",
+          "hund"
+        ],
+        [
+          "house",
+          "hus"
+        ],
+        [
+          "cat",
+          "kat"
+        ],
+        [
+          "water",
+          "vand"
+        ],
+        [
+          "bread",
+          "brød"
+        ]
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "I have a dog",
+      "answer": [
+        "Jeg har en hund"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "The house is big",
+      "answer": [
+        "Huset er stort"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg ___ en hund",
+      "hint": "at have (to have)",
+      "answer": [
+        "har"
+      ],
+      "options": [
+        "har",
+        "er",
+        "hedder",
+        "kan"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vi ___ glade",
+      "hint": "at være (to be)",
+      "answer": [
+        "er"
+      ],
+      "note": "Danish verbs don’t change by person: jeg er, du er, vi er.",
+      "options": [
+        "er",
+        "har",
+        "kan",
+        "skal"
+      ]
+    },
+    {
+      "type": "choice",
+      "prompt": "How do you say “thank you”?",
+      "options": [
+        "tak",
+        "hej",
+        "ja",
+        "nej"
+      ],
+      "answer": 0
+    }
   ]
 }

@@ -1,65 +1,64 @@
 // Bust Your Lang: the app only renders. All learning material lives in /data.
-// To add a lesson: drop a JSON file in data/<pair>/ and list it in data/index.json.
-// To add an exercise type: add one function to `types` below.
+// Structure: language pair > type of exercise > topic.
+//  - Vocabulary (pairs / fill the gap) and translation use data/<pair>/<topic>.json, any mix of exercise types per file.
+//  - Grammar uses data/grammar/<target language>/<topic>.json (theory + fill-in sentences).
 // Interface language per pair comes from "from" in data/index.json (en, es or da).
 
 const root = document.getElementById('app');
 
 const STR = {
-  en: { check: 'Check', cont: 'Continue', fin: 'Finish', ok: 'Correct', no: 'Not quite', ans: 'Answer: ', back: 'Back',
-        again: 'Try again', toLessons: 'Back to lessons', pick: 'Choose a lesson.', best: 'best', of: ' of ', correct: ' correct',
-        match: 'Match the pairs', translate: 'Translate', fill: 'Fill the gap', choice: 'Choose',
-        Vocabulary: 'Vocabulary', Proverbs: 'Proverbs',
-        level: 'Level', streak: 'Streak', combo: 'Combo', xp: 'XP', hearts: 'Lives',
-        outTitle: 'Out of lives', outSub: 'You keep the XP you earned. Try the lesson again.',
-        bonusBtn: 'Music bonus', bonusTitle: 'Music bonus', bonusSub: 'Earned with 2+ stars. Listen while you learn.',
-        another: 'Another one', openSp: 'Open in Spotify', newAch: 'Unlocked', lvlUp: 'Level up! You reached level ',
-        ach_first: 'First lesson done', ach_perfect: 'Perfect lesson', ach_combo5: 'Combo of 5', ach_streak3: '3-day streak', ach_xp100: '100 XP',
-        modeTitle: 'How do you want to learn?', modeGame: 'Game mode', modeGameD: 'XP, levels, lives, daily streak and a music bonus',
-        modeNormal: 'Normal mode', modeNormalD: 'Plain practice: no lives, no points', mode: 'Mode', change: 'change' },
-  es: { check: 'Comprobar', cont: 'Continuar', fin: 'Terminar', ok: 'Correcto', no: 'No del todo', ans: 'Respuesta: ', back: 'Volver',
-        again: 'Intentar de nuevo', toLessons: 'Volver a las lecciones', pick: 'Elige una lección.', best: 'mejor', of: ' de ', correct: ' correctas',
-        match: 'Une las parejas', translate: 'Traduce', fill: 'Rellena el hueco', choice: 'Elige',
-        Vocabulary: 'Vocabulario', Proverbs: 'Refranes',
-        level: 'Nivel', streak: 'Racha', combo: 'Combo', xp: 'XP', hearts: 'Vidas',
-        outTitle: 'Sin vidas', outSub: 'Te quedas con la XP ganada. Prueba la lección de nuevo.',
-        bonusBtn: 'Bonus de música', bonusTitle: 'Bonus de música', bonusSub: 'Se gana con 2 estrellas o más. Escucha mientras aprendes.',
-        another: 'Otra', openSp: 'Abrir en Spotify', newAch: 'Desbloqueado', lvlUp: '¡Subes de nivel! Ya eres nivel ',
-        ach_first: 'Primera lección', ach_perfect: 'Lección perfecta', ach_combo5: 'Combo de 5', ach_streak3: '3 días seguidos', ach_xp100: '100 XP',
-        modeTitle: '¿Cómo quieres aprender?', modeGame: 'Modo juego', modeGameD: 'XP, niveles, vidas, racha diaria y bonus de música',
-        modeNormal: 'Modo normal', modeNormalD: 'Práctica sencilla: sin vidas ni puntos', mode: 'Modo', change: 'cambiar' }
-};
-Object.assign(STR.en, {
-  Topic: 'Topic', modeRpg: 'Adventure mode (RPG)', modeRpgD: 'Battle monsters with your words: HP, trance, hints and coins',
-  rpgHero: 'Hero', exp: 'EXP', coins: 'Coins', hp: 'HP', mp: 'MP', limit: 'Trance', hint: 'Hint', flee: 'Flee', dmg: 'damage',
-  rpgHit: 'Hit!', rpgMiss: 'Missed! You take a hit.', rpgTrance: 'TRANCE! Your next hit deals triple damage and heals you.',
-  rpgAppears: '{n} appears!', rpgVictory: 'Victory!', rpgDefeat: 'Defeated', rpgDefeatSub: 'You keep your EXP. Rest up and try again.', rank: 'Rank'
-});
-Object.assign(STR.es, {
-  Topic: 'Tema', modeRpg: 'Modo aventura (RPG)', modeRpgD: 'Combate monstruos con tus palabras: HP, trance, pistas y monedas',
-  rpgHero: 'Héroe', exp: 'EXP', coins: 'Monedas', hp: 'HP', mp: 'MP', limit: 'Trance', hint: 'Pista', flee: 'Huir', dmg: 'de daño',
-  rpgHit: '¡Golpe!', rpgMiss: 'Fallaste. Recibes un golpe.', rpgTrance: '¡TRANCE! Tu próximo golpe hace daño triple y te cura.',
-  rpgAppears: '¡Aparece {n}!', rpgVictory: '¡Victoria!', rpgDefeat: 'Derrota', rpgDefeatSub: 'Conservas la EXP. Descansa y vuelve a intentarlo.', rank: 'Rango'
-});
-STR.da = {
-  check: 'Tjek', cont: 'Fortsæt', fin: 'Afslut', ok: 'Rigtigt', no: 'Ikke helt', ans: 'Svar: ', back: 'Tilbage',
-  again: 'Prøv igen', toLessons: 'Tilbage til lektioner', pick: 'Vælg en lektion.', best: 'bedste', of: ' af ', correct: ' rigtige',
-  match: 'Match parrene', translate: 'Oversæt', fill: 'Udfyld hullet', choice: 'Vælg',
-  Vocabulary: 'Ordforråd', Proverbs: 'Ordsprog',
-  level: 'Niveau', streak: 'Række', combo: 'Kombo', xp: 'XP', hearts: 'Liv',
-  outTitle: 'Ude af liv', outSub: 'Du beholder den XP, du har tjent. Prøv lektionen igen.',
-  bonusBtn: 'Musikbonus', bonusTitle: 'Musikbonus', bonusSub: 'Optjenes med 2 stjerner eller mere. Lyt, mens du lærer.',
-  another: 'En anden', openSp: 'Åbn i Spotify', newAch: 'Låst op', lvlUp: 'Niveau op! Du nåede niveau ',
-  ach_first: 'Første lektion', ach_perfect: 'Perfekt lektion', ach_combo5: 'Kombo på 5', ach_streak3: '3 dage i træk', ach_xp100: '100 XP',
-  modeTitle: 'Hvordan vil du lære?', modeGame: 'Spiltilstand', modeGameD: 'XP, niveauer, liv, daglig række og musikbonus',
-  modeNormal: 'Normal tilstand', modeNormalD: 'Almindelig øvelse: ingen liv, ingen point', mode: 'Tilstand', change: 'skift',
-  Topic: 'Emne', modeRpg: 'Eventyrtilstand (RPG)', modeRpgD: 'Bekæmp monstre med dine ord: HP, trance, hints og mønter',
-  rpgHero: 'Helt', exp: 'EXP', coins: 'Mønter', hp: 'HP', mp: 'MP', limit: 'Trance', hint: 'Hint', flee: 'Flygt', dmg: 'skade',
-  rpgHit: 'Træf!', rpgMiss: 'Forbi! Du tager et slag.', rpgTrance: 'TRANCE! Dit næste slag giver tredobbelt skade og heler dig.',
-  rpgAppears: '{n} dukker op!', rpgVictory: 'Sejr!', rpgDefeat: 'Besejret', rpgDefeatSub: 'Du beholder din EXP. Hvil dig og prøv igen.', rank: 'Rang'
+  en: {
+    pickPair: 'Pick a language pair.', pickAct: 'What do you want to practise?', pickTopic: 'Choose a topic.',
+    a_pairs: 'Vocabulary: match pairs', a_pairs_d: 'Join each word with its translation.',
+    a_gaps: 'Vocabulary: fill the gap', a_gaps_d: 'Choose the right word to complete the sentence.',
+    a_grammar: 'Grammar', a_grammar_d: 'A short explanation, then sentences to complete.',
+    a_translate: 'Translate sentences', a_translate_d: 'Whole phrases and proverbs.',
+    bonus: 'Music bonus', bonus_d: 'Playlists in the language you are learning.', bonusSub: 'Listen while you learn.',
+    another: 'Another one', openSp: 'Open in Spotify',
+    Vocabulary: 'Vocabulary', Proverbs: 'Proverbs', Topic: 'Topic', Grammar: 'Grammar',
+    match: 'Match the pairs', translate: 'Translate', fill: 'Fill the gap', choice: 'Choose',
+    theory: 'Theory', practise: 'Practise', close: 'Close',
+    check: 'Check', cont: 'Continue', fin: 'Finish', ok: 'Correct', no: 'Not quite', ans: 'Answer: ',
+    back: 'Back', again: 'Try again', otherTopic: 'Another topic', toActs: 'Back to exercises',
+    of: ' of ', correct: ' correct', best: 'best', exercises: 'exercises', nothing: 'Nothing here yet.',
+    themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', theme: 'Theme'
+  },
+  es: {
+    pickPair: 'Elige un par de idiomas.', pickAct: '¿Qué quieres practicar?', pickTopic: 'Elige una temática.',
+    a_pairs: 'Vocabulario: parejas', a_pairs_d: 'Une cada palabra con su traducción.',
+    a_gaps: 'Vocabulario: rellenar huecos', a_gaps_d: 'Elige la palabra que completa la frase.',
+    a_grammar: 'Gramática', a_grammar_d: 'Una explicación breve y frases para completar.',
+    a_translate: 'Traducir frases', a_translate_d: 'Frases completas y refranes.',
+    bonus: 'Bonus de música', bonus_d: 'Listas en el idioma que estás aprendiendo.', bonusSub: 'Escucha mientras aprendes.',
+    another: 'Otra', openSp: 'Abrir en Spotify',
+    Vocabulary: 'Vocabulario', Proverbs: 'Refranes', Topic: 'Temática', Grammar: 'Gramática',
+    match: 'Une las parejas', translate: 'Traduce', fill: 'Rellena el hueco', choice: 'Elige',
+    theory: 'Teoría', practise: 'Practicar', close: 'Cerrar',
+    check: 'Comprobar', cont: 'Continuar', fin: 'Terminar', ok: 'Correcto', no: 'No del todo', ans: 'Respuesta: ',
+    back: 'Volver', again: 'Intentar de nuevo', otherTopic: 'Otra temática', toActs: 'Volver a los ejercicios',
+    of: ' de ', correct: ' correctas', best: 'mejor', exercises: 'ejercicios', nothing: 'Aún no hay nada aquí.',
+    themeAuto: 'Auto', themeLight: 'Claro', themeDark: 'Oscuro', theme: 'Tema'
+  },
+  da: {
+    pickPair: 'Vælg et sprogpar.', pickAct: 'Hvad vil du øve?', pickTopic: 'Vælg et emne.',
+    a_pairs: 'Ordforråd: match parrene', a_pairs_d: 'Forbind hvert ord med dets oversættelse.',
+    a_gaps: 'Ordforråd: udfyld hullet', a_gaps_d: 'Vælg det ord, der fuldender sætningen.',
+    a_grammar: 'Grammatik', a_grammar_d: 'En kort forklaring og sætninger, du skal udfylde.',
+    a_translate: 'Oversæt sætninger', a_translate_d: 'Hele sætninger og ordsprog.',
+    bonus: 'Musikbonus', bonus_d: 'Playlister på det sprog, du lærer.', bonusSub: 'Lyt, mens du lærer.',
+    another: 'En anden', openSp: 'Åbn i Spotify',
+    Vocabulary: 'Ordforråd', Proverbs: 'Ordsprog', Topic: 'Emne', Grammar: 'Grammatik',
+    match: 'Match parrene', translate: 'Oversæt', fill: 'Udfyld hullet', choice: 'Vælg',
+    theory: 'Teori', practise: 'Øv dig', close: 'Luk',
+    check: 'Tjek', cont: 'Fortsæt', fin: 'Afslut', ok: 'Rigtigt', no: 'Ikke helt', ans: 'Svar: ',
+    back: 'Tilbage', again: 'Prøv igen', otherTopic: 'Et andet emne', toActs: 'Tilbage til øvelserne',
+    of: ' af ', correct: ' rigtige', best: 'bedste', exercises: 'øvelser', nothing: 'Der er ikke noget her endnu.',
+    themeAuto: 'Auto', themeLight: 'Lyst', themeDark: 'Mørkt', theme: 'Tema'
+  }
 };
 let L = 'en';
-const t = k => (STR[L] || STR.en)[k];
+const t = k => (STR[L] || STR.en)[k] ?? STR.en[k] ?? k;
+const tx = v => (v && typeof v === 'object') ? (v[L] ?? v.en ?? '') : (v ?? '');   // text that may be per-language
 
 const el = (tag, attrs = {}, ...kids) => {
   const n = document.createElement(tag);
@@ -71,67 +70,70 @@ const el = (tag, attrs = {}, ...kids) => {
   n.append(...kids.flat().map(k => (k instanceof Node ? k : document.createTextNode(k))));
   return n;
 };
-const show = (...nodes) => { const on = store.get().mode === 'rpg'; document.body.classList.toggle('rpg', on); document.documentElement.classList.toggle('rpg', on); root.replaceChildren(...nodes); window.scrollTo(0, 0); };
 const shuffle = a => [...a].sort(() => Math.random() - 0.5);
 const norm = s => s.normalize('NFC').toLowerCase().replace(/[.,!?;:¿¡"“”«»’']/g, '').replace(/\s+/g, ' ').trim();
 
-/* ---------- progress, XP and game rules ---------- */
+/* ---------- theme: auto (follows the system), light, dark ---------- */
 
-const KEY = 'bust-your-lang-v2';
-const blank = () => ({ mode: '', stars: {}, best: {}, xp: 0, coins: 0, streak: 0, last: '', ach: [] });
-const isGame = m => m === 'game' || m === 'rpg';
-const store = {
-  get() { try { return { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return blank(); } },
-  set(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch {} }
-};
-const day = off => new Date(Date.now() - off * 864e5).toLocaleDateString('sv');
-const streakNow = d => (d.last === day(0) || d.last === day(1)) ? d.streak : 0;
-const lvl = xp => Math.floor(Math.sqrt(xp / 50)) + 1;
-const lvlStart = l => 50 * (l - 1) ** 2;
-const starStr = n => '★'.repeat(n) + '☆'.repeat(3 - n);
-const multiplier = combo => 1 + 0.5 * Math.min(Math.floor((combo - 1) / 3), 4);
-
-const ACH = [
-  { id: 'first',   test: () => true },
-  { id: 'perfect', test: r => r.stars === 3 },
-  { id: 'combo5',  test: r => r.maxCombo >= 5 },
-  { id: 'streak3', test: r => r.d.streak >= 3 },
-  { id: 'xp100',   test: r => r.d.xp >= 100 }
-];
-
-function hud() {
-  const m = store.get().mode;
-  if (!isGame(m)) return '';
-  const rpg = m === 'rpg';
-  const d = store.get(), l = lvl(d.xp), a = lvlStart(l), b = lvlStart(l + 1), st = streakNow(d);
-  return el('div', { class: 'hud' + (rpg ? ' win' : '') },
-    el('strong', {}, (rpg ? t('rpgHero') + ' ' : '') + t('level') + ' ' + l),
-    el('div', { class: 'bar' }, el('i', { style: 'width:' + Math.round(((d.xp - a) / (b - a)) * 100) + '%' })),
-    el('span', {}, d.xp + ' ' + (rpg ? t('exp') : t('xp'))),
-    rpg ? el('span', {}, t('coins') + ' ' + d.coins) : '',
-    st > 0 ? el('span', {}, t('streak') + ' ' + st) : '');
+const THEMES = ['auto', 'light', 'dark'];
+const safe = (f, d) => { try { return f(); } catch { return d; } };
+let theme = safe(() => localStorage.getItem('byl-theme'), 'auto');
+if (!THEMES.includes(theme)) theme = 'auto';
+const themeBtn = document.getElementById('theme');
+function applyTheme() {
+  const r = document.documentElement;
+  if (theme === 'auto') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', theme);
+  themeBtn.textContent = t('theme') + ': ' + t('theme' + theme[0].toUpperCase() + theme.slice(1));
+  themeBtn.setAttribute('aria-label', t('theme') + ': ' + t('theme' + theme[0].toUpperCase() + theme.slice(1)));
 }
+themeBtn.addEventListener('click', () => {
+  theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length];
+  safe(() => localStorage.setItem('byl-theme', theme));
+  applyTheme();
+});
+
+/* ---------- saved results (best score per pair / exercise type / topic) ---------- */
+
+const KEY = 'bust-your-lang-v3';
+const store = {
+  get() { return safe(() => JSON.parse(localStorage.getItem(KEY) || '{}'), {}); },
+  best(k) { return this.get()[k]; },
+  save(k, pct) { const d = this.get(); d[k] = Math.max(d[k] || 0, pct); safe(() => localStorage.setItem(KEY, JSON.stringify(d))); }
+};
 
 /* ---------- exercise types: (exercise, container, finish(ok, answerText, note)) ---------- */
 
+const accepted = ex => [].concat(ex.answer);
+
 function typed(ex, box, finish) {
-  const answers = [].concat(ex.answer);
-  const input = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
+  const answers = accepted(ex);
+  const input = el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', 'aria-label': t('ans') });
   const check = () => finish(answers.some(a => norm(a) === norm(input.value)), answers[0], ex.note);
-  input.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
   box.append(input, el('p', {}, el('button', { class: 'primary', onclick: check }, t('check'))));
   setTimeout(() => input.focus(), 0);
 }
 
+function options(ex, box, finish, isRight, right) {
+  const list = el('div', { class: 'list' });
+  shuffle(ex.options).forEach(o =>
+    list.append(el('button', { onclick: () => finish(isRight(o), right, ex.note) }, o)));
+  box.append(list);
+}
+
 const types = {
   translate: typed,
-  fill: typed,
 
+  // fill: multiple choice when "options" is given, otherwise the learner types the word
+  fill(ex, box, finish) {
+    if (!ex.options) return typed(ex, box, finish);
+    const answers = accepted(ex);
+    options(ex, box, finish, o => answers.some(a => norm(a) === norm(o)), answers[0]);
+  },
+
+  // choice: "answer" is the index of the right option
   choice(ex, box, finish) {
-    const list = el('div', { class: 'list' });
-    shuffle(ex.options.map((o, i) => [o, i])).forEach(([o, i]) =>
-      list.append(el('button', { onclick: () => finish(i === ex.answer, ex.options[ex.answer], ex.note) }, o)));
-    box.append(list);
+    options(ex, box, finish, o => o === ex.options[ex.answer], ex.options[ex.answer]);
   },
 
   match(ex, box, finish) {
@@ -162,243 +164,161 @@ const types = {
   }
 };
 
-/* ---------- screens ---------- */
+/* ---------- data helpers ---------- */
 
-let INDEX;
+const cache = {};
+const getJSON = async path => (cache[path] ||= await (await fetch(path)).json());
+const ACTS = {
+  pairs: ['match'],
+  gaps: ['fill'],
+  translate: ['translate', 'choice']
+};
+const kindLabel = k => t(k) === k ? k : t(k);
 const fail = () => show(el('p', {}, 'Could not load the lesson data. If you opened index.html straight from disk, run a local server (python3 -m http.server) or use GitHub Pages.'));
 
-function modeScreen() {
-  L = 'en';
-  const choose = m => { const d = store.get(); d.mode = m; store.set(d); home(); };
-  show(
-    el('h1', {}, 'Bust Your Lang'),
-    el('p', { class: 'sub' }, t('modeTitle')),
-    el('div', { class: 'list' },
-      el('button', { onclick: () => choose('game') }, t('modeGame'), el('small', {}, t('modeGameD'))),
-      el('button', { onclick: () => choose('rpg') }, t('modeRpg'), el('small', {}, t('modeRpgD'))),
-      el('button', { onclick: () => choose('normal') }, t('modeNormal'), el('small', {}, t('modeNormalD'))))
-  );
-}
+/* ---------- screens ---------- */
+
+const show = (...nodes) => { applyTheme(); root.replaceChildren(...nodes); window.scrollTo(0, 0); };
+const card = (title, desc, onclick, cls = '') =>
+  el('button', { class: 'card ' + cls, onclick }, el('strong', {}, title), desc ? el('small', {}, desc) : '');
+
+let INDEX;
 
 async function home() {
   L = 'en';
-  const d = store.get();
-  if (!d.mode) return modeScreen();
   try {
-    INDEX ||= await (await fetch('data/index.json')).json();
+    INDEX ||= await getJSON('data/index.json');
     show(
       el('h1', {}, 'Bust Your Lang'),
-      hud(),
-      el('p', { class: 'sub' }, 'Pick a language pair.'),
-      el('div', { class: 'list' }, INDEX.pairs.map(p => el('button', { onclick: () => lessons(p) }, p.label))),
-      el('p', {}, el('button', { class: 'back', onclick: modeScreen }, t('mode') + ': ' + ({ game: t('modeGame'), rpg: t('modeRpg'), normal: t('modeNormal') }[d.mode]) + ' · ' + t('change')))
+      el('p', { class: 'sub' }, t('pickPair')),
+      el('div', { class: 'list' }, INDEX.pairs.map(p => card(p.label, '', () => pairScreen(p))))
     );
   } catch { fail(); }
 }
 
-function lessons(pair) {
+function pairScreen(pair) {
   L = pair.from || 'en';
-  const d = store.get(), done = d.stars;
   show(
-    el('button', { class: 'back', onclick: () => home() }, t('back')),
+    el('button', { class: 'back', onclick: home }, '← ' + t('back')),
     el('h1', {}, pair.label),
-    hud(),
-    el('p', { class: 'sub' }, t('pick')),
-    el('div', { class: 'list' }, pair.lessons.map(l => el('button', { onclick: () => openLesson(pair, l) },
-      l.title,
-      el('small', {}, (t(l.kind) || l.kind) + (isGame(d.mode) ? (done[l.file] ? '  ' + starStr(done[l.file]) : '') : (d.best[l.file] != null ? '  ' + Math.round(d.best[l.file] * 100) + '%' : ''))))))
+    el('p', { class: 'sub' }, t('pickAct')),
+    el('div', { class: 'list' },
+      ['pairs', 'gaps', 'grammar', 'translate'].map(a => card(t('a_' + a), t('a_' + a + '_d'), () => topics(pair, a))),
+      card('♪ ' + t('bonus'), t('bonus_d'), () => bonus(pair), 'special'))
   );
 }
 
-async function openLesson(pair, meta) {
-  try { run(pair, meta, await (await fetch('data/' + meta.file)).json()); } catch { fail(); }
-}
-
-/* ---------- adventure (RPG) mode: original monsters, sprites drawn as inline SVG ---------- */
-
-const FOES = {
-  en: ['Jelly Blob', 'Sleepy Ghost', 'Moss Cap', 'Lantern Wisp', 'Storm Puff', 'Pebble Drake', 'Gem Golem', 'Moon Owl'],
-  es: ['Gelatina Errante', 'Fantasmita Dormilón', 'Setita de Musgo', 'Fuego Fatuo', 'Nubecilla de Tormenta', 'Dragoncito Guijarro', 'Gólem de Gema', 'Búho Lunar'],
-  da: ['Vandrende Gele', 'Søvnigt Spøgelse', 'Mosshat', 'Lygtemand', 'Stormsky', 'Småsten-drage', 'Ædelstens-golem', 'Måneugle']
-};
-const BOSSES = { en: 'King Jelly', es: 'Rey Gelatina', da: 'Kong Gele' };
-const eye = (x, y, r = 8) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x + 1}" cy="${y + 1.5}" r="${r * .62}" fill="#241a3a"/><circle cx="${x - 1.5}" cy="${y - 1}" r="${r * .25}" fill="#fff"/>`;
-const blush = (x, y) => `<ellipse cx="${x}" cy="${y}" rx="6" ry="3.6" fill="#ff8fb0" opacity=".55"/>`;
-const ground = (w = 36) => `<ellipse cx="60" cy="94" rx="${w}" ry="5.5" fill="rgba(0,0,0,.35)"/>`;
-const smile = (x, y, w = 10) => `<path d="M${x - w / 2} ${y}q${w / 2} ${w * .6} ${w} 0" stroke="#241a3a" stroke-width="3.2" fill="none" stroke-linecap="round"/>`;
-const slime = (c, dark, crown) => `<svg viewBox="0 0 120 100">${ground(42)}<path d="M12 88C6 44 34 12 60 12s54 32 48 76c-14 5-82 5-96 0z" fill="${c}"/><path d="M20 80c22 6 58 6 80 0" stroke="${dark}" stroke-width="5" fill="none" opacity=".45"/><path d="M26 38C32 26 42 20 52 18" stroke="rgba(255,255,255,.6)" stroke-width="6" fill="none" stroke-linecap="round"/>${crown ? '<path d="M38 24l5-15 9 10 8-15 8 15 9-10 5 15z" fill="#ffd66b" stroke="#b8860b" stroke-width="2"/><circle cx="60" cy="14" r="3" fill="#ff5c8a"/>' : '<path d="M60 14c0-8 4-13 11-14-1 8-5 13-11 14z" fill="#3aa357"/>'}${eye(46, 56)}${eye(74, 56)}${blush(33, 70)}${blush(87, 70)}${smile(60, 72, 14)}</svg>`;
-const SPRITES = [
-  () => slime('#7bd88f', '#3f9d5a'),
-  () => `<svg viewBox="0 0 120 100">${ground(30)}<path d="M22 90V50C22 26 40 12 60 12s38 14 38 38v40l-11-9-13 9-14-9-13 9-13-9z" fill="#d6dcff"/><path d="M36 30C42 8 66 0 88 16l-5 9C68 15 52 17 40 31z" fill="#ff8fb0"/><circle cx="90" cy="15" r="6" fill="#fff"/><path d="M38 54q6-7 12 0M70 54q6-7 12 0" stroke="#241a3a" stroke-width="3.6" fill="none" stroke-linecap="round"/>${blush(36, 66)}${blush(84, 66)}<ellipse cx="60" cy="70" rx="4.5" ry="5.5" fill="#241a3a"/><text x="98" y="38" font-size="15" fill="#fff" font-family="Georgia,serif">z</text><text x="106" y="26" font-size="11" fill="#fff" font-family="Georgia,serif">z</text></svg>`,
-  () => `<svg viewBox="0 0 120 100">${ground(34)}<path d="M42 94c-3-20 1-32 18-32s21 12 18 32z" fill="#fff1d6"/><path d="M8 62C10 30 34 10 60 10s50 20 52 52c0 7-6 9-13 9H21c-7 0-13-2-13-9z" fill="#ff7b9a"/><circle cx="32" cy="38" r="7" fill="#fff" opacity=".9"/><circle cx="64" cy="26" r="6" fill="#fff" opacity=".9"/><circle cx="90" cy="46" r="8" fill="#fff" opacity=".9"/><circle cx="52" cy="52" r="4" fill="#fff" opacity=".9"/>${eye(52, 78, 5.5)}${eye(68, 78, 5.5)}${blush(44, 87)}${blush(76, 87)}${smile(60, 87, 7)}</svg>`,
-  () => `<svg viewBox="0 0 120 100">${ground(30)}<path d="M60 4C74 24 98 40 98 66c0 19-17 28-38 28S22 85 22 66c0-16 12-26 22-40 4 8 8 10 10 10-4-12 0-24 6-32z" fill="#ffb347"/><path d="M60 40c10 14 24 22 24 38 0 10-10 16-24 16S36 88 36 78c0-14 14-22 24-38z" fill="#ffe08a"/>${eye(48, 70, 7)}${eye(72, 70, 7)}${blush(38, 82)}${blush(82, 82)}${smile(60, 82, 8)}<circle cx="60" cy="5" r="3.5" fill="none" stroke="#a66b00" stroke-width="2"/></svg>`,
-  () => `<svg viewBox="0 0 120 100">${ground(40)}<g fill="#d3e8ff"><circle cx="36" cy="60" r="22"/><circle cx="62" cy="46" r="27"/><circle cx="86" cy="60" r="22"/><rect x="28" y="60" width="66" height="26" rx="13"/></g><path d="M30 56c6-14 20-20 32-18" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>${eye(50, 60, 6.5)}${eye(72, 60, 6.5)}${blush(40, 72)}${blush(82, 72)}${smile(61, 72, 8)}<path d="M92 72l-9 15h8l-5 13 15-19h-9l6-9z" fill="#ffe35c" stroke="#e0a800" stroke-width="1.5"/></svg>`,
-  () => `<svg viewBox="0 0 120 100">${ground(36)}<path d="M30 58C12 42 6 60 14 72c7-3 13-5 20-3zM90 58c18-16 24 2 16 14-7-3-13-5-20-3z" fill="#7cc0f0"/><path d="M90 82c16 4 24-8 18-18" stroke="#8fd4a0" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="62" rx="33" ry="29" fill="#8fd4a0"/><ellipse cx="60" cy="74" rx="21" ry="16" fill="#ffeab0"/><path d="M40 40l-7-18 15 11zM80 40l7-18-15 11z" fill="#ffd66b"/><circle cx="40" cy="60" r="3" fill="#6fbf86"/><circle cx="82" cy="66" r="3.5" fill="#6fbf86"/>${eye(48, 56, 7)}${eye(72, 56, 7)}${blush(36, 68)}${blush(84, 68)}<circle cx="57" cy="66" r="1.4" fill="#4d9a64"/><circle cx="63" cy="66" r="1.4" fill="#4d9a64"/>${smile(60, 70, 9)}</svg>`,
-  () => `<svg viewBox="0 0 120 100">${ground(36)}<rect x="12" y="56" width="16" height="24" rx="8" fill="#9c88f0"/><rect x="92" y="56" width="16" height="24" rx="8" fill="#9c88f0"/><rect x="28" y="84" width="22" height="10" rx="5" fill="#8a76e0"/><rect x="70" y="84" width="22" height="10" rx="5" fill="#8a76e0"/><rect x="24" y="30" width="72" height="62" rx="18" fill="#b9a7ff"/><path d="M36 32l8-22 8 22zM54 30l8-27 8 27zM72 32l8-18 8 18z" fill="#7ee7ff" stroke="#3fb8d6" stroke-width="1.5"/><rect x="34" y="46" width="52" height="34" rx="12" fill="#ddd3ff"/>${eye(48, 60, 6.5)}${eye(72, 60, 6.5)}${blush(40, 72)}${blush(80, 72)}${smile(60, 71, 8)}</svg>`,
-  () => `<svg viewBox="0 0 120 100">${ground(30)}<path d="M26 62c-9 10-7 24 6 28zM94 62c9 10 7 24-6 28z" fill="#4655bd"/><ellipse cx="60" cy="60" rx="34" ry="32" fill="#5b6bd6"/><path d="M28 42l6-22 15 15zM92 42l-6-22-15 15z" fill="#5b6bd6"/><ellipse cx="60" cy="72" rx="21" ry="19" fill="#d3d9ff"/><path d="M52 74q8 5 16 0M54 82q6 4 12 0" stroke="#aab3f0" stroke-width="2.5" fill="none" stroke-linecap="round"/>${eye(45, 52, 11)}${eye(75, 52, 11)}<path d="M54 60l6 9 6-9z" fill="#ffc94d"/><path d="M60 30a9 9 0 1 0 7 13 7 7 0 1 1-7-13z" fill="#ffe9a3"/><rect x="48" y="90" width="9" height="5" rx="2.5" fill="#ffb347"/><rect x="63" y="90" width="9" height="5" rx="2.5" fill="#ffb347"/></svg>`
-];
-function enemyFor(seed, boss) {
-  let h = 0; for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const n = h % SPRITES.length, sprite = el('div', { class: 'sprite' + (boss ? ' boss' : ''), 'aria-hidden': 'true' });
-  sprite.innerHTML = boss ? slime('#c58bff', '#7a3fc4', true) : SPRITES[n]();
-  return { name: boss ? (BOSSES[L] || BOSSES.en) : (FOES[L] || FOES.en)[n], sprite };
-}
-function giveHint(ex, box, q) {
-  if (ex.type === 'choice') {
-    const right = ex.options[ex.answer];
-    shuffle([...box.querySelectorAll('button')].filter(b => b.textContent !== right)).slice(0, 2)
-      .forEach(b => { b.disabled = true; b.classList.add('struck'); });
-  } else {
-    const a = [].concat(ex.answer)[0];
-    q.append(el('p', { class: 'hint' }, [...a].map((c, k) => k === 0 ? c : c === ' ' ? '/' : '_').join(' ')));
-  }
-}
-
-function run(pair, meta, lesson) {
-  const list = lesson.exercises;
-  const mode = store.get().mode, rpg = mode === 'rpg', game = isGame(mode);
-  let i = 0, score = 0, hearts = 3, combo = 0, maxCombo = 0, gained = 0, mistakes = 0, answered = 0;
-  let mp = 3, limit = 0, trance = false;
-  const foe = rpg ? enemyFor(meta.file, meta.kind === 'Proverbs') : null;
-  const bar = el('div', { class: rpg ? 'win hero' : 'hud' });
-  const foeBox = el('div', { class: 'win foe' });
-  const foeLog = el('p', { class: 'log' }, rpg ? t('rpgAppears').replace('{n}', foe.name) : '');
-  const hp = () => [0, 32, 66, 100][Math.max(0, hearts)];
-  const flash = (node, cls) => { node.classList.add(cls); setTimeout(() => node.classList.remove(cls), 500); };
-
-  const paint = () => {
-    if (!game) return;
-    if (!rpg) {
-      bar.replaceChildren(
-        el('span', { class: 'hearts', 'aria-label': t('hearts') + ' ' + hearts }, '♥'.repeat(hearts) + '♡'.repeat(3 - hearts)),
-        el('span', {}, combo >= 2 ? t('combo') + ' ×' + multiplier(combo) : ''),
-        el('span', {}, '+' + gained + ' ' + t('xp')));
-      return;
+async function topics(pair, act) {
+  L = pair.from || 'en';
+  try {
+    const rows = [];
+    if (act === 'grammar') {
+      for (const g of INDEX.grammar[pair.to] || []) {
+        const d = await getJSON('data/' + g.file);
+        rows.push({ meta: g, title: tx(g.title), kind: 'Grammar', list: d.exercises, data: d });
+      }
+    } else {
+      for (const l of pair.lessons) {
+        const d = await getJSON('data/' + l.file);
+        const list = d.exercises.filter(e => ACTS[act].includes(e.type));
+        if (list.length) rows.push({ meta: l, title: l.title, kind: l.kind, list, data: d });
+      }
     }
-    const left = 100 - Math.round((answered / list.length) * 100);
-    foeBox.replaceChildren(
-      el('div', { class: 'head' }, el('strong', {}, foe.name), el('span', {}, t('hp') + ' ' + left + '%')),
-      el('div', { class: 'bar foebar' }, el('i', { style: 'width:' + left + '%' })),
-      foe.sprite, foeLog);
-    bar.replaceChildren(
-      el('div', { class: 'head' }, el('strong', {}, t('rpgHero') + ' · ' + t('level') + ' ' + lvl(store.get().xp)),
-        el('span', {}, combo >= 2 ? t('combo') + ' ×' + multiplier(combo) : '')),
-      el('div', { class: 'stat' }, el('span', {}, t('hp') + ' ' + hp() + '/100'), el('div', { class: 'bar hp' }, el('i', { style: 'width:' + hp() + '%' }))),
-      el('div', { class: 'stat' }, el('span', {}, trance ? t('limit') + '!' : t('limit')), el('div', { class: 'bar limit' + (trance ? ' full' : '') }, el('i', { style: 'width:' + limit + '%' }))),
-      el('div', { class: 'stat' }, el('span', {}, t('mp') + ' ' + mp + '/3'), el('div', { class: 'bar mp' }, el('i', { style: 'width:' + (mp / 3) * 100 + '%' }))));
-  };
-
-  const over = () => {
-    const d = store.get(); d.xp += gained; store.set(d);
     show(
-      el('h1', {}, rpg ? t('rpgDefeat') : t('outTitle')),
-      el('p', { class: 'sub' }, rpg ? t('rpgDefeatSub') : t('outSub')),
-      hud(),
-      el('div', { class: 'list' },
-        el('button', { class: 'primary', onclick: () => run(pair, meta, lesson) }, t('again')),
-        el('button', { onclick: () => lessons(pair) }, t('toLessons')))
+      el('button', { class: 'back', onclick: () => pairScreen(pair) }, '← ' + t('back')),
+      el('h1', {}, t('a_' + act)),
+      el('p', { class: 'sub' }, t('pickTopic')),
+      rows.length ? el('div', { class: 'list' }, rows.map(r => {
+        const b = store.best(`${pair.id}|${act}|${r.meta.file}`);
+        return el('button', { class: 'card', onclick: () => start(pair, act, r) },
+          el('strong', {}, r.title),
+          el('small', {}, kindLabel(r.kind) + ' · ' + r.list.length + ' ' + t('exercises') +
+            (b != null ? ' · ✓ ' + Math.round(b * 100) + '%' : '')));
+      })) : el('p', { class: 'sub' }, t('nothing'))
     );
-  };
+  } catch { fail(); }
+}
+
+function start(pair, act, row) {
+  if (act === 'grammar') return theory(pair, act, row);
+  run(pair, act, row);
+}
+
+/* ---------- grammar: short theory first, available again as a popup while practising ---------- */
+
+const theoryBody = row => (row.data.theory[L] || row.data.theory.en).map(p => el('p', {}, p));
+
+function theory(pair, act, row) {
+  show(
+    el('button', { class: 'back', onclick: () => topics(pair, act) }, '← ' + t('back')),
+    el('h1', {}, row.title),
+    el('div', { class: 'theory' }, el('small', {}, t('theory')), theoryBody(row)),
+    el('p', {}, el('button', { class: 'primary', onclick: () => run(pair, act, row) }, t('practise')))
+  );
+}
+
+function theoryPopup(row) {
+  const dlg = el('dialog', { class: 'popup' },
+    el('div', { class: 'theory' }, el('strong', {}, row.title), theoryBody(row)),
+    el('p', {}, el('button', { class: 'primary', onclick: () => dlg.close ? dlg.close() : dlg.removeAttribute('open') }, t('close'))));
+  dlg.addEventListener('click', e => { if (e.target === dlg && dlg.close) dlg.close(); });
+  return dlg;
+}
+
+/* ---------- the exercise runner ---------- */
+
+function run(pair, act, row) {
+  const list = act === 'pairs' || act === 'gaps' || act === 'translate' ? row.list : row.data.exercises;
+  const key = `${pair.id}|${act}|${row.meta.file}`;
+  let i = 0, score = 0;
 
   const end = () => {
-    if (!game) {
-      const pct = score / list.length, d = store.get();
-      d.best[meta.file] = Math.max(d.best[meta.file] || 0, pct); store.set(d);
-      return show(
-        el('h1', {}, Math.round(pct * 100) + '%'),
-        el('p', { class: 'sub' }, score + t('of') + list.length + t('correct')),
-        el('div', { class: 'list' },
-          el('button', { class: 'primary', onclick: () => run(pair, meta, lesson) }, t('again')),
-          el('button', { onclick: () => lessons(pair) }, t('toLessons')))
-      );
-    }
-    const stars = mistakes === 0 ? 3 : mistakes <= 1 ? 2 : 1;
-    const total = gained + 20 + (stars === 3 ? 10 : 0);
-    const earned = rpg ? score * 5 + (stars === 3 ? 25 : 0) : 0;
-    const d = store.get(), before = lvl(d.xp);
-    d.xp += total; d.coins += earned;
-    if (d.last !== day(0)) { d.streak = d.last === day(1) ? d.streak + 1 : 1; d.last = day(0); }
-    d.stars[meta.file] = Math.max(d.stars[meta.file] || 0, stars);
-    const fresh = ACH.filter(a => !d.ach.includes(a.id) && a.test({ stars, maxCombo, d }));
-    d.ach.push(...fresh.map(a => a.id));
-    store.set(d);
-    const after = lvl(d.xp), xpName = rpg ? t('exp') : t('xp');
+    const pct = score / list.length;
+    store.save(key, pct);
     show(
-      el('div', { class: 'stars', 'aria-label': stars + '/3' }, starStr(stars)),
-      el('h1', {}, rpg ? t('rpgVictory') : score + t('of') + list.length + t('correct')),
-      el('p', { class: 'sub' },
-        (rpg ? score + t('of') + list.length + t('correct') + ' · ' + t('rank') + ' ' + ['', 'B', 'A', 'S'][stars] + ' · ' : '') +
-        '+' + total + ' ' + xpName + (rpg ? ' · +' + earned + ' ' + t('coins') : '') + (after > before ? ' · ' + t('lvlUp') + after : '')),
-      hud(),
-      fresh.length ? el('div', { class: 'fb ok' }, el('strong', {}, t('newAch')), fresh.map(a => el('small', {}, t('ach_' + a.id)))) : '',
-      el('div', { class: 'list', style: 'margin-top:14px' },
-        stars >= 2 ? el('button', { class: 'primary', onclick: () => bonus(pair, meta) }, t('bonusBtn')) : '',
-        el('button', { onclick: () => run(pair, meta, lesson) }, t('again')),
-        el('button', { onclick: () => lessons(pair) }, t('toLessons')))
+      el('h1', {}, Math.round(pct * 100) + '%'),
+      el('p', { class: 'sub' }, score + t('of') + list.length + t('correct')),
+      el('div', { class: 'list' },
+        el('button', { class: 'primary', onclick: () => run(pair, act, row) }, t('again')),
+        el('button', { onclick: () => topics(pair, act) }, t('otherTopic')),
+        el('button', { onclick: () => pairScreen(pair) }, t('toActs')))
     );
   };
 
   const next = () => {
     if (i >= list.length) return end();
-    const ex = list[i], box = el('div'), fb = el('div');
-    const q = el('div', { class: 'q' + (rpg ? ' win' : '') },
-      el('small', {}, t(ex.type) || ex.type),
-      el('p', {}, ex.type === 'fill' ? ex.sentence : (ex.prompt || '')),
-      ex.hint ? el('p', { class: 'hint' }, ex.hint) : '');
-    let hinted = false;
-    const hintBtn = el('button', { onclick: () => {
-      if (hinted || mp <= 0 || fb.firstChild || ex.type === 'match') return;
-      hinted = true; mp--; giveHint(ex, box, q); hintBtn.disabled = true; paint();
-    } }, t('hint') + ' · 1 ' + t('mp'));
-    if (ex.type === 'match' || mp <= 0) hintBtn.disabled = true;
+    const ex = list[i], box = el('div'), fb = el('div', { role: 'status', 'aria-live': 'polite' });
+    const trans = ex.tr ? tx(ex.tr) : '';
+    const q = el('div', { class: 'q' },
+      el('small', {}, act === 'grammar' ? t('Grammar') : (t(ex.type) || ex.type)),
+      el('p', {}, ex.type === 'fill' ? ex.sentence : (ex.prompt || ex.label || '')),
+      ex.type === 'choice' && ex.label && ex.prompt ? el('span', { class: 'lab' }, ex.label) : '',
+      trans ? el('span', { class: 'hint' }, trans) : '',
+      ex.hint ? el('span', { class: 'hint' }, ex.hint) : '');
+    const popup = act === 'grammar' ? theoryPopup(row) : null;
 
     const finish = (ok, answer, note) => {
       if (fb.firstChild) return;
       box.querySelectorAll('button,input').forEach(x => { x.disabled = true; });
-      hintBtn.disabled = true;
-      answered++;
-      let gain = 0;
-      if (ok) {
-        score++;
-        if (game) {
-          combo++; maxCombo = Math.max(maxCombo, combo);
-          gain = Math.round(10 * multiplier(combo));
-          if (rpg) {
-            if (trance) { gain *= 3; hearts = Math.min(3, hearts + 1); trance = false; limit = 0; }
-            else { limit = Math.min(100, limit + 20); trance = limit >= 100; }
-          }
-          gained += gain;
-        }
-      } else {
-        mistakes++;
-        if (game) { hearts--; combo = 0; if (rpg && !trance) { limit = Math.min(100, limit + 25); trance = limit >= 100; } }
-      }
-      if (rpg) {
-        foeLog.textContent = ok ? t('rpgHit') + ' ' + gain + ' ' + t('dmg') : t('rpgMiss');
-        flash(ok ? foeBox : bar, ok ? 'hit' : 'hurt');
-      }
-      paint();
+      if (ok) score++;
+      const n = tx(note);
       fb.append(
         el('div', { class: 'fb ' + (ok ? 'ok' : 'no') },
-          el('strong', {}, ok ? t('ok') + (game ? '  +' + gain + ' ' + (rpg ? t('exp') : t('xp')) : '') : t('no')),
-          rpg ? el('small', {}, ok ? t('rpgHit') + ' ' + gain + ' ' + t('dmg') : t('rpgMiss')) : '',
-          rpg && trance ? el('small', {}, t('rpgTrance')) : '',
+          el('strong', {}, ok ? t('ok') : t('no')),
           !ok && answer ? el('small', {}, t('ans') + answer) : '',
-          note ? el('small', {}, note) : ''),
-        el('p', {}, el('button', { class: 'primary', onclick: () => { if (game && hearts <= 0) return over(); i++; next(); } },
-          hearts > 0 && i + 1 >= list.length ? t('fin') : t('cont')))
+          n ? el('small', {}, n) : ''),
+        el('p', {}, el('button', { class: 'primary', id: 'next', onclick: () => { i++; next(); } }, i + 1 >= list.length ? t('fin') : t('cont')))
       );
+      const nb = fb.querySelector('#next'); if (nb) nb.focus();
     };
 
     show(
-      el('button', { class: 'back', onclick: () => lessons(pair) }, t('back')),
-      rpg ? foeBox : '',
-      game ? bar : '',
-      rpg ? '' : el('div', { class: 'bar' }, el('i', { style: 'width:' + (i / list.length) * 100 + '%' })),
-      q, box, fb,
-      rpg ? el('div', { class: 'cmd' }, hintBtn, el('button', { onclick: () => lessons(pair) }, t('flee'))) : ''
+      el('div', { class: 'toolbar' },
+        el('button', { class: 'back', onclick: () => topics(pair, act) }, '← ' + t('back')),
+        popup ? el('button', { class: 'chip', onclick: () => popup.showModal ? popup.showModal() : popup.setAttribute('open', '') }, t('theory')) : ''),
+      el('div', { class: 'bar' }, el('i', { style: 'width:' + (i / list.length) * 100 + '%' })),
+      q, box, fb, popup || ''
     );
-    paint();
     (types[ex.type] || (() => finish(true, '', 'Unknown exercise type: ' + ex.type)))(ex, box, finish);
   };
 
@@ -408,15 +328,16 @@ function run(pair, meta, lesson) {
 /* ---------- music bonus: data/music.json, embeds Spotify when an id is given, else a search link ---------- */
 
 let MUSIC, pick = {};
-async function bonus(pair, meta) {
-  try { MUSIC ||= await (await fetch('data/music.json')).json(); } catch { MUSIC = {}; }
+async function bonus(pair) {
+  L = pair.from || 'en';
+  try { MUSIC ||= await getJSON('data/music.json'); } catch { MUSIC = {}; }
   const items = MUSIC[pair.id] || [];
   const n = pick[pair.id] = ((pick[pair.id] ?? -1) + 1) % Math.max(items.length, 1);
   const it = items[n];
   const ok = /^(playlist|track|album|artist)\/[A-Za-z0-9]+$/;
   show(
-    el('button', { class: 'back', onclick: () => lessons(pair) }, t('back')),
-    el('h1', {}, t('bonusTitle')),
+    el('button', { class: 'back', onclick: () => pairScreen(pair) }, '← ' + t('back')),
+    el('h1', {}, '♪ ' + t('bonus')),
     el('p', { class: 'sub' }, t('bonusSub')),
     it ? el('div', { class: 'music' },
       el('strong', {}, it.title),
@@ -424,10 +345,10 @@ async function bonus(pair, meta) {
       it.spotify && ok.test(it.spotify)
         ? el('iframe', { src: 'https://open.spotify.com/embed/' + it.spotify, loading: 'lazy', allow: 'encrypted-media', title: it.title })
         : el('a', { class: 'primary', href: 'https://open.spotify.com/search/' + encodeURIComponent(it.search || it.title), target: '_blank', rel: 'noopener' }, t('openSp'))
-    ) : '',
+    ) : el('p', { class: 'sub' }, t('nothing')),
     el('div', { class: 'list' },
-      items.length > 1 ? el('button', { onclick: () => bonus(pair, meta) }, t('another')) : '',
-      el('button', { onclick: () => lessons(pair) }, t('toLessons')))
+      items.length > 1 ? el('button', { onclick: () => bonus(pair) }, t('another')) : '',
+      el('button', { onclick: () => pairScreen(pair) }, t('back')))
   );
 }
 

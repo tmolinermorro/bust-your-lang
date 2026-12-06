@@ -72,15 +72,27 @@
       "answer": [
         "orgulloso",
         "orgullosa"
+      ],
+      "options": [
+        "orgulloso",
+        "tranquilo",
+        "alegre",
+        "triste"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Hoy estoy muy ___",
+      "sentence": "Dormí solo tres horas, así que hoy estoy muy ___",
       "hint": "tired",
       "answer": [
         "cansado",
         "cansada"
+      ],
+      "options": [
+        "cansado",
+        "alegre",
+        "orgulloso",
+        "tranquilo"
       ]
     },
     {
@@ -90,6 +102,12 @@
       "answer": [
         "nervioso",
         "nerviosa"
+      ],
+      "options": [
+        "nervioso",
+        "cansado",
+        "orgulloso",
+        "solo"
       ]
     },
     {
@@ -98,6 +116,12 @@
       "hint": "hug",
       "answer": [
         "abrazo"
+      ],
+      "options": [
+        "abrazo",
+        "triste",
+        "tranquilo",
+        "orgulloso"
       ]
     },
     {

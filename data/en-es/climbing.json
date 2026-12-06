@@ -71,6 +71,12 @@
       "hint": "harness",
       "answer": [
         "arnés"
+      ],
+      "options": [
+        "arnés",
+        "desplome",
+        "vía",
+        "fisura"
       ]
     },
     {
@@ -79,6 +85,12 @@
       "hint": "chalk",
       "answer": [
         "magnesio"
+      ],
+      "options": [
+        "magnesio",
+        "desplome",
+        "vía",
+        "fisura"
       ]
     },
     {
@@ -87,14 +99,26 @@
       "hint": "helmet",
       "answer": [
         "casco"
+      ],
+      "options": [
+        "casco",
+        "vía",
+        "presa",
+        "fisura"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Esta ___ es muy larga",
+      "sentence": "Ato la ___ al arnés",
       "hint": "rope",
       "answer": [
         "cuerda"
+      ],
+      "options": [
+        "cuerda",
+        "magnesio",
+        "fisura",
+        "vía"
       ]
     },
     {

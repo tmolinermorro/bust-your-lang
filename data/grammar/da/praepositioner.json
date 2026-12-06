@@ -1,0 +1,123 @@
+{
+  "title": {
+    "es": "Preposiciones",
+    "en": "Prepositions",
+    "da": "Præpositioner"
+  },
+  "theory": {
+    "es": [
+      "Las más usadas: i (en, dentro de), på (sobre, en), til (a, hacia), fra (de, desde), med (con) y for (para, por).",
+      "Los países y ciudades suelen ir con i: i Danmark, i Holstebro. Para ir a un sitio se usa til: til Aarhus.",
+      "El uso no siempre coincide con el español, así que aprende cada expresión entera: på arbejde (en el trabajo), med tog (en tren)."
+    ],
+    "en": [
+      "The most used: i (in), på (on, at), til (to), fra (from), med (with) and for (for).",
+      "Countries and cities usually take i: i Danmark, i Holstebro. To go somewhere use til: til Aarhus.",
+      "Usage does not always match English, so learn whole expressions: på arbejde (at work), med tog (by train)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "fill",
+      "sentence": "Jeg bor ___ Holstebro.",
+      "answer": [
+        "i"
+      ],
+      "tr": {
+        "es": "Vivo en Holstebro.",
+        "en": "I live in Holstebro."
+      },
+      "options": [
+        "i",
+        "på",
+        "til",
+        "fra"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Bogen ligger ___ bordet.",
+      "answer": [
+        "på"
+      ],
+      "tr": {
+        "es": "El libro está sobre la mesa.",
+        "en": "The book is on the table."
+      },
+      "options": [
+        "i",
+        "på",
+        "til",
+        "med"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vi skal ___ Aarhus i morgen.",
+      "answer": [
+        "til"
+      ],
+      "tr": {
+        "es": "Mañana vamos a Aarhus.",
+        "en": "We are going to Aarhus tomorrow."
+      },
+      "options": [
+        "til",
+        "fra",
+        "med",
+        "af"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg flyver ___ København til Aarhus.",
+      "answer": [
+        "fra"
+      ],
+      "tr": {
+        "es": "Vuelo de Copenhague a Aarhus.",
+        "en": "I fly from Copenhagen to Aarhus."
+      },
+      "options": [
+        "fra",
+        "med",
+        "af",
+        "på"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Jeg rejser ___ tog.",
+      "answer": [
+        "med"
+      ],
+      "tr": {
+        "es": "Viajo en tren.",
+        "en": "I travel by train."
+      },
+      "options": [
+        "med",
+        "af",
+        "fra",
+        "i"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Tak ___ hjælpen.",
+      "answer": [
+        "for"
+      ],
+      "tr": {
+        "es": "Gracias por la ayuda.",
+        "en": "Thanks for the help."
+      },
+      "options": [
+        "for",
+        "af",
+        "med",
+        "til"
+      ]
+    }
+  ]
+}

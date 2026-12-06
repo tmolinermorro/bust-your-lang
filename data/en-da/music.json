@@ -71,6 +71,12 @@
       "hint": "guitar",
       "answer": [
         "guitar"
+      ],
+      "options": [
+        "guitar",
+        "lydstyrke",
+        "ekko",
+        "hovedtelefoner"
       ]
     },
     {
@@ -79,6 +85,12 @@
       "hint": "echo",
       "answer": [
         "ekko"
+      ],
+      "options": [
+        "ekko",
+        "guitar",
+        "højttaler",
+        "hovedtelefoner"
       ]
     },
     {
@@ -87,6 +99,12 @@
       "hint": "speaker",
       "answer": [
         "højttaler"
+      ],
+      "options": [
+        "højttaler",
+        "melodi",
+        "akkord",
+        "rytme"
       ]
     },
     {
@@ -95,6 +113,12 @@
       "hint": "noise",
       "answer": [
         "støj"
+      ],
+      "options": [
+        "støj",
+        "akkord",
+        "hovedtelefoner",
+        "højttaler"
       ]
     },
     {

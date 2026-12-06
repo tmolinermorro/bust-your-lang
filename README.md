@@ -1,55 +1,56 @@
 # Bust Your Lang
 
-Static language-learning app. Host it on GitHub Pages (Settings > Pages > deploy from the main branch, root folder).
+Static language-learning app for Danish, Spanish and English. Host it on GitHub Pages (Settings > Pages > deploy from the main branch, root folder).
+Try it locally: `python3 -m http.server`, then open http://localhost:8000
 
-To try it locally: `python3 -m http.server`, then open http://localhost:8000
+## Structure
 
-## Add material
+Language pair > type of exercise > topic.
 
-1. Create `data/<pair>/<lesson>.json` (for example `data/en-da/food-1.json`).
-2. List it in `data/index.json` under its pair. To add a new pair, add a new entry to `pairs`.
+- **Vocabulary: match pairs** (`match` exercises)
+- **Vocabulary: fill the gap** (`fill` exercises with `options`)
+- **Grammar** (short theory, then fill-in sentences; theory is available again in a popup)
+- **Translate sentences** (`translate` and `choice` exercises)
+- **Music bonus** (Spotify playlists per pair, `data/music.json`)
 
-## Exercise types
+Look: warm pastel neutrals with a dark fuchsia accent. The button at the top switches Auto (system) / Light / Dark.
 
-- `match`: `{ "type": "match", "pairs": [["dog","hund"], ...] }`
-- `translate`: `{ "type": "translate", "prompt": "...", "answer": ["accepted answer", "another"] }`
-- `fill`: `{ "type": "fill", "sentence": "Jeg ___ en hund", "hint": "...", "answer": ["har"] }`
-- `choice`: `{ "type": "choice", "prompt": "...", "options": [...], "answer": 0 }` (index of the correct option)
+## Add vocabulary, phrases, proverbs
 
-Any exercise can carry a `note`, shown after answering (good for literal translations of proverbs).
+1. Create `data/<pair>/<topic>.json` and list it in `data/index.json` under its pair. A topic file can mix exercise types; each type shows up in its own section.
+2. Exercises:
+   - `match`: `{ "type": "match", "pairs": [["dog","hund"], ...] }`
+   - `fill`: `{ "type": "fill", "sentence": "Jeg ___ en hund", "hint": "...", "answer": ["har"], "options": ["har","er","kan","hedder"] }` (without `options` the learner types the word)
+   - `translate`: `{ "type": "translate", "prompt": "...", "answer": ["accepted answer", "another"] }`
+   - `choice`: `{ "type": "choice", "prompt": "...", "options": [...], "answer": 0 }` (index of the right option)
+   - Any exercise can carry a `note`, shown after answering.
+   - Check that distractors in `options` do not also fit the sentence.
 
-## Add an exercise type
+## Add grammar
 
-Add one function to `types` in `app.js`. It receives the exercise, a container and a `finish(ok, answerText, note)` callback.
+Grammar is per target language: `data/grammar/<da|es>/<topic>.json`, listed under `grammar` in `data/index.json`.
 
-## Interface language
+```json
+{ "title": {"es": "...", "en": "...", "da": "..."},
+  "theory": { "es": ["sentence 1", "sentence 2"], "en": ["..."] },
+  "exercises": [ { "type": "fill", "sentence": "Jeg har ___ hund.", "answer": ["en"], "options": ["en","et"],
+                   "tr": {"es": "Tengo un perro.", "en": "I have a dog."} } ] }
+```
 
-Each pair in `data/index.json` has a `"from"` field (`en` or `es`) that sets the interface language for that pair. Add another language by adding an entry to `STR` in `app.js`.
+`theory` and `tr` need one entry per interface language that learns that language (for Danish: es, en; for Spanish: da, en).
 
-## Game rules
+## Interface language and pairs
 
-- 10 XP per correct answer, with a combo multiplier (x1.5 from the 4th correct in a row, up to x3). Lesson bonus: +20 XP, +10 more for a perfect lesson.
-- 3 lives per lesson. A wrong answer costs a life; at zero the lesson ends and the XP you earned is kept.
-- Stars per lesson: 3 = no mistakes, 2 = one mistake, 1 = more. Level, XP, daily streak and achievements are saved in the browser.
-- 2 or more stars unlock the music bonus.
+Each pair in `data/index.json` has `from` (interface language: en, es or da) and `to` (target language, used to pick the grammar). Current pairs: es-da, da-es, en-da, en-es. Add a language by adding an entry to `STR` in `app.js`.
 
 ## Music bonus
 
-Edit `data/music.json`. Each pair has a list of items:
+Edit `data/music.json`. Items: `{ "title", "note", "search": "dansk pop" }` opens a Spotify search; `{ "title", "note", "spotify": "playlist/<id>" }` embeds the player.
 
-- `{ "title": "...", "note": "...", "search": "dansk pop" }` opens a Spotify search.
-- `{ "title": "...", "note": "...", "spotify": "playlist/37i9dQZF1DXXXXXXXXXXXX" }` shows the Spotify player inside the app. Get the part after `open.spotify.com/` from a playlist's share link (without `?si=...`).
+## Add an exercise type
 
-## Visual styles
+Add one function to `types` in `app.js`. It receives the exercise, a container and `finish(ok, answerText, note)`.
 
-- `index.html`: neutral style (original).
-- `loud/index.html`: loud style (fuchsia, yellow, cyan). It reuses `app.js` and `data/` through `<base href="../">`, so new material shows up in both. Progress and mode are shared, since both pages live on the same site.
-- Each page has a link at the bottom to switch to the other.
+## Note
 
-## Language pairs and interface language
-
-Each pair in `data/index.json` has a `from` field (`en`, `es` or `da`) that sets the interface language. Current pairs: Español → Dansk, Dansk → Español, English → Dansk, English → Español.
-
-## Adventure mode (RPG)
-
-Each lesson is a battle against an original monster (named and drawn per lesson, in the interface language). A correct answer hits the monster; a wrong one costs HP (3 mistakes and you are defeated). Hints cost MP (3 per battle). The Trance gauge fills with correct answers and with damage taken; when full, the next correct answer deals triple damage and heals you. Victory gives EXP, coins and a rank (S, A or B). The look lives in `rpg.css` and applies on both the neutral and the loud page.
+Danish and Spanish content has not been reviewed by a native speaker.

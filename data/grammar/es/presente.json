@@ -1,0 +1,97 @@
+{
+  "title": {
+    "es": "Presente regular",
+    "en": "Regular present",
+    "da": "Nutid, regelmæssige verber"
+  },
+  "theory": {
+    "da": [
+      "Spanske verber ender på -ar, -er eller -ir. Man fjerner endelsen og sætter en ny på, som afhænger af personen.",
+      "-ar: -o, -as, -a, -amos, -áis, -an (hablar → hablo). -er: -o, -es, -e, -emos, -éis, -en (comer → como). -ir: -o, -es, -e, -imos, -ís, -en (vivir → vivo).",
+      "Fordi endelsen viser personen, udelader man ofte pronomenet: “hablo español” betyder “jeg taler spansk”."
+    ],
+    "en": [
+      "Spanish verbs end in -ar, -er or -ir. Drop the ending and add a new one that depends on the person.",
+      "-ar: -o, -as, -a, -amos, -áis, -an (hablar → hablo). -er: -o, -es, -e, -emos, -éis, -en (comer → como). -ir: -o, -es, -e, -imos, -ís, -en (vivir → vivo).",
+      "Because the ending shows the person, the pronoun is often left out: “hablo español” means “I speak Spanish”."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "fill",
+      "sentence": "Yo ___ español. (hablar)",
+      "answer": [
+        "hablo"
+      ],
+      "tr": {
+        "da": "Jeg taler spansk.",
+        "en": "I speak Spanish."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Tú ___ mucha fruta. (comer)",
+      "answer": [
+        "comes"
+      ],
+      "tr": {
+        "da": "Du spiser meget frugt.",
+        "en": "You eat a lot of fruit."
+      },
+      "options": [
+        "comes",
+        "come",
+        "comas"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Ella ___ en Holstebro. (vivir)",
+      "answer": [
+        "vive"
+      ],
+      "tr": {
+        "da": "Hun bor i Holstebro.",
+        "en": "She lives in Holstebro."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Nosotros ___ el autobús. (tomar)",
+      "answer": [
+        "tomamos"
+      ],
+      "tr": {
+        "da": "Vi tager bussen.",
+        "en": "We take the bus."
+      },
+      "options": [
+        "tomamos",
+        "tomáis",
+        "tomanos"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Vosotros ___ una carta. (escribir)",
+      "answer": [
+        "escribís"
+      ],
+      "tr": {
+        "da": "I skriver et brev.",
+        "en": "You (plural) write a letter."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Ellos ___ en casa. (trabajar)",
+      "answer": [
+        "trabajan"
+      ],
+      "tr": {
+        "da": "De arbejder hjemme.",
+        "en": "They work at home."
+      }
+    }
+  ]
+}

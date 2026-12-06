@@ -1,0 +1,103 @@
+{
+  "title": {
+    "es": "Ser y estar",
+    "en": "Ser and estar",
+    "da": "Ser og estar"
+  },
+  "theory": {
+    "da": [
+      "Begge betyder “at være”. Ser bruges om identitet, oprindelse, erhverv og faste egenskaber: Soy de Madrid. Es profesor.",
+      "Estar bruges om beliggenhed og midlertidige tilstande eller følelser: El café está en la mesa. Estoy cansada.",
+      "Ser: soy, eres, es, somos, sois, son. Estar: estoy, estás, está, estamos, estáis, están."
+    ],
+    "en": [
+      "Both mean “to be”. Ser is for identity, origin, profession and lasting traits: Soy de Madrid. Es profesor.",
+      "Estar is for location and temporary states or feelings: El café está en la mesa. Estoy cansada.",
+      "Ser: soy, eres, es, somos, sois, son. Estar: estoy, estás, está, estamos, estáis, están."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "fill",
+      "sentence": "Ana ___ de Madrid.",
+      "answer": [
+        "es"
+      ],
+      "tr": {
+        "da": "Ana er fra Madrid.",
+        "en": "Ana is from Madrid."
+      },
+      "options": [
+        "es",
+        "está"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Mi hermano ___ profesor.",
+      "answer": [
+        "es"
+      ],
+      "tr": {
+        "da": "Min bror er lærer.",
+        "en": "My brother is a teacher."
+      },
+      "options": [
+        "es",
+        "está"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Hoy ___ muy cansada. (yo)",
+      "answer": [
+        "estoy"
+      ],
+      "tr": {
+        "da": "I dag er jeg meget træt.",
+        "en": "Today I am very tired."
+      },
+      "options": [
+        "estoy",
+        "soy"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "El café ___ en la mesa.",
+      "answer": [
+        "está"
+      ],
+      "tr": {
+        "da": "Kaffen står på bordet.",
+        "en": "The coffee is on the table."
+      },
+      "options": [
+        "está",
+        "es"
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Nosotros ___ contentos hoy.",
+      "answer": [
+        "estamos"
+      ],
+      "tr": {
+        "da": "Vi er glade i dag.",
+        "en": "We are happy today."
+      }
+    },
+    {
+      "type": "fill",
+      "sentence": "Ellos ___ españoles.",
+      "answer": [
+        "son"
+      ],
+      "tr": {
+        "da": "De er spaniere.",
+        "en": "They are Spanish."
+      }
+    }
+  ]
+}

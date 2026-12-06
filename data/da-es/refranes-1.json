@@ -71,6 +71,12 @@
       "hint": "… end hundrede flyvende",
       "answer": [
         "volando"
+      ],
+      "options": [
+        "volando",
+        "cantando",
+        "durmiendo",
+        "comiendo"
       ]
     },
     {
@@ -80,7 +86,13 @@
       "answer": [
         "fuego"
       ],
-      "note": "fuego = ild."
+      "note": "fuego = ild.",
+      "options": [
+        "fuego",
+        "agua",
+        "viento",
+        "nieve"
+      ]
     },
     {
       "type": "fill",
@@ -89,7 +101,13 @@
       "answer": [
         "poder"
       ],
-      "note": "poder = at kunne."
+      "note": "poder = at kunne.",
+      "options": [
+        "poder",
+        "saber",
+        "hacer",
+        "deber"
+      ]
     }
   ]
 }

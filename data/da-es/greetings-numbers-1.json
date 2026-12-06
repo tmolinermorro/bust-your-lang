@@ -64,6 +64,12 @@
       "hint": "tre",
       "answer": [
         "tres"
+      ],
+      "options": [
+        "tres",
+        "dos",
+        "cuatro",
+        "cinco"
       ]
     },
     {

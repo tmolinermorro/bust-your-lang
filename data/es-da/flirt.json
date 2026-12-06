@@ -67,34 +67,58 @@
     },
     {
       "type": "fill",
-      "sentence": "Du har et dejligt ___",
+      "sentence": "Du har et ___ i ansigtet, og det klæder dig",
       "hint": "sonrisa",
       "answer": [
         "smil"
+      ],
+      "options": [
+        "smil",
+        "kram",
+        "kys",
+        "vittighed"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Jeg fortaber mig i dine ___",
-      "hint": "ojos",
+      "sentence": "Fortæl mig en anden ___, du får mig til at grine",
+      "hint": "chiste",
       "answer": [
-        "øjne"
+        "vittighed"
+      ],
+      "options": [
+        "vittighed",
+        "kram",
+        "smil",
+        "kys"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Det var et sødt ___",
+      "sentence": "Han sagde et ___ om mit hår: at det klæder mig",
       "hint": "cumplido",
       "answer": [
         "kompliment"
+      ],
+      "options": [
+        "kompliment",
+        "kram",
+        "kys",
+        "blink"
       ]
     },
     {
       "type": "fill",
-      "sentence": "Jeg vil gerne give dig et ___",
+      "sentence": "Du er ked af det, så jeg vil gerne give dig et stort ___",
       "hint": "abrazo",
       "answer": [
         "kram"
+      ],
+      "options": [
+        "kram",
+        "kompliment",
+        "vittighed",
+        "blink"
       ]
     },
     {
