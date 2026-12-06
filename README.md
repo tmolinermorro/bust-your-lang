@@ -54,3 +54,7 @@ Add one function to `types` in `app.js`. It receives the exercise, a container a
 ## Note
 
 Danish and Spanish content has not been reviewed by a native speaker.
+
+## Security
+
+The page carries a Content Security Policy (`<meta http-equiv="Content-Security-Policy">` in `index.html`). The browser only runs scripts and styles from this site, may fetch data only from this site, and may embed frames only from `open.spotify.com` (music bonus). Inline scripts and inline `style` attributes are blocked, which is why the styles live in `style.css`, the early theme script in `theme-init.js`, and `el()` in `app.js` applies `style` through the CSSOM. If you add another external service, allow its domain in the CSP.

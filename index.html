@@ -2,70 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src https://open.spotify.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bust Your Lang</title>
-<script>try{var th=localStorage.getItem('byl-theme');if(th==='light'||th==='dark')document.documentElement.setAttribute('data-theme',th)}catch(e){}</script>
-<style>
-/* Warm pastel neutrals with a dark fuchsia accent. Light, dark, or follow the system. */
-:root{color-scheme:light;
-  --bg:#faf3ec;--card:#fffaf5;--fg:#35282c;--mut:#74636a;--line:#eadbd0;
-  --soft:#f7e1ea;--peach:#fbe7d6;--acc:#a1105c;--onacc:#fff;--ok:#2d7a4b;--bad:#b3261e}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
-  --bg:#1e1719;--card:#2a2024;--fg:#f3e8ea;--mut:#bba8ad;--line:#3e3036;
-  --soft:#43283a;--peach:#3b2c28;--acc:#f27ab7;--onacc:#2a0f1c;--ok:#7fd29b;--bad:#ff958c}}
-:root[data-theme=dark]{color-scheme:dark;
-  --bg:#1e1719;--card:#2a2024;--fg:#f3e8ea;--mut:#bba8ad;--line:#3e3036;
-  --soft:#43283a;--peach:#3b2c28;--acc:#f27ab7;--onacc:#2a0f1c;--ok:#7fd29b;--bad:#ff958c}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif}
-.top{max-width:540px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;align-items:center}
-.brand{font:700 1rem Georgia,"Iowan Old Style",serif;letter-spacing:.02em;color:var(--acc)}
-.chip{font-size:.85rem;padding:6px 12px;border-radius:999px;background:var(--card);text-align:center}
-main{max-width:540px;margin:0 auto;padding:14px 16px 64px}
-h1{font:700 2rem/1.15 Georgia,"Iowan Old Style","Palatino Linotype",serif;letter-spacing:-.01em;margin:6px 0 6px}
-.sub{color:var(--mut);margin:0 0 18px}
-button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;cursor:pointer;text-align:left;transition:border-color .15s,background .15s}
-button:hover:not(:disabled){border-color:var(--acc)}
-button:disabled{cursor:default}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.list{display:grid;gap:10px}
-.card{display:block;width:100%;padding:15px 16px}
-.card strong{display:block;font-weight:650}
-.card small,.list small{display:block;color:var(--mut)}
-.card.special{background:var(--soft);border-style:dashed;border-color:var(--acc)}
-.primary{width:100%;text-align:center;background:var(--acc);border-color:var(--acc);color:var(--onacc);font-weight:650}
-.primary:hover:not(:disabled){filter:brightness(1.07)}
-.back{background:none;border:0;padding:6px 0;color:var(--mut)}
-.toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
-.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0 16px}
-.bar i{display:block;height:100%;background:var(--acc);border-radius:3px;transition:width .3s}
-.q{background:var(--soft);border-radius:18px;padding:20px 20px 22px;margin-bottom:16px}
-.q small{display:block;color:var(--acc);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
-.q p{margin:0;font:700 1.4rem/1.35 Georgia,"Iowan Old Style",serif}
-.q .hint,.q .lab{display:block;margin-top:10px;font-size:.95rem;color:var(--mut)}
-.q .hint{font-style:italic}
-input[type=text]{width:100%;font:inherit;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg)}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.cols>div{display:grid;gap:8px;align-content:start}
-.sel{border-color:var(--acc);box-shadow:inset 0 0 0 2px var(--acc)}
-.done{border-color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok);background:var(--peach)}
-button:disabled:not(.done){opacity:.6}
-.shake{border-color:var(--bad)}
-.fb{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--card);border-left:4px solid var(--line)}
-.fb.ok{border-color:var(--ok)}
-.fb.no{border-color:var(--bad)}
-.fb small{display:block;color:var(--mut)}
-.theory{background:var(--peach);border-radius:16px;padding:16px 18px;margin-bottom:16px}
-.theory small{display:block;color:var(--acc);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
-.theory p{margin:.5em 0}
-dialog.popup{max-width:min(500px,92vw);width:100%;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--fg);padding:16px}
-dialog.popup::backdrop{background:rgba(20,10,14,.55)}
-.music{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px;display:grid;gap:10px}
-.music small{color:var(--mut)}
-.music iframe{width:100%;min-height:152px;border:0;border-radius:12px}
-a.primary{display:block;padding:13px 15px;border-radius:12px;text-decoration:none;background:var(--acc);color:var(--onacc);font-weight:650;text-align:center}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+<script src="theme-init.js"></script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top"><span class="brand">Bust Your Lang</span><button id="theme" class="chip" type="button"></button></header>
