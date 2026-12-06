@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-doctor",
-   "es": "el médico",
-   "da": "lægen",
-   "en": "the doctor"
-  },
-  {
-   "id": "the-pharmacy",
-   "es": "la farmacia",
-   "da": "apoteket",
-   "en": "the pharmacy"
-  },
-  {
-   "id": "the-head",
-   "es": "la cabeza",
-   "da": "hovedet",
-   "en": "the head"
-  },
-  {
-   "id": "the-stomach",
-   "es": "el estómago",
-   "da": "maven",
-   "en": "the stomach"
-  },
-  {
-   "id": "fever",
-   "es": "fiebre",
-   "da": "feber",
-   "en": "fever"
-  },
-  {
-   "id": "a-cold",
-   "es": "un resfriado",
-   "da": "en forkølelse",
-   "en": "a cold"
-  },
-  {
-   "id": "the-prescription",
-   "es": "la receta",
-   "da": "recepten",
-   "en": "the prescription"
-  },
-  {
-   "id": "it-hurts",
-   "es": "me duele",
-   "da": "det gør ondt",
-   "en": "it hurts"
-  },
-  {
-   "id": "ill",
-   "es": "enfermo",
-   "da": "syg",
-   "en": "ill"
-  },
-  {
-   "id": "a-doctor-s-appointment",
-   "es": "una cita con el médico",
-   "da": "en lægetid",
-   "en": "a doctor's appointment"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "the-doctor",
+     "es": "el médico",
+     "da": "lægen",
+     "en": "the doctor"
+    },
+    {
+     "id": "the-pharmacy",
+     "es": "la farmacia",
+     "da": "apoteket",
+     "en": "the pharmacy"
+    },
+    {
+     "id": "the-head",
+     "es": "la cabeza",
+     "da": "hovedet",
+     "en": "the head"
+    },
+    {
+     "id": "the-stomach",
+     "es": "el estómago",
+     "da": "maven",
+     "en": "the stomach"
+    },
+    {
+     "id": "fever",
+     "es": "fiebre",
+     "da": "feber",
+     "en": "fever"
+    },
+    {
+     "id": "a-cold",
+     "es": "un resfriado",
+     "da": "en forkølelse",
+     "en": "a cold"
+    },
+    {
+     "id": "the-prescription",
+     "es": "la receta",
+     "da": "recepten",
+     "en": "the prescription"
+    },
+    {
+     "id": "it-hurts",
+     "es": "me duele",
+     "da": "det gør ondt",
+     "en": "it hurts"
+    },
+    {
+     "id": "ill",
+     "es": "enfermo",
+     "da": "syg",
+     "en": "ill"
+    },
+    {
+     "id": "a-doctor-s-appointment",
+     "es": "una cita con el médico",
+     "da": "en lægetid",
+     "en": "a doctor's appointment"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Me duele la cabeza.",
+     "da": "Jeg har ondt i hovedet.",
+     "en": "I have a headache."
+    },
+    {
+     "es": "Hoy estoy enfermo.",
+     "da": "Jeg er syg i dag.",
+     "en": "I'm ill today."
+    },
+    {
+     "es": "¿Dónde está la farmacia?",
+     "da": "Hvor er apoteket?",
+     "en": "Where is the pharmacy?"
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Me duele la cabeza.",
-   "da": "Jeg har ondt i hovedet.",
-   "en": "I have a headache."
-  },
-  {
-   "es": "Hoy estoy enfermo.",
-   "da": "Jeg er syg i dag.",
-   "en": "I'm ill today."
-  },
-  {
-   "es": "¿Dónde está la farmacia?",
-   "da": "Hvor er apoteket?",
-   "en": "Where is the pharmacy?"
-  }
- ]
+ }
 }

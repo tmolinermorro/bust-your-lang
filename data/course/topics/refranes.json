@@ -1,104 +1,108 @@
 {
- "words": [
-  {
-   "id": "better-late-than-never",
-   "es": "Más vale tarde que nunca.",
-   "da": "Bedre sent end aldrig.",
-   "en": "Better late than never."
-  },
-  {
-   "id": "every-cloud-has-a-silver-lining",
-   "es": "No hay mal que por bien no venga.",
-   "da": "Intet er så galt, at det ikke er godt for noget.",
-   "en": "Every cloud has a silver lining."
-  },
-  {
-   "id": "don-t-look-a-gift-horse-in-the-mouth",
-   "es": "A caballo regalado no le mires el diente.",
-   "da": "Man skal ikke skue given hest i munden.",
-   "en": "Don't look a gift horse in the mouth."
-  },
-  {
-   "id": "barking-dogs-seldom-bite",
-   "es": "Perro ladrador, poco mordedor.",
-   "da": "Hunde, der gør, bider ikke.",
-   "en": "Barking dogs seldom bite."
-  },
-  {
-   "id": "what-the-eye-doesn-t-see-the-heart-doesn-t-grieve-over",
-   "es": "Ojos que no ven, corazón que no siente.",
-   "da": "Hvad øjet ikke ser, har hjertet ikke ondt af.",
-   "en": "What the eye doesn't see, the heart doesn't grieve over."
-  },
-  {
-   "id": "when-the-cat-s-away-the-mice-will-play",
-   "es": "Cuando el gato no está, los ratones bailan.",
-   "da": "Når katten er ude, spiller musene på bordet.",
-   "en": "When the cat's away, the mice will play."
-  },
-  {
-   "id": "a-man-is-known-by-the-company-he-keeps",
-   "es": "Dime con quién andas y te diré quién eres.",
-   "da": "Sig mig, hvem du omgås, og jeg skal sige dig, hvem du er.",
-   "en": "A man is known by the company he keeps."
-  },
-  {
-   "id": "practice-makes-perfect",
-   "es": "La práctica hace al maestro.",
-   "da": "Øvelse gør mester.",
-   "en": "Practice makes perfect."
-  },
-  {
-   "id": "there-s-no-smoke-without-fire",
-   "es": "Donde hay humo, hay fuego.",
-   "da": "Hvor der er røg, er der ild.",
-   "en": "There's no smoke without fire."
-  },
-  {
-   "id": "time-is-money",
-   "es": "El tiempo es oro.",
-   "da": "Tid er penge.",
-   "en": "Time is money."
+ "levels": {
+  "B2": {
+   "words": [
+    {
+     "id": "better-late-than-never",
+     "es": "Más vale tarde que nunca.",
+     "da": "Bedre sent end aldrig.",
+     "en": "Better late than never."
+    },
+    {
+     "id": "every-cloud-has-a-silver-lining",
+     "es": "No hay mal que por bien no venga.",
+     "da": "Intet er så galt, at det ikke er godt for noget.",
+     "en": "Every cloud has a silver lining."
+    },
+    {
+     "id": "don-t-look-a-gift-horse-in-the-mouth",
+     "es": "A caballo regalado no le mires el diente.",
+     "da": "Man skal ikke skue given hest i munden.",
+     "en": "Don't look a gift horse in the mouth."
+    },
+    {
+     "id": "barking-dogs-seldom-bite",
+     "es": "Perro ladrador, poco mordedor.",
+     "da": "Hunde, der gør, bider ikke.",
+     "en": "Barking dogs seldom bite."
+    },
+    {
+     "id": "what-the-eye-doesn-t-see-the-heart-doesn-t-grieve-over",
+     "es": "Ojos que no ven, corazón que no siente.",
+     "da": "Hvad øjet ikke ser, har hjertet ikke ondt af.",
+     "en": "What the eye doesn't see, the heart doesn't grieve over."
+    },
+    {
+     "id": "when-the-cat-s-away-the-mice-will-play",
+     "es": "Cuando el gato no está, los ratones bailan.",
+     "da": "Når katten er ude, spiller musene på bordet.",
+     "en": "When the cat's away, the mice will play."
+    },
+    {
+     "id": "a-man-is-known-by-the-company-he-keeps",
+     "es": "Dime con quién andas y te diré quién eres.",
+     "da": "Sig mig, hvem du omgås, og jeg skal sige dig, hvem du er.",
+     "en": "A man is known by the company he keeps."
+    },
+    {
+     "id": "practice-makes-perfect",
+     "es": "La práctica hace al maestro.",
+     "da": "Øvelse gør mester.",
+     "en": "Practice makes perfect."
+    },
+    {
+     "id": "there-s-no-smoke-without-fire",
+     "es": "Donde hay humo, hay fuego.",
+     "da": "Hvor der er røg, er der ild.",
+     "en": "There's no smoke without fire."
+    },
+    {
+     "id": "time-is-money",
+     "es": "El tiempo es oro.",
+     "da": "Tid er penge.",
+     "en": "Time is money."
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Más vale tarde que nunca.",
+     "da": "Bedre sent end aldrig.",
+     "en": "Better late than never."
+    },
+    {
+     "es": "La práctica hace al maestro.",
+     "da": "Øvelse gør mester.",
+     "en": "Practice makes perfect."
+    },
+    {
+     "es": "Donde hay humo, hay fuego.",
+     "da": "Hvor der er røg, er der ild.",
+     "en": "There's no smoke without fire."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "Los refranes no se traducen palabra por palabra: «El tiempo es oro» en danés es «el tiempo es dinero».",
+      "en": "Proverbs are not translated word for word: Danish says \"Tid er penge\", time is money."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "Ordsprog oversættes ikke ord for ord: «Tid er penge» hedder «El tiempo es oro» på spansk.",
+      "en": "Proverbs are not translated word for word: Spanish says «El tiempo es oro», time is gold."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "Los refranes no se traducen palabra por palabra: «Dime con quién andas…» en inglés habla de «la compañía que tienes».",
+      "da": "Ordsprog oversættes ikke ord for ord: «Sig mig, hvem du omgås…» hedder noget helt andet på engelsk."
+     }
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Más vale tarde que nunca.",
-   "da": "Bedre sent end aldrig.",
-   "en": "Better late than never."
-  },
-  {
-   "es": "La práctica hace al maestro.",
-   "da": "Øvelse gør mester.",
-   "en": "Practice makes perfect."
-  },
-  {
-   "es": "Donde hay humo, hay fuego.",
-   "da": "Hvor der er røg, er der ild.",
-   "en": "There's no smoke without fire."
-  }
- ],
- "tips": [
-  {
-   "to": "da",
-   "text": {
-    "es": "Los refranes no se traducen palabra por palabra: «El tiempo es oro» en danés es «el tiempo es dinero».",
-    "en": "Proverbs are not translated word for word: Danish says \"Tid er penge\", time is money."
-   }
-  },
-  {
-   "to": "es",
-   "text": {
-    "da": "Ordsprog oversættes ikke ord for ord: «Tid er penge» hedder «El tiempo es oro» på spansk.",
-    "en": "Proverbs are not translated word for word: Spanish says «El tiempo es oro», time is gold."
-   }
-  },
-  {
-   "to": "en",
-   "text": {
-    "es": "Los refranes no se traducen palabra por palabra: «Dime con quién andas…» en inglés habla de «la compañía que tienes».",
-    "da": "Ordsprog oversættes ikke ord for ord: «Sig mig, hvem du omgås…» hedder noget helt andet på engelsk."
-   }
-  }
- ]
+ }
 }

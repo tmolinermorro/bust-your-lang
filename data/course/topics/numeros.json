@@ -1,104 +1,108 @@
 {
- "words": [
-  {
-   "id": "two",
-   "es": "dos",
-   "da": "to",
-   "en": "two"
-  },
-  {
-   "id": "three",
-   "es": "tres",
-   "da": "tre",
-   "en": "three"
-  },
-  {
-   "id": "four",
-   "es": "cuatro",
-   "da": "fire",
-   "en": "four"
-  },
-  {
-   "id": "five",
-   "es": "cinco",
-   "da": "fem",
-   "en": "five"
-  },
-  {
-   "id": "ten",
-   "es": "diez",
-   "da": "ti",
-   "en": "ten"
-  },
-  {
-   "id": "twenty",
-   "es": "veinte",
-   "da": "tyve",
-   "en": "twenty"
-  },
-  {
-   "id": "a-hundred",
-   "es": "cien",
-   "da": "hundrede",
-   "en": "a hundred"
-  },
-  {
-   "id": "how-much-is-it",
-   "es": "¿Cuánto cuesta?",
-   "da": "Hvad koster det?",
-   "en": "How much is it?"
-  },
-  {
-   "id": "what-time-is-it",
-   "es": "¿Qué hora es?",
-   "da": "Hvad er klokken?",
-   "en": "What time is it?"
-  },
-  {
-   "id": "the-price",
-   "es": "el precio",
-   "da": "prisen",
-   "en": "the price"
+ "levels": {
+  "A1": {
+   "words": [
+    {
+     "id": "two",
+     "es": "dos",
+     "da": "to",
+     "en": "two"
+    },
+    {
+     "id": "three",
+     "es": "tres",
+     "da": "tre",
+     "en": "three"
+    },
+    {
+     "id": "four",
+     "es": "cuatro",
+     "da": "fire",
+     "en": "four"
+    },
+    {
+     "id": "five",
+     "es": "cinco",
+     "da": "fem",
+     "en": "five"
+    },
+    {
+     "id": "ten",
+     "es": "diez",
+     "da": "ti",
+     "en": "ten"
+    },
+    {
+     "id": "twenty",
+     "es": "veinte",
+     "da": "tyve",
+     "en": "twenty"
+    },
+    {
+     "id": "a-hundred",
+     "es": "cien",
+     "da": "hundrede",
+     "en": "a hundred"
+    },
+    {
+     "id": "how-much-is-it",
+     "es": "¿Cuánto cuesta?",
+     "da": "Hvad koster det?",
+     "en": "How much is it?"
+    },
+    {
+     "id": "what-time-is-it",
+     "es": "¿Qué hora es?",
+     "da": "Hvad er klokken?",
+     "en": "What time is it?"
+    },
+    {
+     "id": "the-price",
+     "es": "el precio",
+     "da": "prisen",
+     "en": "the price"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Son las tres.",
+     "da": "Klokken er tre.",
+     "en": "It's three o'clock."
+    },
+    {
+     "es": "Cuesta veinte coronas.",
+     "da": "Det koster tyve kroner.",
+     "en": "It costs twenty kroner."
+    },
+    {
+     "es": "Tengo cinco minutos.",
+     "da": "Jeg har fem minutter.",
+     "en": "I have five minutes."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "Las decenas danesas tienen truco: 50 es halvtreds, 60 tres, 70 halvfjerds. Las verás más adelante.",
+      "en": "Danish tens are tricky: 50 is halvtreds, 60 tres, 70 halvfjerds. You will meet them later."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "På spansk kommer tierne først: veintiuno (21), treinta y dos (32). Modsat dansk enogtyve.",
+      "en": "Spanish numbers go tens first, like English: veintiuno (21), treinta y dos (32)."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En inglés la hora se dice con «o'clock»: It's three o'clock = son las tres.",
+      "da": "På engelsk siger man «o'clock»: It's three o'clock = klokken er tre."
+     }
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Son las tres.",
-   "da": "Klokken er tre.",
-   "en": "It's three o'clock."
-  },
-  {
-   "es": "Cuesta veinte coronas.",
-   "da": "Det koster tyve kroner.",
-   "en": "It costs twenty kroner."
-  },
-  {
-   "es": "Tengo cinco minutos.",
-   "da": "Jeg har fem minutter.",
-   "en": "I have five minutes."
-  }
- ],
- "tips": [
-  {
-   "to": "da",
-   "text": {
-    "es": "Las decenas danesas tienen truco: 50 es halvtreds, 60 tres, 70 halvfjerds. Las verás más adelante.",
-    "en": "Danish tens are tricky: 50 is halvtreds, 60 tres, 70 halvfjerds. You will meet them later."
-   }
-  },
-  {
-   "to": "es",
-   "text": {
-    "da": "På spansk kommer tierne først: veintiuno (21), treinta y dos (32). Modsat dansk enogtyve.",
-    "en": "Spanish numbers go tens first, like English: veintiuno (21), treinta y dos (32)."
-   }
-  },
-  {
-   "to": "en",
-   "text": {
-    "es": "En inglés la hora se dice con «o'clock»: It's three o'clock = son las tres.",
-    "da": "På engelsk siger man «o'clock»: It's three o'clock = klokken er tre."
-   }
-  }
- ]
+ }
 }

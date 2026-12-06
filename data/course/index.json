@@ -8,7 +8,10 @@
     "es": "Saludos y presentaciones",
     "da": "Hilsner og præsentationer",
     "en": "Greetings and introductions"
-   }
+   },
+   "levels": [
+    "A1"
+   ]
   },
   {
    "id": "supervivencia",
@@ -20,7 +23,10 @@
     "es": "Frases de supervivencia",
     "da": "Overlevelsesfraser",
     "en": "Survival phrases"
-   }
+   },
+   "levels": [
+    "A1"
+   ]
   },
   {
    "id": "numeros",
@@ -32,7 +38,10 @@
     "es": "Números, precios y la hora",
     "da": "Tal, priser og klokken",
     "en": "Numbers, prices and time"
-   }
+   },
+   "levels": [
+    "A1"
+   ]
   },
   {
    "id": "fechas",
@@ -44,7 +53,10 @@
     "es": "Días, meses y fechas",
     "da": "Dage, måneder og datoer",
     "en": "Days, months and dates"
-   }
+   },
+   "levels": [
+    "A1"
+   ]
   },
   {
    "id": "verbos",
@@ -56,7 +68,10 @@
     "es": "Verbos y pronombres básicos",
     "da": "Grundlæggende verber og pronominer",
     "en": "Basic verbs and pronouns"
-   }
+   },
+   "levels": [
+    "A1"
+   ]
   },
   {
    "id": "cafe",
@@ -68,7 +83,10 @@
     "es": "En el café",
     "da": "På café",
     "en": "At the café"
-   }
+   },
+   "levels": [
+    "A1"
+   ]
   },
   {
    "id": "tramites",
@@ -80,7 +98,10 @@
     "es": "Trámites y papeleo",
     "da": "Papirarbejde og myndigheder",
     "en": "Paperwork and offices"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "casa",
@@ -92,7 +113,10 @@
     "es": "Casa y vivienda",
     "da": "Hjem og bolig",
     "en": "Home and housing"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "trabajo",
@@ -104,7 +128,10 @@
     "es": "Trabajo",
     "da": "Arbejde",
     "en": "Work"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "salud",
@@ -116,7 +143,10 @@
     "es": "Salud",
     "da": "Sundhed",
     "en": "Health"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "transporte",
@@ -128,7 +158,10 @@
     "es": "Transporte",
     "da": "Transport",
     "en": "Transport"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "restaurante",
@@ -140,7 +173,10 @@
     "es": "Comida y restaurante",
     "da": "Mad og restaurant",
     "en": "Food and restaurants"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "supermercado",
@@ -152,7 +188,10 @@
     "es": "Supermercado",
     "da": "Supermarkedet",
     "en": "Supermarket"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "tiempo",
@@ -164,7 +203,10 @@
     "es": "El tiempo y las estaciones",
     "da": "Vejret og årstiderne",
     "en": "Weather and seasons"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "deporte",
@@ -176,7 +218,10 @@
     "es": "Deporte y aire libre",
     "da": "Sport og friluftsliv",
     "en": "Sport and outdoors"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "ocio",
@@ -188,7 +233,10 @@
     "es": "Ocio y planes",
     "da": "Fritid og planer",
     "en": "Free time and plans"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "familia",
@@ -200,7 +248,10 @@
     "es": "Familia y amigos",
     "da": "Familie og venner",
     "en": "Family and friends"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "ropa",
@@ -212,7 +263,10 @@
     "es": "Ropa",
     "da": "Tøj",
     "en": "Clothes"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "emociones",
@@ -224,7 +278,10 @@
     "es": "Emociones y opiniones",
     "da": "Følelser og meninger",
     "en": "Feelings and opinions"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "viajes",
@@ -236,7 +293,10 @@
     "es": "Viajes",
     "da": "Rejser",
     "en": "Travel"
-   }
+   },
+   "levels": [
+    "A2"
+   ]
   },
   {
    "id": "refranes",
@@ -246,7 +306,10 @@
     "es": "Refranes",
     "da": "Ordsprog",
     "en": "Proverbs"
-   }
+   },
+   "levels": [
+    "B2"
+   ]
   },
   {
    "id": "flirteo",
@@ -258,7 +321,10 @@
     "es": "Flirteo con humor",
     "da": "Flirt med humor",
     "en": "Flirting with humour"
-   }
+   },
+   "levels": [
+    "B1"
+   ]
   },
   {
    "id": "programacion",
@@ -268,7 +334,10 @@
     "es": "Programación",
     "da": "Programmering",
     "en": "Programming"
-   }
+   },
+   "levels": [
+    "B1"
+   ]
   },
   {
    "id": "mecanica",
@@ -278,7 +347,10 @@
     "es": "Mecánica",
     "da": "Mekanik",
     "en": "Mechanics"
-   }
+   },
+   "levels": [
+    "B1"
+   ]
   },
   {
    "id": "escalada",
@@ -288,7 +360,10 @@
     "es": "Escalada",
     "da": "Klatring",
     "en": "Climbing"
-   }
+   },
+   "levels": [
+    "B1"
+   ]
   },
   {
    "id": "perros",
@@ -298,7 +373,10 @@
     "es": "Adiestramiento canino",
     "da": "Hundetræning",
     "en": "Dog training"
-   }
+   },
+   "levels": [
+    "B1"
+   ]
   }
  ],
  "presets": {

@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-train",
-   "es": "el tren",
-   "da": "toget",
-   "en": "the train"
-  },
-  {
-   "id": "the-bus",
-   "es": "el autobús",
-   "da": "bussen",
-   "en": "the bus"
-  },
-  {
-   "id": "the-bike",
-   "es": "la bicicleta",
-   "da": "cyklen",
-   "en": "the bike"
-  },
-  {
-   "id": "the-ticket",
-   "es": "el billete",
-   "da": "billetten",
-   "en": "the ticket"
-  },
-  {
-   "id": "the-station",
-   "es": "la estación",
-   "da": "stationen",
-   "en": "the station"
-  },
-  {
-   "id": "the-platform",
-   "es": "el andén",
-   "da": "perronen",
-   "en": "the platform"
-  },
-  {
-   "id": "the-delay",
-   "es": "el retraso",
-   "da": "forsinkelsen",
-   "en": "the delay"
-  },
-  {
-   "id": "the-stop",
-   "es": "la parada",
-   "da": "stoppestedet",
-   "en": "the stop"
-  },
-  {
-   "id": "the-car",
-   "es": "el coche",
-   "da": "bilen",
-   "en": "the car"
-  },
-  {
-   "id": "to-the-left",
-   "es": "a la izquierda",
-   "da": "til venstre",
-   "en": "to the left"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "the-train",
+     "es": "el tren",
+     "da": "toget",
+     "en": "the train"
+    },
+    {
+     "id": "the-bus",
+     "es": "el autobús",
+     "da": "bussen",
+     "en": "the bus"
+    },
+    {
+     "id": "the-bike",
+     "es": "la bicicleta",
+     "da": "cyklen",
+     "en": "the bike"
+    },
+    {
+     "id": "the-ticket",
+     "es": "el billete",
+     "da": "billetten",
+     "en": "the ticket"
+    },
+    {
+     "id": "the-station",
+     "es": "la estación",
+     "da": "stationen",
+     "en": "the station"
+    },
+    {
+     "id": "the-platform",
+     "es": "el andén",
+     "da": "perronen",
+     "en": "the platform"
+    },
+    {
+     "id": "the-delay",
+     "es": "el retraso",
+     "da": "forsinkelsen",
+     "en": "the delay"
+    },
+    {
+     "id": "the-stop",
+     "es": "la parada",
+     "da": "stoppestedet",
+     "en": "the stop"
+    },
+    {
+     "id": "the-car",
+     "es": "el coche",
+     "da": "bilen",
+     "en": "the car"
+    },
+    {
+     "id": "to-the-left",
+     "es": "a la izquierda",
+     "da": "til venstre",
+     "en": "to the left"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "El tren llega con retraso.",
+     "da": "Toget er forsinket.",
+     "en": "The train is delayed."
+    },
+    {
+     "es": "Un billete a Aarhus, por favor.",
+     "da": "En billet til Aarhus, tak.",
+     "en": "A ticket to Aarhus, please."
+    },
+    {
+     "es": "Voy al trabajo en bici.",
+     "da": "Jeg cykler på arbejde.",
+     "en": "I cycle to work."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "El tren llega con retraso.",
-   "da": "Toget er forsinket.",
-   "en": "The train is delayed."
-  },
-  {
-   "es": "Un billete a Aarhus, por favor.",
-   "da": "En billet til Aarhus, tak.",
-   "en": "A ticket to Aarhus, please."
-  },
-  {
-   "es": "Voy al trabajo en bici.",
-   "da": "Jeg cykler på arbejde.",
-   "en": "I cycle to work."
-  }
- ]
+ }
 }

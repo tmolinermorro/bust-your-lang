@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-town-hall",
-   "es": "el ayuntamiento",
-   "da": "kommunen",
-   "en": "the town hall"
-  },
-  {
-   "id": "an-appointment",
-   "es": "una cita",
-   "da": "en aftale",
-   "en": "an appointment"
-  },
-  {
-   "id": "a-form",
-   "es": "un formulario",
-   "da": "en blanket",
-   "en": "a form"
-  },
-  {
-   "id": "the-signature",
-   "es": "la firma",
-   "da": "underskriften",
-   "en": "the signature"
-  },
-  {
-   "id": "the-address",
-   "es": "la dirección",
-   "da": "adressen",
-   "en": "the address"
-  },
-  {
-   "id": "the-id-number",
-   "es": "el número de identidad",
-   "da": "personnummeret",
-   "en": "the ID number"
-  },
-  {
-   "id": "a-bank-account",
-   "es": "una cuenta bancaria",
-   "da": "en bankkonto",
-   "en": "a bank account"
-  },
-  {
-   "id": "the-insurance",
-   "es": "el seguro",
-   "da": "forsikringen",
-   "en": "the insurance"
-  },
-  {
-   "id": "the-taxes",
-   "es": "los impuestos",
-   "da": "skatten",
-   "en": "the taxes"
-  },
-  {
-   "id": "the-permit",
-   "es": "el permiso",
-   "da": "tilladelsen",
-   "en": "the permit"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "the-town-hall",
+     "es": "el ayuntamiento",
+     "da": "kommunen",
+     "en": "the town hall"
+    },
+    {
+     "id": "an-appointment",
+     "es": "una cita",
+     "da": "en aftale",
+     "en": "an appointment"
+    },
+    {
+     "id": "a-form",
+     "es": "un formulario",
+     "da": "en blanket",
+     "en": "a form"
+    },
+    {
+     "id": "the-signature",
+     "es": "la firma",
+     "da": "underskriften",
+     "en": "the signature"
+    },
+    {
+     "id": "the-address",
+     "es": "la dirección",
+     "da": "adressen",
+     "en": "the address"
+    },
+    {
+     "id": "the-id-number",
+     "es": "el número de identidad",
+     "da": "personnummeret",
+     "en": "the ID number"
+    },
+    {
+     "id": "a-bank-account",
+     "es": "una cuenta bancaria",
+     "da": "en bankkonto",
+     "en": "a bank account"
+    },
+    {
+     "id": "the-insurance",
+     "es": "el seguro",
+     "da": "forsikringen",
+     "en": "the insurance"
+    },
+    {
+     "id": "the-taxes",
+     "es": "los impuestos",
+     "da": "skatten",
+     "en": "the taxes"
+    },
+    {
+     "id": "the-permit",
+     "es": "el permiso",
+     "da": "tilladelsen",
+     "en": "the permit"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Necesito pedir una cita.",
+     "da": "Jeg skal bestille en tid.",
+     "en": "I need to book an appointment."
+    },
+    {
+     "es": "¿Dónde tengo que firmar?",
+     "da": "Hvor skal jeg skrive under?",
+     "en": "Where do I sign?"
+    },
+    {
+     "es": "He cambiado de dirección.",
+     "da": "Jeg har skiftet adresse.",
+     "en": "I have changed my address."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Necesito pedir una cita.",
-   "da": "Jeg skal bestille en tid.",
-   "en": "I need to book an appointment."
-  },
-  {
-   "es": "¿Dónde tengo que firmar?",
-   "da": "Hvor skal jeg skrive under?",
-   "en": "Where do I sign?"
-  },
-  {
-   "es": "He cambiado de dirección.",
-   "da": "Jeg har skiftet adresse.",
-   "en": "I have changed my address."
-  }
- ]
+ }
 }

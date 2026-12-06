@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "i-don-t-understand",
-   "es": "no entiendo",
-   "da": "jeg forstår ikke",
-   "en": "I don't understand"
-  },
-  {
-   "id": "can-you-repeat-that",
-   "es": "¿Puedes repetirlo?",
-   "da": "Kan du gentage det?",
-   "en": "Can you repeat that?"
-  },
-  {
-   "id": "slower-please",
-   "es": "más despacio, por favor",
-   "da": "langsommere, tak",
-   "en": "slower, please"
-  },
-  {
-   "id": "do-you-speak-english",
-   "es": "¿Hablas inglés?",
-   "da": "Taler du engelsk?",
-   "en": "Do you speak English?"
-  },
-  {
-   "id": "a-little",
-   "es": "un poco",
-   "da": "lidt",
-   "en": "a little"
-  },
-  {
-   "id": "what-does-mean",
-   "es": "¿Qué significa …?",
-   "da": "Hvad betyder …?",
-   "en": "What does … mean?"
-  },
-  {
-   "id": "how-do-you-say",
-   "es": "¿Cómo se dice …?",
-   "da": "Hvordan siger man …?",
-   "en": "How do you say …?"
-  },
-  {
-   "id": "sorry",
-   "es": "perdón",
-   "da": "undskyld",
-   "en": "sorry"
-  },
-  {
-   "id": "help",
-   "es": "ayuda",
-   "da": "hjælp",
-   "en": "help"
-  },
-  {
-   "id": "where-is-the-toilet",
-   "es": "¿Dónde está el baño?",
-   "da": "Hvor er toilettet?",
-   "en": "Where is the toilet?"
+ "levels": {
+  "A1": {
+   "words": [
+    {
+     "id": "i-don-t-understand",
+     "es": "no entiendo",
+     "da": "jeg forstår ikke",
+     "en": "I don't understand"
+    },
+    {
+     "id": "can-you-repeat-that",
+     "es": "¿Puedes repetirlo?",
+     "da": "Kan du gentage det?",
+     "en": "Can you repeat that?"
+    },
+    {
+     "id": "slower-please",
+     "es": "más despacio, por favor",
+     "da": "langsommere, tak",
+     "en": "slower, please"
+    },
+    {
+     "id": "do-you-speak-english",
+     "es": "¿Hablas inglés?",
+     "da": "Taler du engelsk?",
+     "en": "Do you speak English?"
+    },
+    {
+     "id": "a-little",
+     "es": "un poco",
+     "da": "lidt",
+     "en": "a little"
+    },
+    {
+     "id": "what-does-mean",
+     "es": "¿Qué significa …?",
+     "da": "Hvad betyder …?",
+     "en": "What does … mean?"
+    },
+    {
+     "id": "how-do-you-say",
+     "es": "¿Cómo se dice …?",
+     "da": "Hvordan siger man …?",
+     "en": "How do you say …?"
+    },
+    {
+     "id": "sorry",
+     "es": "perdón",
+     "da": "undskyld",
+     "en": "sorry"
+    },
+    {
+     "id": "help",
+     "es": "ayuda",
+     "da": "hjælp",
+     "en": "help"
+    },
+    {
+     "id": "where-is-the-toilet",
+     "es": "¿Dónde está el baño?",
+     "da": "Hvor er toilettet?",
+     "en": "Where is the toilet?"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Perdón, no entiendo.",
+     "da": "Undskyld, jeg forstår ikke.",
+     "en": "Sorry, I don't understand."
+    },
+    {
+     "es": "¿Puedes hablar más despacio?",
+     "da": "Kan du tale langsommere?",
+     "en": "Can you speak more slowly?"
+    },
+    {
+     "es": "¿Qué significa esta palabra?",
+     "da": "Hvad betyder det her ord?",
+     "en": "What does this word mean?"
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Perdón, no entiendo.",
-   "da": "Undskyld, jeg forstår ikke.",
-   "en": "Sorry, I don't understand."
-  },
-  {
-   "es": "¿Puedes hablar más despacio?",
-   "da": "Kan du tale langsommere?",
-   "en": "Can you speak more slowly?"
-  },
-  {
-   "es": "¿Qué significa esta palabra?",
-   "da": "Hvad betyder det her ord?",
-   "en": "What does this word mean?"
-  }
- ]
+ }
 }

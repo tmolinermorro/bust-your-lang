@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-code",
-   "es": "el código",
-   "da": "koden",
-   "en": "the code"
-  },
-  {
-   "id": "a-bug",
-   "es": "un error",
-   "da": "en fejl",
-   "en": "a bug"
-  },
-  {
-   "id": "the-computer",
-   "es": "el ordenador",
-   "da": "computeren",
-   "en": "the computer"
-  },
-  {
-   "id": "the-screen",
-   "es": "la pantalla",
-   "da": "skærmen",
-   "en": "the screen"
-  },
-  {
-   "id": "the-keyboard",
-   "es": "el teclado",
-   "da": "tastaturet",
-   "en": "the keyboard"
-  },
-  {
-   "id": "to-save",
-   "es": "guardar",
-   "da": "at gemme",
-   "en": "to save"
-  },
-  {
-   "id": "to-delete",
-   "es": "borrar",
-   "da": "at slette",
-   "en": "to delete"
-  },
-  {
-   "id": "a-function",
-   "es": "una función",
-   "da": "en funktion",
-   "en": "a function"
-  },
-  {
-   "id": "the-database",
-   "es": "la base de datos",
-   "da": "databasen",
-   "en": "the database"
-  },
-  {
-   "id": "to-test",
-   "es": "probar",
-   "da": "at teste",
-   "en": "to test"
+ "levels": {
+  "B1": {
+   "words": [
+    {
+     "id": "the-code",
+     "es": "el código",
+     "da": "koden",
+     "en": "the code"
+    },
+    {
+     "id": "a-bug",
+     "es": "un error",
+     "da": "en fejl",
+     "en": "a bug"
+    },
+    {
+     "id": "the-computer",
+     "es": "el ordenador",
+     "da": "computeren",
+     "en": "the computer"
+    },
+    {
+     "id": "the-screen",
+     "es": "la pantalla",
+     "da": "skærmen",
+     "en": "the screen"
+    },
+    {
+     "id": "the-keyboard",
+     "es": "el teclado",
+     "da": "tastaturet",
+     "en": "the keyboard"
+    },
+    {
+     "id": "to-save",
+     "es": "guardar",
+     "da": "at gemme",
+     "en": "to save"
+    },
+    {
+     "id": "to-delete",
+     "es": "borrar",
+     "da": "at slette",
+     "en": "to delete"
+    },
+    {
+     "id": "a-function",
+     "es": "una función",
+     "da": "en funktion",
+     "en": "a function"
+    },
+    {
+     "id": "the-database",
+     "es": "la base de datos",
+     "da": "databasen",
+     "en": "the database"
+    },
+    {
+     "id": "to-test",
+     "es": "probar",
+     "da": "at teste",
+     "en": "to test"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "El código tiene un error.",
+     "da": "Koden har en fejl.",
+     "en": "The code has a bug."
+    },
+    {
+     "es": "Acuérdate de guardar el archivo.",
+     "da": "Husk at gemme filen.",
+     "en": "Remember to save the file."
+    },
+    {
+     "es": "Estoy probando la función.",
+     "da": "Jeg tester funktionen.",
+     "en": "I'm testing the function."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "El código tiene un error.",
-   "da": "Koden har en fejl.",
-   "en": "The code has a bug."
-  },
-  {
-   "es": "Acuérdate de guardar el archivo.",
-   "da": "Husk at gemme filen.",
-   "en": "Remember to save the file."
-  },
-  {
-   "es": "Estoy probando la función.",
-   "da": "Jeg tester funktionen.",
-   "en": "I'm testing the function."
-  }
- ]
+ }
 }

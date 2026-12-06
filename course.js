@@ -9,7 +9,10 @@ const CS = {
     learn: '¿Qué quieres aprender?', start: 'Empezar', back: 'Volver', cont: 'Continuar', next: 'Siguiente', check: 'Comprobar', gotit: 'Entendido',
     why_q: '¿Para qué quieres aprenderlo?', why_s: 'Así elegimos qué temas te proponemos primero.',
     why: { life: 'Para mi día a día en el país', work: 'Para el trabajo', family: 'Para hablar con familia y amigos', travel: 'Para viajar', culture: 'Por la cultura', fun: 'Porque me apetece' },
-    lvl_q: '¿Cuánto sabes ya?', lvl: ['Nada, empiezo de cero', 'Algunas palabras sueltas', 'Puedo tener conversaciones sencillas', 'Me defiendo bien'],
+    lvl_q: '¿Qué nivel tienes?', lvl_s: 'Son los niveles del Marco Común Europeo de Referencia (MCER). Si dudas, elige el que creas y la prueba de nivel lo ajusta.',
+    fresh: 'Nunca lo he estudiado', fresh_d: 'Empiezas en A1.',
+    L: [['Acceso', 'Entiendo y uso frases muy básicas: presentarme, pedir algo, preguntar un precio.'], ['Plataforma', 'Me apaño en situaciones rutinarias: compras, familia, trabajo, el barrio.'], ['Umbral', 'Me desenvuelvo en viajes y temas conocidos; cuento experiencias y doy opiniones sencillas.'], ['Avanzado', 'Hablo con fluidez con nativos sobre temas variados y entiendo textos complejos.'], ['Dominio operativo eficaz', 'Entiendo textos largos y exigentes, capto lo implícito y me expreso con soltura.'], ['Maestría', 'Entiendo prácticamente todo y me expreso con precisión y matices en cualquier situación.']],
+    your_lvl: x => `Tu nivel: ${x}`, lvl_done: x => `¡Has completado el nivel ${x}!`, earlier: 'Niveles anteriores', soon: 'Más lecciones de este nivel en camino.', soon_c: 'En C1 y C2 lo importante es conversar: usa la conversación con IA. Las lecciones de estos niveles llegarán más adelante.', s_level: 'Tu nivel', tested: 'Niveles probados',
     goal_q: '¿Cuánto tiempo al día quieres dedicarle?', goal_s: 'Lo puedes cambiar cuando quieras.', goal: ['Tranquilo', 'Constante', 'En serio', 'Intensivo'], min: 'minutos',
     top_q: '¿Por qué temas quieres empezar?', top_s: 'Los imprescindibles los hace todo el mundo. Del resto, marca los que te interesen: los demás quedan en «Más temas» para cuando quieras.',
     g_core: 'Imprescindibles', g_pick: 'Temas a elegir', g_special: 'Temas especiales', g_mine: 'Tus temas', g_more: 'Más temas',
@@ -17,7 +20,7 @@ const CS = {
     plan_goal: n => `${n} minutos al día`, plan_goal_d: n => n <= 5 ? 'Media lección al día.' : n <= 10 ? 'Una lección al día.' : n <= 15 ? 'Una lección y un repaso al día.' : 'Dos lecciones, o una lección y varios repasos.',
     plan_top: n => `${n} ${n == 1 ? 'tema elegido' : 'temas elegidos'}`, plan_top_d: 'Después de los imprescindibles, en el orden que los marcaste.',
     plan_srs: 'Repaso espaciado', plan_srs_d: 'Cada palabra vuelve a los 1, 3, 7, 14, 30 y 90 días. Si la fallas, vuelve antes.',
-    test_cta: 'Hacer la prueba de nivel', test_cta_d: '12 preguntas. Los imprescindibles que ya domines se marcan como hechos.',
+    test_cta: 'Hacer la prueba de nivel', test_cta_d: 'Tres preguntas por nivel, de A1 hacia arriba, hasta encontrar el tuyo.',
     first: 'Empezar la primera lección', see: 'Ver el curso',
     q_choice: '¿Qué significa?', q_pick: w => `¿Cómo se dice «${w}»?`, q_spell: 'Escribe la palabra', q_order: 'Ordena la frase', q_write: 'Escucha y escribe lo que oyes',
     q_sent: 'Elige la traducción', q_match: 'Empareja cada palabra con su traducción', listen: 'Escuchar otra vez', show_tr: 'Ver la traducción', type_here: 'Escribe aquí',
@@ -37,7 +40,7 @@ const CS = {
     practice: 'Práctica libre', practice_d: 'Ejercicios por tipo y temática, gramática y el bonus de música.',
     sum_l: '¡Lección completada!', sum_r: '¡Repaso terminado!', sum_l_s: 'Estas palabras pasan al repaso y volverán mañana.', sum_r_s: 'Las que acertaste suben de nivel y tardarán más en volver.',
     acc: 'aciertos a la primera', time: 'de práctica', new_n: 'palabras nuevas', rev_n: 'palabras repasadas', to_course: 'Volver al curso',
-    test_t: 'Prueba de nivel', test_res: 'Resultado de la prueba', test_res_s: 'Los imprescindibles que dominas quedan hechos y sus palabras pasan al repaso.', passed: 'Superado', todo: 'Por hacer',
+    test_t: 'Prueba de nivel', test_res: 'Resultado de la prueba', test_res_s: 'Las lecciones de los niveles inferiores quedan hechas y sus palabras pasan al repaso.', passed: 'Superado', todo: 'Por hacer',
     s_goal: 'Objetivo diario', s_pair: 'Idioma', s_topics: 'Temas elegidos', s_test: 'Repetir la prueba de nivel', s_reset: 'Borrar mi progreso del curso', s_reset_q: '¿Seguro? Se borran el plan, la racha y todas las palabras del curso en este navegador.', yes: 'Sí, borrar', cancel: 'Cancelar', close: 'Hecho',
     when_today: 'Para repasar hoy', when_tom: 'Vuelve mañana', when_n: n => `Vuelve en ${n} días`, lvl_n: n => `Nivel ${n}`,
     no_voice: 'Este dispositivo no tiene voz para este idioma: el audio sonará con otra voz o no sonará.', lesson_n: n => `${n} ejercicios`
@@ -46,7 +49,10 @@ const CS = {
     learn: 'What do you want to learn?', start: 'Start', back: 'Back', cont: 'Continue', next: 'Next', check: 'Check', gotit: 'Got it',
     why_q: 'Why do you want to learn it?', why_s: 'This decides which topics we suggest first.',
     why: { life: 'For my everyday life in the country', work: 'For work', family: 'To talk with family and friends', travel: 'To travel', culture: 'For the culture', fun: 'Just because' },
-    lvl_q: 'How much do you know already?', lvl: ['Nothing, I am starting from scratch', 'A few words', 'I can have simple conversations', 'I get by well'],
+    lvl_q: 'What is your level?', lvl_s: 'These are the levels of the Common European Framework of Reference (CEFR). If unsure, pick one and the placement test adjusts it.',
+    fresh: 'I have never studied it', fresh_d: 'You start at A1.',
+    L: [['Breakthrough', 'I understand and use very basic phrases: introducing myself, asking for something, asking a price.'], ['Waystage', 'I get by in routine situations: shopping, family, work, my neighbourhood.'], ['Threshold', 'I cope when travelling and with familiar topics; I describe experiences and give simple opinions.'], ['Vantage', 'I talk fluently with native speakers on many topics and understand complex texts.'], ['Effective operational proficiency', 'I understand long, demanding texts, catch implicit meaning and express myself with ease.'], ['Mastery', 'I understand virtually everything and express myself precisely, with fine shades of meaning.']],
+    your_lvl: x => `Your level: ${x}`, lvl_done: x => `You have completed level ${x}!`, earlier: 'Earlier levels', soon: 'More lessons for this level are on the way.', soon_c: 'At C1 and C2 conversation is what matters: use the AI conversation. Lessons for these levels will come later.', s_level: 'Your level', tested: 'Levels tested',
     goal_q: 'How much time a day do you want to spend?', goal_s: 'You can change it any time.', goal: ['Relaxed', 'Steady', 'Serious', 'Intense'], min: 'minutes',
     top_q: 'Which topics do you want to start with?', top_s: 'Everyone does the essentials. From the rest, tick what interests you: the others stay under "More topics" for later.',
     g_core: 'Essentials', g_pick: 'Topics to choose', g_special: 'Special topics', g_mine: 'Your topics', g_more: 'More topics',
@@ -54,7 +60,7 @@ const CS = {
     plan_goal: n => `${n} minutes a day`, plan_goal_d: n => n <= 5 ? 'Half a lesson a day.' : n <= 10 ? 'One lesson a day.' : n <= 15 ? 'One lesson and one review a day.' : 'Two lessons, or a lesson and several reviews.',
     plan_top: n => `${n} ${n == 1 ? 'topic' : 'topics'} chosen`, plan_top_d: 'After the essentials, in the order you ticked them.',
     plan_srs: 'Spaced review', plan_srs_d: 'Each word comes back after 1, 3, 7, 14, 30 and 90 days. Miss it and it comes back sooner.',
-    test_cta: 'Take the placement test', test_cta_d: '12 questions. Essentials you already master are marked as done.',
+    test_cta: 'Take the placement test', test_cta_d: 'Three questions per level, from A1 upwards, until it finds yours.',
     first: 'Start the first lesson', see: 'See the course',
     q_choice: 'What does it mean?', q_pick: w => `How do you say "${w}"?`, q_spell: 'Spell the word', q_order: 'Put the sentence in order', q_write: 'Listen and write what you hear',
     q_sent: 'Choose the translation', q_match: 'Match each word with its translation', listen: 'Listen again', show_tr: 'Show the translation', type_here: 'Type here',
@@ -74,7 +80,7 @@ const CS = {
     practice: 'Free practice', practice_d: 'Exercises by type and topic, grammar and the music bonus.',
     sum_l: 'Lesson complete!', sum_r: 'Review finished!', sum_l_s: 'These words go into your review and come back tomorrow.', sum_r_s: 'The ones you got right move up and come back later.',
     acc: 'right first time', time: 'practised', new_n: 'new words', rev_n: 'words reviewed', to_course: 'Back to the course',
-    test_t: 'Placement test', test_res: 'Test result', test_res_s: 'Essentials you master are marked as done and their words go into your review.', passed: 'Passed', todo: 'To do',
+    test_t: 'Placement test', test_res: 'Test result', test_res_s: 'Lessons below your level are marked as done and their words go into your review.', passed: 'Passed', todo: 'To do',
     s_goal: 'Daily goal', s_pair: 'Language', s_topics: 'Chosen topics', s_test: 'Take the placement test again', s_reset: 'Delete my course progress', s_reset_q: 'Sure? This deletes the plan, the streak and every course word in this browser.', yes: 'Yes, delete', cancel: 'Cancel', close: 'Done',
     when_today: 'Due today', when_tom: 'Back tomorrow', when_n: n => `Back in ${n} days`, lvl_n: n => `Level ${n}`,
     no_voice: 'This device has no voice for this language, so audio may use another voice or stay silent.', lesson_n: n => `${n} exercises`
@@ -83,7 +89,10 @@ const CS = {
     learn: 'Hvad vil du lære?', start: 'Kom i gang', back: 'Tilbage', cont: 'Fortsæt', next: 'Næste', check: 'Tjek', gotit: 'Forstået',
     why_q: 'Hvorfor vil du lære det?', why_s: 'Så ved vi, hvilke emner vi skal foreslå først.',
     why: { life: 'Til min hverdag i landet', work: 'Til arbejdet', family: 'For at tale med familie og venner', travel: 'For at rejse', culture: 'For kulturens skyld', fun: 'Fordi jeg har lyst' },
-    lvl_q: 'Hvor meget kan du allerede?', lvl: ['Ingenting, jeg starter fra bunden', 'Nogle få ord', 'Jeg kan føre enkle samtaler', 'Jeg klarer mig godt'],
+    lvl_q: 'Hvilket niveau har du?', lvl_s: 'Det er niveauerne i Den Fælles Europæiske Referenceramme (CEFR). Er du i tvivl, så vælg et, og niveautesten justerer det.',
+    fresh: 'Jeg har aldrig lært det', fresh_d: 'Du starter på A1.',
+    L: [['Begynder', 'Jeg forstår og bruger helt enkle udtryk: præsentere mig, bede om noget, spørge om en pris.'], ['Let øvet', 'Jeg klarer rutinesituationer: indkøb, familie, arbejde, nabolaget.'], ['Mellemniveau', 'Jeg klarer mig på rejser og i kendte emner; jeg fortæller om oplevelser og giver enkle meninger.'], ['Øvet', 'Jeg taler flydende med indfødte om mange emner og forstår komplekse tekster.'], ['Avanceret', 'Jeg forstår lange, krævende tekster, fanger det underforståede og udtrykker mig let.'], ['Meget avanceret', 'Jeg forstår stort set alt og udtrykker mig præcist og nuanceret i enhver situation.']],
+    your_lvl: x => `Dit niveau: ${x}`, lvl_done: x => `Du har klaret niveau ${x}!`, earlier: 'Tidligere niveauer', soon: 'Flere lektioner på dette niveau er på vej.', soon_c: 'På C1 og C2 handler det om at tale: brug samtalen med AI. Lektioner på disse niveauer kommer senere.', s_level: 'Dit niveau', tested: 'Testede niveauer',
     goal_q: 'Hvor lang tid vil du bruge om dagen?', goal_s: 'Du kan altid ændre det.', goal: ['Roligt', 'Stabilt', 'Seriøst', 'Intensivt'], min: 'minutter',
     top_q: 'Hvilke emner vil du starte med?', top_s: 'Alle tager de grundlæggende emner. Sæt kryds ved resten, der interesserer dig: de andre ligger under «Flere emner» til senere.',
     g_core: 'Grundlæggende', g_pick: 'Emner at vælge', g_special: 'Særlige emner', g_mine: 'Dine emner', g_more: 'Flere emner',
@@ -91,7 +100,7 @@ const CS = {
     plan_goal: n => `${n} minutter om dagen`, plan_goal_d: n => n <= 5 ? 'En halv lektion om dagen.' : n <= 10 ? 'En lektion om dagen.' : n <= 15 ? 'En lektion og en repetition om dagen.' : 'To lektioner, eller en lektion og flere repetitioner.',
     plan_top: n => `${n} ${n == 1 ? 'valgt emne' : 'valgte emner'}`, plan_top_d: 'Efter de grundlæggende, i den rækkefølge du valgte dem.',
     plan_srs: 'Spredt repetition', plan_srs_d: 'Hvert ord kommer igen efter 1, 3, 7, 14, 30 og 90 dage. Svarer du forkert, kommer det tidligere.',
-    test_cta: 'Tag niveautesten', test_cta_d: '12 spørgsmål. De grundlæggende emner, du allerede kan, markeres som klaret.',
+    test_cta: 'Tag niveautesten', test_cta_d: 'Tre spørgsmål pr. niveau, fra A1 og opefter, indtil dit niveau er fundet.',
     first: 'Start den første lektion', see: 'Se kurset',
     q_choice: 'Hvad betyder det?', q_pick: w => `Hvordan siger man «${w}»?`, q_spell: 'Stav ordet', q_order: 'Sæt sætningen i rækkefølge', q_write: 'Lyt og skriv, hvad du hører',
     q_sent: 'Vælg oversættelsen', q_match: 'Forbind hvert ord med dets oversættelse', listen: 'Lyt igen', show_tr: 'Vis oversættelsen', type_here: 'Skriv her',
@@ -111,7 +120,7 @@ const CS = {
     practice: 'Fri træning', practice_d: 'Øvelser efter type og emne, grammatik og musikbonus.',
     sum_l: 'Lektionen er klaret!', sum_r: 'Repetitionen er færdig!', sum_l_s: 'Ordene kommer med i repetitionen og dukker op igen i morgen.', sum_r_s: 'Dem, du svarede rigtigt på, rykker op og kommer senere igen.',
     acc: 'rigtige i første forsøg', time: 'øvet', new_n: 'nye ord', rev_n: 'repeterede ord', to_course: 'Tilbage til kurset',
-    test_t: 'Niveautest', test_res: 'Resultat af testen', test_res_s: 'De grundlæggende emner, du kan, er markeret som klaret, og deres ord kommer med i repetitionen.', passed: 'Klaret', todo: 'Mangler',
+    test_t: 'Niveautest', test_res: 'Resultat af testen', test_res_s: 'Lektionerne under dit niveau er markeret som klaret, og deres ord kommer med i repetitionen.', passed: 'Klaret', todo: 'Mangler',
     s_goal: 'Dagligt mål', s_pair: 'Sprog', s_topics: 'Valgte emner', s_test: 'Tag niveautesten igen', s_reset: 'Slet mine fremskridt i kurset', s_reset_q: 'Er du sikker? Planen, din stime og alle kursets ord i denne browser bliver slettet.', yes: 'Ja, slet', cancel: 'Annuller', close: 'Færdig',
     when_today: 'Skal repeteres i dag', when_tom: 'Kommer igen i morgen', when_n: n => `Kommer igen om ${n} dage`, lvl_n: n => `Niveau ${n}`,
     no_voice: 'Denne enhed har ingen stemme til sproget, så lyden bruger måske en anden stemme eller er tavs.', lesson_n: n => `${n} øvelser`
@@ -125,15 +134,17 @@ const some = (a, n) => mix(a).slice(0, n);
 
 /* ---------- state (one course per language pair) ---------- */
 
-const CONV_URL = 'https://claude.ai/artifact/4AG9mX9jdgi2aQt1CkV51z'; // AI conversation page (claude.ai artifact)
-const CKEY = 'byl-course-v1', DAY = 864e5, INT = [0, 1, 3, 7, 14, 30, 90];
+const CONV_URL = 'https://claude.ai/artifact/Q4MW75sqtYBr1LtvB4dH6D'; // AI conversation page (claude.ai artifact)
+const CKEY = 'byl-course-v2', DAY = 864e5, INT = [0, 1, 3, 7, 14, 30, 90];
+const CODES = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']; // CEFR levels
+const lvName = i => CODES[i] + ' · ' + c('L')[i][0];
 const cblank = () => ({ pair: null, ob: null, courses: {}, log: {}, offset: 0 });
 let C = cblank();
 safe(() => { const r = localStorage.getItem(CKEY); if (r) C = Object.assign(cblank(), JSON.parse(r)); });
 const csave = () => safe(() => localStorage.setItem(CKEY, JSON.stringify(C)));
 const cnow = () => Date.now() + C.offset * DAY;
 const dkey = ts => { const d = new Date(ts); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
-const CO = () => (C.courses[C.pair] ||= { chosen: [], done: {}, srs: {} });
+const CO = () => (C.courses[C.pair] ||= { chosen: [], done: {}, srs: {}, level: 0 });
 const addTime = s => { const k = dkey(cnow()); C.log[k] = (C.log[k] || 0) + Math.max(1, s); };
 const streak = () => { let n = 0, ts = cnow(); if (!C.log[dkey(ts)]) ts -= DAY; while ((C.log[dkey(ts)] || 0) > 0) { n++; ts -= DAY; } return n; };
 
@@ -206,13 +217,14 @@ function onboarding() {
   L = F;
   if (s === 1) return paint(`${bar}<h1>${esc(c('why_q'))}</h1><p class="sub">${esc(c('why_s'))}</p>
       <div class="list">${WHY.map(k => `<button class="card${d.why === k ? ' sel' : ''}" data-c="obset" data-k="why" data-v="${k}"><strong>${esc(c('why')[k])}</strong></button>`).join('')}</div>`);
-  if (s === 2) return paint(`${bar}<h1>${esc(c('lvl_q'))}</h1>
-      <div class="list">${c('lvl').map((x, i) => `<button class="card${d.level === i ? ' sel' : ''}" data-c="obset" data-k="level" data-v="${i}"><strong>${esc(x)}</strong></button>`).join('')}</div>`);
+  if (s === 2) return paint(`${bar}<h1>${esc(c('lvl_q'))}</h1><p class="sub">${esc(c('lvl_s'))}</p>
+      <div class="list"><button class="card${d.level === -1 ? ' sel' : ''}" data-c="obset" data-k="level" data-v="-1"><strong>${esc(c('fresh'))}</strong><small>${esc(c('fresh_d'))}</small></button>
+      ${c('L').map((x, i) => `<button class="card${d.level === i ? ' sel' : ''}" data-c="obset" data-k="level" data-v="${i}"><strong>${CODES[i]} · ${esc(x[0])}</strong><small>${esc(x[1])}</small></button>`).join('')}</div>`);
   if (s === 3) return paint(`${bar}<h1>${esc(c('goal_q'))}</h1><p class="sub">${esc(c('goal_s'))}</p>
       <div class="list">${GOALS.map((g, i) => `<button class="card${d.goal === g ? ' sel' : ''}" data-c="obset" data-k="goal" data-v="${g}"><strong>${g} ${esc(c('min'))}</strong><small>${esc(c('goal')[i])}</small></button>`).join('')}</div>`);
   if (s === 4) {
     d.chosen ||= (CI.presets[d.why] || []).slice();
-    const row = m => `<button class="card c-tog${d.chosen.includes(m.id) ? ' sel' : ''}" data-c="obtog" data-v="${m.id}" aria-pressed="${d.chosen.includes(m.id)}"><strong>${esc(m.title[L])}</strong></button>`;
+    const row = m => `<button class="card c-tog${d.chosen.includes(m.id) ? ' sel' : ''}" data-c="obtog" data-v="${m.id}" aria-pressed="${d.chosen.includes(m.id)}"><strong>${esc(m.title[L])}</strong><small>${esc((m.levels || []).join(', '))}</small></button>`;
     return paint(`${bar}<h1>${esc(c('top_q'))}</h1><p class="sub">${esc(c('top_s'))}</p>
       <h2 class="c-h2">${esc(c('g_core'))}</h2><p class="c-core">${CI.topics.filter(m => m.group === 'core').map(m => esc(m.title[L])).join(', ')}</p>
       <h2 class="c-h2">${esc(c('g_pick'))}</h2><div class="c-grid">${CI.topics.filter(m => m.group === 'pick').map(row).join('')}</div>
@@ -222,6 +234,7 @@ function onboarding() {
   const testFirst = d.level >= 1;
   paint(`${bar}<h1>${esc(c('plan_t'))}</h1><p class="sub">${esc(c('plan_s'))}</p>
     <div class="c-plan">
+      <div><strong>${esc(c('your_lvl', lvName(Math.max(0, d.level))))}</strong>${esc(c('L')[Math.max(0, d.level)][1])}</div>
       <div><strong>${esc(c('plan_goal', d.goal))}</strong>${esc(c('plan_goal_d', d.goal))}</div>
       <div><strong>${esc(c('g_core'))}</strong>${esc(CI.topics.filter(m => m.group === 'core').map(m => m.title[L]).join(', '))}</div>
       <div><strong>${esc(c('plan_top', d.chosen.length))}</strong>${esc(d.chosen.map(ttl).join(', ') || '—')}. ${esc(c('plan_top_d'))}</div>
@@ -238,43 +251,54 @@ function onboarding() {
 /* ---------- course home ---------- */
 
 const pathIds = () => [...CI.topics.filter(m => m.group === 'core').map(m => m.id), ...CO().chosen];
-const missing = id => (topicMeta(id)?.requires || []).filter(r => !CO().done[r]);
+// A lesson is one topic at one CEFR level: id "topic@A1".
+const lessons = () => { const out = []; CODES.forEach((code, li) => pathIds().forEach(tp => { if ((topicMeta(tp)?.levels || []).includes(code)) out.push({ id: tp + '@' + code, topic: tp, li, code }); })); return out; };
+const lowest = tp => Math.min(...(topicMeta(tp)?.levels || ['C2']).map(x => CODES.indexOf(x)));
+const topicDone = tp => Object.keys(CO().done).some(k => k.startsWith(tp + '@')) || CO().level > lowest(tp);
+const missing = l => (topicMeta(l.topic)?.requires || []).filter(r => !topicDone(r));
 const dueKeys = () => Object.keys(CO().srs).filter(k => CO().srs[k].due <= cnow()).sort((a, b) => CO().srs[a].due - CO().srs[b].due);
-const nextTopic = () => pathIds().find(id => !CO().done[id] && !missing(id).length);
+const nextLesson = () => { const ls = lessons().filter(l => !CO().done[l.id] && !missing(l).length); return ls.find(l => l.li >= CO().level) || ls[0]; };
+const lessonData = async id => { const [tp, code] = id.split('@'); const f = await loadTopic(tp); return f.levels[code]; };
 
 async function courseHome() {
   closeModal();
   L = F;
   const co = CO(), goal = C.ob.goal, secs = C.log[dkey(cnow())] || 0, mins = Math.floor(secs / 60), pct = Math.min(1, secs / (goal * 60));
-  const due = dueKeys().length, nWords = Object.keys(co.srs).length, nt = nextTopic();
+  const due = dueKeys().length, nWords = Object.keys(co.srs).length, nl = nextLesson(), cur = co.level || 0, ls = lessons();
   const title = !nWords && !Object.keys(co.done).length ? c('h_first') : due ? c('h_due', due) : secs >= goal * 60 ? c('h_goal') : c('h_ok');
   const R = 50, CIRC = 2 * Math.PI * R;
   const letters = { es: 'DLMXJVS', en: 'SMTWTFS', da: 'SMTOTFL' }[L] || 'SMTWTFS';
   const week = [...Array(7)].map((_, i) => { const ts = cnow() - (6 - i) * DAY; return `<span class="${(C.log[dkey(ts)] || 0) > 0 ? 'on' : ''}${i === 6 ? ' tdy' : ''}"><i></i>${letters[new Date(ts).getDay()]}</span>`; }).join('');
   const previews = {};
   await Promise.all(pathIds().concat(CI.topics.map(m => m.id)).filter((v, i, a) => a.indexOf(v) === i).map(async id => { try { const d = await loadTopic(id); previews[id] = d; } catch { } }));
-  const row = id => {
-    const done = co.done[id], miss = missing(id), st = done ? 'done' : miss.length ? 'lock' : 'open';
-    const d = previews[id], sample = d ? d.words.slice(0, 3).map(w => w[TO]).join(', ') : '';
+  const row = l => {
+    const done = co.done[l.id], miss = missing(l), st = done ? 'done' : miss.length ? 'lock' : 'open';
+    const d = previews[l.topic]?.levels?.[l.code], sample = d ? d.words.slice(0, 3).map(w => w[TO]).join(', ') : '';
     const info = st === 'lock' ? c('first_req', ttl(miss[0])) : st === 'done' ? c('done') + ' · ' + sample : sample;
-    return `<li class="c-st is-${st}${id === nt ? ' nx' : ''}"><button data-c="lesson" data-v="${id}" ${st === 'lock' ? 'disabled' : ''}><i class="c-dot" aria-hidden="true">${st === 'done' ? '✓' : st === 'lock' ? '·' : ''}</i><span><strong>${esc(ttl(id))}</strong><small>${esc(info)}</small></span></button></li>`;
+    return `<li class="c-st is-${st}${nl && l.id === nl.id ? ' nx' : ''}"><button data-c="lesson" data-v="${l.id}" ${st === 'lock' ? 'disabled' : ''}><i class="c-dot" aria-hidden="true">${st === 'done' ? '✓' : st === 'lock' ? '·' : ''}</i><span><strong>${esc(ttl(l.topic))}</strong><small>${esc(info)}</small></span></button></li>`;
   };
+  const section = li => {
+    const items = ls.filter(l => l.li === li);
+    const note = li >= 4 ? (items.length ? '' : `<p class="c-note">${esc(c('soon_c'))}</p>`) : items.length < pathIds().length ? `<p class="c-note">${esc(c('soon'))}</p>` : '';
+    return `<h2 class="c-h2">${esc(lvName(li))}${li === cur ? ` <span class="chip">${esc(c('s_level'))}</span>` : ''}</h2>${items.length ? `<ol class="c-path">${items.map(row).join('')}</ol>` : ''}${note}`;
+  };
+  const below = CODES.map((_, i) => i).filter(i => i < cur && ls.some(l => l.li === i));
   const more = CI.topics.filter(m => m.group !== 'core' && !co.chosen.includes(m.id));
   const counts = [1, 2, 3, 4, 5, 6].map(l => Object.values(co.srs).filter(r => r.lvl === l).length), mx = Math.max(1, ...counts);
   paint(`<div class="c-top"><span class="chip">${esc(PAIR.label)}</span><span class="c-streak">${esc(c('streak', streak()))}</span><button class="chip" data-c="settings">${esc(c('settings'))}</button></div>
-    <h1>${esc(title)}</h1><p class="sub">${esc(c('plan_goal', goal))}. ${esc(c('why')[C.ob.why] || '')}</p>
+    <h1>${esc(title)}</h1><p class="sub">${esc(c('your_lvl', lvName(cur)))}. ${esc(c('plan_goal', goal))}.</p>
     <div class="c-today">
       <svg class="c-ring" viewBox="0 0 120 120" role="img" aria-label="${mins} ${esc(c('of_min', goal))}"><circle cx="60" cy="60" r="${R}" fill="none" stroke="var(--line)" stroke-width="12"/><circle cx="60" cy="60" r="${R}" fill="none" stroke="var(--acc)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(CIRC * pct).toFixed(1)} ${CIRC.toFixed(1)}" stroke-opacity="${pct ? 1 : 0}" transform="rotate(-90 60 60)"/><text x="60" y="64" text-anchor="middle" font-size="32" font-weight="700" fill="currentColor">${mins}</text><text x="60" y="84" text-anchor="middle" font-size="13" fill="var(--mut)">${esc(c('of_min', goal))}</text></svg>
       <div><div class="c-week">${week}</div><small>${esc(c('week'))}</small></div>
     </div>
     <div class="list c-acts">
       ${due ? `<button class="primary" data-c="review">${esc(c('review', due))}</button>` : ''}
-      ${nt ? `<button class="${due ? 'card' : 'primary'}" data-c="lesson" data-v="${nt}">${due ? `<strong>${esc(c('go'))}: ${esc(ttl(nt))}</strong>` : esc(c('go') + ': ' + ttl(nt))}</button>` : ''}
+      ${nl ? `<button class="${due ? 'card' : 'primary'}" data-c="lesson" data-v="${nl.id}">${due ? `<strong>${esc(c('go'))}: ${esc(ttl(nl.topic))} · ${nl.code}</strong>` : esc(c('go') + ': ' + ttl(nl.topic) + ' · ' + nl.code)}</button>` : ''}
     </div>
     ${hasVoice() ? '' : `<p class="c-note">${esc(c('no_voice'))}</p>`}
-    <h2 class="c-h2">${esc(c('g_core'))}</h2><ol class="c-path">${CI.topics.filter(m => m.group === 'core').map(m => row(m.id)).join('')}</ol>
-    ${co.chosen.length ? `<h2 class="c-h2">${esc(c('g_mine'))}</h2><ol class="c-path">${co.chosen.map(row).join('')}</ol>` : ''}
-    ${more.length ? `<details class="c-more"><summary>${esc(c('g_more'))} (${more.length})</summary><div class="list">${more.map(m => `<div class="c-addrow"><span><strong>${esc(m.title[L])}</strong><small>${esc(previews[m.id] ? previews[m.id].words.slice(0, 3).map(w => w[TO]).join(', ') : '')}</small></span><button data-c="addtopic" data-v="${m.id}">+ ${esc(c('add'))}</button></div>`).join('')}</div></details>` : ''}
+    ${below.length ? `<details class="c-more"><summary>${esc(c('earlier'))} (${below.map(i => CODES[i]).join(', ')})</summary>${below.map(section).join('')}</details>` : ''}
+    ${CODES.map((_, i) => i).filter(i => i >= cur).map(section).join('')}
+    ${more.length ? `<details class="c-more"><summary>${esc(c('g_more'))} (${more.length})</summary><div class="list">${more.map(m => `<div class="c-addrow"><span><strong>${esc(m.title[L])}</strong><small>${esc((m.levels || []).join(', '))}${previews[m.id] ? ' · ' + Object.values(previews[m.id].levels)[0].words.slice(0, 3).map(w => w[TO]).join(', ') : ''}</small></span><button data-c="addtopic" data-v="${m.id}">+ ${esc(c('add'))}</button></div>`).join('')}</div></details>` : ''}
     <h2 class="c-h2">${esc(c('srs_t'))}</h2><p class="sub">${esc(c('srs_s'))}</p>
     <div class="c-levels">${counts.map((n, i) => `<div class="c-lv"><span>${esc(c('lv')[i + 1])}<small>${esc(c('back_in', INT[i + 1]))}</small></span><div class="bar"><i data-pct="${n / mx * 100}"></i></div><b>${n}</b></div>`).join('')}</div>
     <p class="c-simrow"><button data-c="sim">${esc(c('sim'))}</button><small>${esc(c('sim_s'))}${C.offset ? ' ' + esc(c('ahead', C.offset)) : ''}</small></p>
@@ -306,7 +330,7 @@ function buildLesson(id, d) {
   return steps;
 }
 async function startLesson(id) {
-  const d = await loadTopic(id);
+  const d = await lessonData(id);
   sess = { mode: 'lesson', id, start: Date.now(), count: 0, graded: 0, firstOk: 0, words: d.words.map(x => ({ word: x, key: id + '|' + x.id })) };
   Q = buildLesson(id, d); nextStep();
 }
@@ -314,8 +338,8 @@ async function startReview() {
   const keys = dueKeys().slice(0, 12); if (!keys.length) return;
   const items = [];
   for (const k of keys) {
-    const [tid, wid] = k.split('|');
-    try { const d = await loadTopic(tid); const word = d.words.find(x => x.id === wid); if (word) items.push({ word, pool: d.words, key: k }); } catch { }
+    const [lid, wid] = k.split('|');
+    try { const d = await lessonData(lid); const word = d.words.find(x => x.id === wid); if (word) items.push({ word, pool: d.words, key: k }); } catch { }
   }
   if (!items.length) return;
   sess = { mode: 'review', start: Date.now(), count: 0, graded: 0, firstOk: 0, words: items };
@@ -327,10 +351,14 @@ async function startReview() {
   nextStep();
 }
 async function startTest() {
+  // Three questions per CEFR level, from A1 upwards; two mistakes in a level end the test.
   const steps = [];
-  for (const m of CI.topics.filter(x => x.group === 'core')) {
-    const d = await loadTopic(m.id);
-    some(d.words, 2).forEach(word => steps.push({ t: 'choice', word, pool: d.words, key: m.id + '|' + word.id, topic: m.id }));
+  for (let li = 0; li < CODES.length; li++) {
+    const tps = some(CI.topics.filter(m => (m.levels || []).includes(CODES[li])), 3);
+    for (const m of tps) {
+      const d = (await loadTopic(m.id)).levels[CODES[li]], word = pickR(d.words);
+      steps.push({ t: 'choice', word, pool: d.words, key: m.id + '@' + CODES[li] + '|' + word.id, lvl: li });
+    }
   }
   sess = { mode: 'test', start: Date.now(), count: 0, graded: 0, firstOk: 0, res: {}, words: [] };
   Q = steps; nextStep();
@@ -396,7 +424,7 @@ function grade(ok, sol, note) {
   answered = true; lastOk = ok; const s = cur;
   if (s.t !== 'match' && s.t !== 'dialog' && !s.retry) { sess.graded++; if (ok) sess.firstOk++; }
   if (sess.mode === 'review' && !s.retry) srsUpdate(s.key, ok);
-  if (sess.mode === 'test') { const r = sess.res[s.topic] ||= { ok: 0, n: 0 }; r.n++; if (ok) r.ok++; }
+  if (sess.mode === 'test') { const r = sess.res[s.lvl] ||= { ok: 0, n: 0 }; r.n++; if (ok) r.ok++; if (r.n - r.ok >= 2) Q = []; }
   else if (!ok) Q.push({ ...s, retry: true });
   root.querySelectorAll('.c-body button:not([data-c="say"]),.c-body input').forEach(b => { b.disabled = true; });
   const tail = sess.mode === 'review' ? c('bad_r') : sess.mode === 'test' ? c('bad_t') : c('bad_l');
@@ -475,25 +503,33 @@ function finish() {
   const secs = Math.min(1800, Math.round((Date.now() - sess.start) / 1000)); addTime(secs);
   const co = CO(), acc = sess.graded ? Math.round(sess.firstOk / sess.graded * 100) : 100;
   if (sess.mode === 'test') {
-    const passed = [];
-    for (const [tid, r] of Object.entries(sess.res)) if (r.ok === r.n) passed.push(tid);
+    const res = sess.res, tested = Object.keys(res).map(Number).sort((a, b) => a - b);
+    const failed = tested.find(li => res[li].n - res[li].ok >= 2);
+    const placed = Math.min(5, failed ?? (tested.length ? tested[tested.length - 1] + 1 : 0));
     sess = null;
     return (async () => {
-      for (const tid of passed) {
-        co.done[tid] = true;
-        const d = await loadTopic(tid);
-        d.words.forEach(x => { const k = tid + '|' + x.id; if (!co.srs[k]) co.srs[k] = { lvl: 2, due: cnow() + INT[2] * DAY }; });
+      co.level = placed;
+      for (const l of lessons().filter(x => x.li < placed)) {
+        co.done[l.id] = true;
+        const d = await lessonData(l.id);
+        d.words.forEach(x => { const k = l.id + '|' + x.id; if (!co.srs[k]) co.srs[k] = { lvl: 3, due: cnow() + INT[3] * DAY }; });
       }
       csave();
-      paint(`<h1>${esc(c('test_res'))}</h1><p class="sub">${esc(c('test_res_s'))}</p>
-        <ol class="c-path">${CI.topics.filter(m => m.group === 'core').map(m => { const ok = passed.includes(m.id) || co.done[m.id]; return `<li class="c-st ${ok ? 'is-done' : 'is-open'}"><button disabled><i class="c-dot">${ok ? '✓' : ''}</i><span><strong>${esc(ttl(m.id))}</strong><small>${esc(ok ? c('passed') : c('todo'))}</small></span></button></li>`; }).join('')}</ol>
+      paint(`<h1>${esc(c('your_lvl', lvName(placed)))}</h1><p class="sub">${esc(c('L')[placed][1])}</p><p class="sub">${esc(c('test_res_s'))}</p>
+        <h2 class="c-h2">${esc(c('tested'))}</h2>
+        <ol class="c-path">${tested.map(li => { const ok = res[li].n - res[li].ok < 2; return `<li class="c-st ${ok ? 'is-done' : 'is-open'}"><button disabled><i class="c-dot">${ok ? '✓' : ''}</i><span><strong>${esc(lvName(li))}</strong><small>${res[li].ok} / ${res[li].n} · ${esc(ok ? c('passed') : c('todo'))}</small></span></button></li>`; }).join('')}</ol>
         <p><button class="primary" data-c="home">${esc(c('to_course'))}</button></p>`);
     })();
   }
-  if (sess.mode === 'lesson') { co.done[sess.id] = true; sess.words.forEach(it => { if (!co.srs[it.key]) co.srs[it.key] = { lvl: 1, due: cnow() + DAY }; }); }
+  let up = '';
+  if (sess.mode === 'lesson') {
+    co.done[sess.id] = true; sess.words.forEach(it => { if (!co.srs[it.key]) co.srs[it.key] = { lvl: 1, due: cnow() + DAY }; });
+    const here = lessons().filter(l => l.li === (co.level || 0));
+    if (here.length && here.every(l => co.done[l.id]) && (co.level || 0) < 5) { up = c('lvl_done', CODES[co.level || 0]); co.level = (co.level || 0) + 1; }
+  }
   csave();
   const Lm = sess.mode === 'lesson';
-  paint(`<h1>${esc(Lm ? c('sum_l') : c('sum_r'))}</h1><p class="sub">${esc(Lm ? c('sum_l_s') : c('sum_r_s'))}</p>
+  paint(`<h1>${esc(up || (Lm ? c('sum_l') : c('sum_r')))}</h1>${up ? `<p class="sub">${esc(c('your_lvl', lvName(co.level)))}</p>` : ''}<p class="sub">${esc(Lm ? c('sum_l_s') : c('sum_r_s'))}</p>
     <div class="c-stats"><div><b>${acc}%</b>${esc(c('acc'))}</div><div><b>${secs < 60 ? secs + ' s' : Math.round(secs / 60) + ' min'}</b>${esc(c('time'))}</div><div><b>${sess.words.length}</b>${esc(Lm ? c('new_n') : c('rev_n'))}</div></div>
     <ul class="c-words">${sess.words.map(it => wordRow(it.word, it.key)).join('')}</ul>
     <p><button class="primary" data-c="home">${esc(c('to_course'))}</button></p>`);
@@ -512,6 +548,7 @@ function openSettings(confirmReset) {
   const co = CO(), opts = CI.topics.filter(m => m.group !== 'core');
   modal(`<h2>${esc(c('settings'))}</h2>
     <p class="c-lab">${esc(c('s_goal'))}</p><div class="c-row">${GOALS.map(g => `<button class="${C.ob.goal === g ? 'sel' : ''}" data-c="setgoal" data-v="${g}">${g} min</button>`).join('')}</div>
+    <p class="c-lab">${esc(c('s_level'))}</p><div class="c-row">${CODES.map((x, i) => `<button class="${(co.level || 0) === i ? 'sel' : ''}" data-c="setlevel" data-v="${i}">${x}</button>`).join('')}</div>
     <p class="c-lab">${esc(c('s_pair'))}</p><div class="c-row">${INDEX.pairs.map(p => `<button class="${p.id === C.pair ? 'sel' : ''}" data-c="setpair" data-v="${esc(p.id)}">${esc(p.label)}</button>`).join('')}</div>
     <p class="c-lab">${esc(c('s_topics'))}</p><div class="c-grid">${opts.map(m => `<button class="c-tog${co.chosen.includes(m.id) ? ' sel' : ''}" data-c="settog" data-v="${m.id}" aria-pressed="${co.chosen.includes(m.id)}">${esc(m.title[L])}</button>`).join('')}</div>
     ${C.offset ? `<p class="c-note">${esc(c('ahead', C.offset))} <button class="back" data-c="realclock">${esc(c('real'))}</button></p>` : ''}
@@ -535,9 +572,9 @@ document.addEventListener('click', e => {
     case 'obtog': { const ch = ob.d.chosen, i = ch.indexOf(v); if (i < 0) ch.push(v); else ch.splice(i, 1); const sy = window.scrollY; onboarding(); window.scrollTo(0, sy); return; }
     case 'obnext': ob.step = 5; return onboarding();
     case 'obdone': {
-      C.ob = { why: ob.d.why, level: ob.d.level, goal: ob.d.goal };
-      CO().chosen = ob.d.chosen.slice(); csave();
-      const th = b.dataset.then; return th === 'test' ? startTest() : th === 'lesson' ? startLesson(nextTopic() || 'saludos') : courseHome();
+      C.ob = { why: ob.d.why, goal: ob.d.goal };
+      CO().chosen = ob.d.chosen.slice(); CO().level = Math.max(0, ob.d.level); csave();
+      const th = b.dataset.then, nx = nextLesson(); return th === 'test' ? startTest() : th === 'lesson' && nx ? startLesson(nx.id) : courseHome();
     }
     case 'lesson': return startLesson(v);
     case 'review': return startReview();
@@ -560,6 +597,7 @@ document.addEventListener('click', e => {
     case 'closeonly': return closeModal();
     case 'settings': return openSettings();
     case 'setgoal': C.ob.goal = +v; csave(); return openSettings();
+    case 'setlevel': CO().level = +v; csave(); return openSettings();
     case 'setpair': setPair(v); if (!CO().chosen.length) CO().chosen = (CI.presets[C.ob.why] || []).slice(); csave(); return courseHome().then(() => openSettings());
     case 'settog': { const ch = CO().chosen, i = ch.indexOf(v); if (i < 0) ch.push(v); else ch.splice(i, 1); csave(); return openSettings(); }
     case 'realclock': C.offset = 0; csave(); return courseHome();

@@ -1,104 +1,108 @@
 {
- "words": [
-  {
-   "id": "monday",
-   "es": "lunes",
-   "da": "mandag",
-   "en": "Monday"
-  },
-  {
-   "id": "tuesday",
-   "es": "martes",
-   "da": "tirsdag",
-   "en": "Tuesday"
-  },
-  {
-   "id": "wednesday",
-   "es": "miércoles",
-   "da": "onsdag",
-   "en": "Wednesday"
-  },
-  {
-   "id": "thursday",
-   "es": "jueves",
-   "da": "torsdag",
-   "en": "Thursday"
-  },
-  {
-   "id": "friday",
-   "es": "viernes",
-   "da": "fredag",
-   "en": "Friday"
-  },
-  {
-   "id": "saturday",
-   "es": "sábado",
-   "da": "lørdag",
-   "en": "Saturday"
-  },
-  {
-   "id": "sunday",
-   "es": "domingo",
-   "da": "søndag",
-   "en": "Sunday"
-  },
-  {
-   "id": "today",
-   "es": "hoy",
-   "da": "i dag",
-   "en": "today"
-  },
-  {
-   "id": "tomorrow",
-   "es": "mañana",
-   "da": "i morgen",
-   "en": "tomorrow"
-  },
-  {
-   "id": "yesterday",
-   "es": "ayer",
-   "da": "i går",
-   "en": "yesterday"
+ "levels": {
+  "A1": {
+   "words": [
+    {
+     "id": "monday",
+     "es": "lunes",
+     "da": "mandag",
+     "en": "Monday"
+    },
+    {
+     "id": "tuesday",
+     "es": "martes",
+     "da": "tirsdag",
+     "en": "Tuesday"
+    },
+    {
+     "id": "wednesday",
+     "es": "miércoles",
+     "da": "onsdag",
+     "en": "Wednesday"
+    },
+    {
+     "id": "thursday",
+     "es": "jueves",
+     "da": "torsdag",
+     "en": "Thursday"
+    },
+    {
+     "id": "friday",
+     "es": "viernes",
+     "da": "fredag",
+     "en": "Friday"
+    },
+    {
+     "id": "saturday",
+     "es": "sábado",
+     "da": "lørdag",
+     "en": "Saturday"
+    },
+    {
+     "id": "sunday",
+     "es": "domingo",
+     "da": "søndag",
+     "en": "Sunday"
+    },
+    {
+     "id": "today",
+     "es": "hoy",
+     "da": "i dag",
+     "en": "today"
+    },
+    {
+     "id": "tomorrow",
+     "es": "mañana",
+     "da": "i morgen",
+     "en": "tomorrow"
+    },
+    {
+     "id": "yesterday",
+     "es": "ayer",
+     "da": "i går",
+     "en": "yesterday"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Hoy es lunes.",
+     "da": "I dag er det mandag.",
+     "en": "Today is Monday."
+    },
+    {
+     "es": "Nos vemos el viernes.",
+     "da": "Vi ses på fredag.",
+     "en": "See you on Friday."
+    },
+    {
+     "es": "Mi cumpleaños es en mayo.",
+     "da": "Min fødselsdag er i maj.",
+     "en": "My birthday is in May."
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "Los días y los meses van en minúscula, igual que en español: mandag, maj.",
+      "en": "Danish writes days and months in lower case: mandag, maj."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "Ugedage og måneder skrives med lille begyndelsesbogstav på spansk: lunes, mayo.",
+      "en": "Spanish writes days and months in lower case: lunes, mayo."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En inglés los días y los meses van con mayúscula: Monday, May.",
+      "da": "På engelsk skrives dage og måneder med stort: Monday, May."
+     }
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Hoy es lunes.",
-   "da": "I dag er det mandag.",
-   "en": "Today is Monday."
-  },
-  {
-   "es": "Nos vemos el viernes.",
-   "da": "Vi ses på fredag.",
-   "en": "See you on Friday."
-  },
-  {
-   "es": "Mi cumpleaños es en mayo.",
-   "da": "Min fødselsdag er i maj.",
-   "en": "My birthday is in May."
-  }
- ],
- "tips": [
-  {
-   "to": "da",
-   "text": {
-    "es": "Los días y los meses van en minúscula, igual que en español: mandag, maj.",
-    "en": "Danish writes days and months in lower case: mandag, maj."
-   }
-  },
-  {
-   "to": "es",
-   "text": {
-    "da": "Ugedage og måneder skrives med lille begyndelsesbogstav på spansk: lunes, mayo.",
-    "en": "Spanish writes days and months in lower case: lunes, mayo."
-   }
-  },
-  {
-   "to": "en",
-   "text": {
-    "es": "En inglés los días y los meses van con mayúscula: Monday, May.",
-    "da": "På engelsk skrives dage og måneder med stort: Monday, May."
-   }
-  }
- ]
+ }
 }

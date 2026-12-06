@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-mother",
-   "es": "la madre",
-   "da": "moren",
-   "en": "the mother"
-  },
-  {
-   "id": "the-father",
-   "es": "el padre",
-   "da": "faren",
-   "en": "the father"
-  },
-  {
-   "id": "the-brother",
-   "es": "el hermano",
-   "da": "broren",
-   "en": "the brother"
-  },
-  {
-   "id": "the-sister",
-   "es": "la hermana",
-   "da": "søsteren",
-   "en": "the sister"
-  },
-  {
-   "id": "the-son",
-   "es": "el hijo",
-   "da": "sønnen",
-   "en": "the son"
-  },
-  {
-   "id": "the-daughter",
-   "es": "la hija",
-   "da": "datteren",
-   "en": "the daughter"
-  },
-  {
-   "id": "the-partner",
-   "es": "la pareja",
-   "da": "kæresten",
-   "en": "the partner"
-  },
-  {
-   "id": "a-friend",
-   "es": "un amigo",
-   "da": "en ven",
-   "en": "a friend"
-  },
-  {
-   "id": "the-grandparents",
-   "es": "los abuelos",
-   "da": "bedsteforældrene",
-   "en": "the grandparents"
-  },
-  {
-   "id": "tall",
-   "es": "alto",
-   "da": "høj",
-   "en": "tall"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "the-mother",
+     "es": "la madre",
+     "da": "moren",
+     "en": "the mother"
+    },
+    {
+     "id": "the-father",
+     "es": "el padre",
+     "da": "faren",
+     "en": "the father"
+    },
+    {
+     "id": "the-brother",
+     "es": "el hermano",
+     "da": "broren",
+     "en": "the brother"
+    },
+    {
+     "id": "the-sister",
+     "es": "la hermana",
+     "da": "søsteren",
+     "en": "the sister"
+    },
+    {
+     "id": "the-son",
+     "es": "el hijo",
+     "da": "sønnen",
+     "en": "the son"
+    },
+    {
+     "id": "the-daughter",
+     "es": "la hija",
+     "da": "datteren",
+     "en": "the daughter"
+    },
+    {
+     "id": "the-partner",
+     "es": "la pareja",
+     "da": "kæresten",
+     "en": "the partner"
+    },
+    {
+     "id": "a-friend",
+     "es": "un amigo",
+     "da": "en ven",
+     "en": "a friend"
+    },
+    {
+     "id": "the-grandparents",
+     "es": "los abuelos",
+     "da": "bedsteforældrene",
+     "en": "the grandparents"
+    },
+    {
+     "id": "tall",
+     "es": "alto",
+     "da": "høj",
+     "en": "tall"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Tengo dos hermanos.",
+     "da": "Jeg har to søskende.",
+     "en": "I have two siblings."
+    },
+    {
+     "es": "Mi madre vive en España.",
+     "da": "Min mor bor i Spanien.",
+     "en": "My mother lives in Spain."
+    },
+    {
+     "es": "Es mi mejor amigo.",
+     "da": "Han er min bedste ven.",
+     "en": "He is my best friend."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Tengo dos hermanos.",
-   "da": "Jeg har to søskende.",
-   "en": "I have two siblings."
-  },
-  {
-   "es": "Mi madre vive en España.",
-   "da": "Min mor bor i Spanien.",
-   "en": "My mother lives in Spain."
-  },
-  {
-   "es": "Es mi mejor amigo.",
-   "da": "Han er min bedste ven.",
-   "en": "He is my best friend."
-  }
- ]
+ }
 }

@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-job",
-   "es": "el trabajo",
-   "da": "arbejdet",
-   "en": "the job"
-  },
-  {
-   "id": "a-meeting",
-   "es": "una reunión",
-   "da": "et møde",
-   "en": "a meeting"
-  },
-  {
-   "id": "a-colleague",
-   "es": "un compañero de trabajo",
-   "da": "en kollega",
-   "en": "a colleague"
-  },
-  {
-   "id": "the-boss",
-   "es": "el jefe",
-   "da": "chefen",
-   "en": "the boss"
-  },
-  {
-   "id": "the-holidays",
-   "es": "las vacaciones",
-   "da": "ferien",
-   "en": "the holidays"
-  },
-  {
-   "id": "the-salary",
-   "es": "el sueldo",
-   "da": "lønnen",
-   "en": "the salary"
-  },
-  {
-   "id": "the-office",
-   "es": "la oficina",
-   "da": "kontoret",
-   "en": "the office"
-  },
-  {
-   "id": "an-email",
-   "es": "un correo electrónico",
-   "da": "en e-mail",
-   "en": "an email"
-  },
-  {
-   "id": "the-break",
-   "es": "la pausa",
-   "da": "pausen",
-   "en": "the break"
-  },
-  {
-   "id": "the-contract",
-   "es": "el contrato",
-   "da": "kontrakten",
-   "en": "the contract"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "the-job",
+     "es": "el trabajo",
+     "da": "arbejdet",
+     "en": "the job"
+    },
+    {
+     "id": "a-meeting",
+     "es": "una reunión",
+     "da": "et møde",
+     "en": "a meeting"
+    },
+    {
+     "id": "a-colleague",
+     "es": "un compañero de trabajo",
+     "da": "en kollega",
+     "en": "a colleague"
+    },
+    {
+     "id": "the-boss",
+     "es": "el jefe",
+     "da": "chefen",
+     "en": "the boss"
+    },
+    {
+     "id": "the-holidays",
+     "es": "las vacaciones",
+     "da": "ferien",
+     "en": "the holidays"
+    },
+    {
+     "id": "the-salary",
+     "es": "el sueldo",
+     "da": "lønnen",
+     "en": "the salary"
+    },
+    {
+     "id": "the-office",
+     "es": "la oficina",
+     "da": "kontoret",
+     "en": "the office"
+    },
+    {
+     "id": "an-email",
+     "es": "un correo electrónico",
+     "da": "en e-mail",
+     "en": "an email"
+    },
+    {
+     "id": "the-break",
+     "es": "la pausa",
+     "da": "pausen",
+     "en": "the break"
+    },
+    {
+     "id": "the-contract",
+     "es": "el contrato",
+     "da": "kontrakten",
+     "en": "the contract"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Tengo una reunión a las diez.",
+     "da": "Jeg har et møde klokken ti.",
+     "en": "I have a meeting at ten."
+    },
+    {
+     "es": "Mi compañero está de vacaciones.",
+     "da": "Min kollega er på ferie.",
+     "en": "My colleague is on holiday."
+    },
+    {
+     "es": "Te mando un correo.",
+     "da": "Jeg sender dig en e-mail.",
+     "en": "I'll send you an email."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Tengo una reunión a las diez.",
-   "da": "Jeg har et møde klokken ti.",
-   "en": "I have a meeting at ten."
-  },
-  {
-   "es": "Mi compañero está de vacaciones.",
-   "da": "Min kollega er på ferie.",
-   "en": "My colleague is on holiday."
-  },
-  {
-   "es": "Te mando un correo.",
-   "da": "Jeg sender dig en e-mail.",
-   "en": "I'll send you an email."
-  }
- ]
+ }
 }

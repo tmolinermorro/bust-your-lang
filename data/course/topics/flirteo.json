@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "are-you-free-tonight",
-   "es": "¿Estás libre esta noche?",
-   "da": "Er du ledig i aften?",
-   "en": "Are you free tonight?"
-  },
-  {
-   "id": "can-i-buy-you-a-coffee",
-   "es": "¿Te invito a un café?",
-   "da": "Må jeg give en kop kaffe?",
-   "en": "Can I buy you a coffee?"
-  },
-  {
-   "id": "you-have-a-lovely-smile",
-   "es": "tienes una sonrisa bonita",
-   "da": "du har et dejligt smil",
-   "en": "you have a lovely smile"
-  },
-  {
-   "id": "good-looking",
-   "es": "guapo",
-   "da": "flot",
-   "en": "good-looking"
-  },
-  {
-   "id": "a-date",
-   "es": "una cita",
-   "da": "en date",
-   "en": "a date"
-  },
-  {
-   "id": "can-i-have-your-number",
-   "es": "¿Me das tu número?",
-   "da": "Må jeg få dit nummer?",
-   "en": "Can I have your number?"
-  },
-  {
-   "id": "you-make-me-laugh",
-   "es": "me haces reír",
-   "da": "du får mig til at grine",
-   "en": "you make me laugh"
-  },
-  {
-   "id": "shall-we-dance",
-   "es": "¿Bailamos?",
-   "da": "Skal vi danse?",
-   "en": "Shall we dance?"
-  },
-  {
-   "id": "i-like-you",
-   "es": "me gustas",
-   "da": "jeg kan godt lide dig",
-   "en": "I like you"
-  },
-  {
-   "id": "do-you-come-here-often",
-   "es": "¿Vienes mucho por aquí?",
-   "da": "Kommer du her tit?",
-   "en": "Do you come here often?"
+ "levels": {
+  "B1": {
+   "words": [
+    {
+     "id": "are-you-free-tonight",
+     "es": "¿Estás libre esta noche?",
+     "da": "Er du ledig i aften?",
+     "en": "Are you free tonight?"
+    },
+    {
+     "id": "can-i-buy-you-a-coffee",
+     "es": "¿Te invito a un café?",
+     "da": "Må jeg give en kop kaffe?",
+     "en": "Can I buy you a coffee?"
+    },
+    {
+     "id": "you-have-a-lovely-smile",
+     "es": "tienes una sonrisa bonita",
+     "da": "du har et dejligt smil",
+     "en": "you have a lovely smile"
+    },
+    {
+     "id": "good-looking",
+     "es": "guapo",
+     "da": "flot",
+     "en": "good-looking"
+    },
+    {
+     "id": "a-date",
+     "es": "una cita",
+     "da": "en date",
+     "en": "a date"
+    },
+    {
+     "id": "can-i-have-your-number",
+     "es": "¿Me das tu número?",
+     "da": "Må jeg få dit nummer?",
+     "en": "Can I have your number?"
+    },
+    {
+     "id": "you-make-me-laugh",
+     "es": "me haces reír",
+     "da": "du får mig til at grine",
+     "en": "you make me laugh"
+    },
+    {
+     "id": "shall-we-dance",
+     "es": "¿Bailamos?",
+     "da": "Skal vi danse?",
+     "en": "Shall we dance?"
+    },
+    {
+     "id": "i-like-you",
+     "es": "me gustas",
+     "da": "jeg kan godt lide dig",
+     "en": "I like you"
+    },
+    {
+     "id": "do-you-come-here-often",
+     "es": "¿Vienes mucho por aquí?",
+     "da": "Kommer du her tit?",
+     "en": "Do you come here often?"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "¿Tienes un mapa? Me he perdido en tus ojos.",
+     "da": "Har du et kort? Jeg er faret vild i dine øjne.",
+     "en": "Do you have a map? I got lost in your eyes."
+    },
+    {
+     "es": "¿Te invito a un café o prefieres un bollo?",
+     "da": "Må jeg give en kop kaffe, eller vil du hellere have et wienerbrød?",
+     "en": "Can I buy you a coffee, or would you rather have a pastry?"
+    },
+    {
+     "es": "Me haces reír de verdad.",
+     "da": "Du får mig virkelig til at grine.",
+     "en": "You really make me laugh."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "¿Tienes un mapa? Me he perdido en tus ojos.",
-   "da": "Har du et kort? Jeg er faret vild i dine øjne.",
-   "en": "Do you have a map? I got lost in your eyes."
-  },
-  {
-   "es": "¿Te invito a un café o prefieres un bollo?",
-   "da": "Må jeg give en kop kaffe, eller vil du hellere have et wienerbrød?",
-   "en": "Can I buy you a coffee, or would you rather have a pastry?"
-  },
-  {
-   "es": "Me haces reír de verdad.",
-   "da": "Du får mig virkelig til at grine.",
-   "en": "You really make me laugh."
-  }
- ]
+ }
 }

@@ -1,104 +1,108 @@
 {
- "words": [
-  {
-   "id": "hello",
-   "es": "hola",
-   "da": "hej",
-   "en": "hello"
-  },
-  {
-   "id": "goodbye",
-   "es": "adiós",
-   "da": "farvel",
-   "en": "goodbye"
-  },
-  {
-   "id": "good-morning",
-   "es": "buenos días",
-   "da": "godmorgen",
-   "en": "good morning"
-  },
-  {
-   "id": "thank-you",
-   "es": "gracias",
-   "da": "tak",
-   "en": "thank you"
-  },
-  {
-   "id": "you-re-welcome",
-   "es": "de nada",
-   "da": "selv tak",
-   "en": "you're welcome"
-  },
-  {
-   "id": "what-s-your-name",
-   "es": "¿Cómo te llamas?",
-   "da": "Hvad hedder du?",
-   "en": "What's your name?"
-  },
-  {
-   "id": "my-name-is",
-   "es": "me llamo …",
-   "da": "jeg hedder …",
-   "en": "my name is …"
-  },
-  {
-   "id": "where-are-you-from",
-   "es": "¿De dónde eres?",
-   "da": "Hvor kommer du fra?",
-   "en": "Where are you from?"
-  },
-  {
-   "id": "i-m-from-spain",
-   "es": "soy de España",
-   "da": "jeg er fra Spanien",
-   "en": "I'm from Spain"
-  },
-  {
-   "id": "nice-to-meet-you",
-   "es": "encantado de conocerte",
-   "da": "hyggeligt at møde dig",
-   "en": "nice to meet you"
+ "levels": {
+  "A1": {
+   "words": [
+    {
+     "id": "hello",
+     "es": "hola",
+     "da": "hej",
+     "en": "hello"
+    },
+    {
+     "id": "goodbye",
+     "es": "adiós",
+     "da": "farvel",
+     "en": "goodbye"
+    },
+    {
+     "id": "good-morning",
+     "es": "buenos días",
+     "da": "godmorgen",
+     "en": "good morning"
+    },
+    {
+     "id": "thank-you",
+     "es": "gracias",
+     "da": "tak",
+     "en": "thank you"
+    },
+    {
+     "id": "you-re-welcome",
+     "es": "de nada",
+     "da": "selv tak",
+     "en": "you're welcome"
+    },
+    {
+     "id": "what-s-your-name",
+     "es": "¿Cómo te llamas?",
+     "da": "Hvad hedder du?",
+     "en": "What's your name?"
+    },
+    {
+     "id": "my-name-is",
+     "es": "me llamo …",
+     "da": "jeg hedder …",
+     "en": "my name is …"
+    },
+    {
+     "id": "where-are-you-from",
+     "es": "¿De dónde eres?",
+     "da": "Hvor kommer du fra?",
+     "en": "Where are you from?"
+    },
+    {
+     "id": "i-m-from-spain",
+     "es": "soy de España",
+     "da": "jeg er fra Spanien",
+     "en": "I'm from Spain"
+    },
+    {
+     "id": "nice-to-meet-you",
+     "es": "encantado de conocerte",
+     "da": "hyggeligt at møde dig",
+     "en": "nice to meet you"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Hola, me llamo Ana.",
+     "da": "Hej, jeg hedder Ana.",
+     "en": "Hi, my name is Ana."
+    },
+    {
+     "es": "Soy de España, ¿y tú?",
+     "da": "Jeg er fra Spanien, hvad med dig?",
+     "en": "I'm from Spain, and you?"
+    },
+    {
+     "es": "Buenos días, ¿cómo estás?",
+     "da": "Godmorgen, hvordan har du det?",
+     "en": "Good morning, how are you?"
+    }
+   ],
+   "tips": [
+    {
+     "to": "da",
+     "text": {
+      "es": "«Hej» vale para saludar y «hej hej» para despedirse. «Farvel» es más formal.",
+      "en": "\"Hej\" works for hello and \"hej hej\" for goodbye. \"Farvel\" is more formal."
+     }
+    },
+    {
+     "to": "es",
+     "text": {
+      "da": "På spansk siger man «tú» til venner og «usted» i formelle situationer.",
+      "en": "Spanish uses «tú» with friends and «usted» in formal situations."
+     }
+    },
+    {
+     "to": "en",
+     "text": {
+      "es": "En inglés «you» sirve tanto para «tú» como para «usted».",
+      "da": "På engelsk dækker «you» både «du» og «De»."
+     }
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Hola, me llamo Ana.",
-   "da": "Hej, jeg hedder Ana.",
-   "en": "Hi, my name is Ana."
-  },
-  {
-   "es": "Soy de España, ¿y tú?",
-   "da": "Jeg er fra Spanien, hvad med dig?",
-   "en": "I'm from Spain, and you?"
-  },
-  {
-   "es": "Buenos días, ¿cómo estás?",
-   "da": "Godmorgen, hvordan har du det?",
-   "en": "Good morning, how are you?"
-  }
- ],
- "tips": [
-  {
-   "to": "da",
-   "text": {
-    "es": "«Hej» vale para saludar y «hej hej» para despedirse. «Farvel» es más formal.",
-    "en": "\"Hej\" works for hello and \"hej hej\" for goodbye. \"Farvel\" is more formal."
-   }
-  },
-  {
-   "to": "es",
-   "text": {
-    "da": "På spansk siger man «tú» til venner og «usted» i formelle situationer.",
-    "en": "Spanish uses «tú» with friends and «usted» in formal situations."
-   }
-  },
-  {
-   "to": "en",
-   "text": {
-    "es": "En inglés «you» sirve tanto para «tú» como para «usted».",
-    "da": "På engelsk dækker «you» både «du» og «De»."
-   }
-  }
- ]
+ }
 }

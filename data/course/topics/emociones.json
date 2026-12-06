@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "happy",
-   "es": "feliz",
-   "da": "glad",
-   "en": "happy"
-  },
-  {
-   "id": "sad",
-   "es": "triste",
-   "da": "ked af det",
-   "en": "sad"
-  },
-  {
-   "id": "nervous",
-   "es": "nervioso",
-   "da": "nervøs",
-   "en": "nervous"
-  },
-  {
-   "id": "angry",
-   "es": "enfadado",
-   "da": "vred",
-   "en": "angry"
-  },
-  {
-   "id": "surprised",
-   "es": "sorprendido",
-   "da": "overrasket",
-   "en": "surprised"
-  },
-  {
-   "id": "i-like",
-   "es": "me gusta",
-   "da": "jeg kan lide",
-   "en": "I like"
-  },
-  {
-   "id": "i-don-t-like",
-   "es": "no me gusta",
-   "da": "jeg kan ikke lide",
-   "en": "I don't like"
-  },
-  {
-   "id": "i-think",
-   "es": "creo que",
-   "da": "jeg synes",
-   "en": "I think"
-  },
-  {
-   "id": "i-m-scared",
-   "es": "tengo miedo",
-   "da": "jeg er bange",
-   "en": "I'm scared"
-  },
-  {
-   "id": "i-m-fine",
-   "es": "estoy bien",
-   "da": "jeg har det godt",
-   "en": "I'm fine"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "happy",
+     "es": "feliz",
+     "da": "glad",
+     "en": "happy"
+    },
+    {
+     "id": "sad",
+     "es": "triste",
+     "da": "ked af det",
+     "en": "sad"
+    },
+    {
+     "id": "nervous",
+     "es": "nervioso",
+     "da": "nervøs",
+     "en": "nervous"
+    },
+    {
+     "id": "angry",
+     "es": "enfadado",
+     "da": "vred",
+     "en": "angry"
+    },
+    {
+     "id": "surprised",
+     "es": "sorprendido",
+     "da": "overrasket",
+     "en": "surprised"
+    },
+    {
+     "id": "i-like",
+     "es": "me gusta",
+     "da": "jeg kan lide",
+     "en": "I like"
+    },
+    {
+     "id": "i-don-t-like",
+     "es": "no me gusta",
+     "da": "jeg kan ikke lide",
+     "en": "I don't like"
+    },
+    {
+     "id": "i-think",
+     "es": "creo que",
+     "da": "jeg synes",
+     "en": "I think"
+    },
+    {
+     "id": "i-m-scared",
+     "es": "tengo miedo",
+     "da": "jeg er bange",
+     "en": "I'm scared"
+    },
+    {
+     "id": "i-m-fine",
+     "es": "estoy bien",
+     "da": "jeg har det godt",
+     "en": "I'm fine"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Hoy estoy muy feliz.",
+     "da": "Jeg er meget glad i dag.",
+     "en": "I'm very happy today."
+    },
+    {
+     "es": "Creo que es una buena idea.",
+     "da": "Jeg synes, det er en god idé.",
+     "en": "I think it's a good idea."
+    },
+    {
+     "es": "No me gusta el frío.",
+     "da": "Jeg kan ikke lide kulden.",
+     "en": "I don't like the cold."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Hoy estoy muy feliz.",
-   "da": "Jeg er meget glad i dag.",
-   "en": "I'm very happy today."
-  },
-  {
-   "es": "Creo que es una buena idea.",
-   "da": "Jeg synes, det er en god idé.",
-   "en": "I think it's a good idea."
-  },
-  {
-   "es": "No me gusta el frío.",
-   "da": "Jeg kan ikke lide kulden.",
-   "en": "I don't like the cold."
-  }
- ]
+ }
 }

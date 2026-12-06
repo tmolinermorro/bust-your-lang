@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-airport",
-   "es": "el aeropuerto",
-   "da": "lufthavnen",
-   "en": "the airport"
-  },
-  {
-   "id": "the-plane",
-   "es": "el avión",
-   "da": "flyet",
-   "en": "the plane"
-  },
-  {
-   "id": "the-hotel",
-   "es": "el hotel",
-   "da": "hotellet",
-   "en": "the hotel"
-  },
-  {
-   "id": "the-suitcase",
-   "es": "la maleta",
-   "da": "kufferten",
-   "en": "the suitcase"
-  },
-  {
-   "id": "the-passport",
-   "es": "el pasaporte",
-   "da": "passet",
-   "en": "the passport"
-  },
-  {
-   "id": "the-room",
-   "es": "la habitación",
-   "da": "værelset",
-   "en": "the room"
-  },
-  {
-   "id": "the-beach",
-   "es": "la playa",
-   "da": "stranden",
-   "en": "the beach"
-  },
-  {
-   "id": "the-centre",
-   "es": "el centro",
-   "da": "centrum",
-   "en": "the centre"
-  },
-  {
-   "id": "straight-ahead",
-   "es": "todo recto",
-   "da": "ligeud",
-   "en": "straight ahead"
-  },
-  {
-   "id": "a-booking",
-   "es": "una reserva",
-   "da": "en reservation",
-   "en": "a booking"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "the-airport",
+     "es": "el aeropuerto",
+     "da": "lufthavnen",
+     "en": "the airport"
+    },
+    {
+     "id": "the-plane",
+     "es": "el avión",
+     "da": "flyet",
+     "en": "the plane"
+    },
+    {
+     "id": "the-hotel",
+     "es": "el hotel",
+     "da": "hotellet",
+     "en": "the hotel"
+    },
+    {
+     "id": "the-suitcase",
+     "es": "la maleta",
+     "da": "kufferten",
+     "en": "the suitcase"
+    },
+    {
+     "id": "the-passport",
+     "es": "el pasaporte",
+     "da": "passet",
+     "en": "the passport"
+    },
+    {
+     "id": "the-room",
+     "es": "la habitación",
+     "da": "værelset",
+     "en": "the room"
+    },
+    {
+     "id": "the-beach",
+     "es": "la playa",
+     "da": "stranden",
+     "en": "the beach"
+    },
+    {
+     "id": "the-centre",
+     "es": "el centro",
+     "da": "centrum",
+     "en": "the centre"
+    },
+    {
+     "id": "straight-ahead",
+     "es": "todo recto",
+     "da": "ligeud",
+     "en": "straight ahead"
+    },
+    {
+     "id": "a-booking",
+     "es": "una reserva",
+     "da": "en reservation",
+     "en": "a booking"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "Tengo una reserva para dos noches.",
+     "da": "Jeg har en reservation til to nætter.",
+     "en": "I have a booking for two nights."
+    },
+    {
+     "es": "¿Cómo llego al centro?",
+     "da": "Hvordan kommer jeg ind til centrum?",
+     "en": "How do I get to the centre?"
+    },
+    {
+     "es": "Mi maleta no ha llegado.",
+     "da": "Min kuffert er ikke kommet.",
+     "en": "My suitcase hasn't arrived."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "Tengo una reserva para dos noches.",
-   "da": "Jeg har en reservation til to nætter.",
-   "en": "I have a booking for two nights."
-  },
-  {
-   "es": "¿Cómo llego al centro?",
-   "da": "Hvordan kommer jeg ind til centrum?",
-   "en": "How do I get to the centre?"
-  },
-  {
-   "es": "Mi maleta no ha llegado.",
-   "da": "Min kuffert er ikke kommet.",
-   "en": "My suitcase hasn't arrived."
-  }
- ]
+ }
 }

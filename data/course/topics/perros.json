@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-dog",
-   "es": "el perro",
-   "da": "hunden",
-   "en": "the dog"
-  },
-  {
-   "id": "the-lead",
-   "es": "la correa",
-   "da": "snoren",
-   "en": "the lead"
-  },
-  {
-   "id": "sit",
-   "es": "¡Siéntate!",
-   "da": "Sit!",
-   "en": "Sit!"
-  },
-  {
-   "id": "stay",
-   "es": "¡Quieto!",
-   "da": "Bliv!",
-   "en": "Stay!"
-  },
-  {
-   "id": "come",
-   "es": "¡Ven!",
-   "da": "Kom!",
-   "en": "Come!"
-  },
-  {
-   "id": "down",
-   "es": "¡Túmbate!",
-   "da": "Dæk!",
-   "en": "Down!"
-  },
-  {
-   "id": "good-dog",
-   "es": "¡Muy bien!",
-   "da": "Dygtig!",
-   "en": "Good dog!"
-  },
-  {
-   "id": "a-treat",
-   "es": "una golosina",
-   "da": "en godbid",
-   "en": "a treat"
-  },
-  {
-   "id": "the-walk",
-   "es": "el paseo",
-   "da": "gåturen",
-   "en": "the walk"
-  },
-  {
-   "id": "drop-it",
-   "es": "¡Suelta!",
-   "da": "Slip!",
-   "en": "Drop it!"
+ "levels": {
+  "B1": {
+   "words": [
+    {
+     "id": "the-dog",
+     "es": "el perro",
+     "da": "hunden",
+     "en": "the dog"
+    },
+    {
+     "id": "the-lead",
+     "es": "la correa",
+     "da": "snoren",
+     "en": "the lead"
+    },
+    {
+     "id": "sit",
+     "es": "¡Siéntate!",
+     "da": "Sit!",
+     "en": "Sit!"
+    },
+    {
+     "id": "stay",
+     "es": "¡Quieto!",
+     "da": "Bliv!",
+     "en": "Stay!"
+    },
+    {
+     "id": "come",
+     "es": "¡Ven!",
+     "da": "Kom!",
+     "en": "Come!"
+    },
+    {
+     "id": "down",
+     "es": "¡Túmbate!",
+     "da": "Dæk!",
+     "en": "Down!"
+    },
+    {
+     "id": "good-dog",
+     "es": "¡Muy bien!",
+     "da": "Dygtig!",
+     "en": "Good dog!"
+    },
+    {
+     "id": "a-treat",
+     "es": "una golosina",
+     "da": "en godbid",
+     "en": "a treat"
+    },
+    {
+     "id": "the-walk",
+     "es": "el paseo",
+     "da": "gåturen",
+     "en": "the walk"
+    },
+    {
+     "id": "drop-it",
+     "es": "¡Suelta!",
+     "da": "Slip!",
+     "en": "Drop it!"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "El perro tiene que salir a pasear.",
+     "da": "Hunden skal ud at gå en tur.",
+     "en": "The dog needs a walk."
+    },
+    {
+     "es": "Dale una golosina cuando se siente.",
+     "da": "Giv den en godbid, når den sætter sig.",
+     "en": "Give it a treat when it sits."
+    },
+    {
+     "es": "Mi perro tira mucho de la correa.",
+     "da": "Min hund trækker meget i snoren.",
+     "en": "My dog pulls a lot on the lead."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "El perro tiene que salir a pasear.",
-   "da": "Hunden skal ud at gå en tur.",
-   "en": "The dog needs a walk."
-  },
-  {
-   "es": "Dale una golosina cuando se siente.",
-   "da": "Giv den en godbid, når den sætter sig.",
-   "en": "Give it a treat when it sits."
-  },
-  {
-   "es": "Mi perro tira mucho de la correa.",
-   "da": "Min hund trækker meget i snoren.",
-   "en": "My dog pulls a lot on the lead."
-  }
- ]
+ }
 }

@@ -1,81 +1,85 @@
 {
- "words": [
-  {
-   "id": "the-bread",
-   "es": "el pan",
-   "da": "brødet",
-   "en": "the bread"
-  },
-  {
-   "id": "the-cheese",
-   "es": "el queso",
-   "da": "osten",
-   "en": "the cheese"
-  },
-  {
-   "id": "the-fruit",
-   "es": "la fruta",
-   "da": "frugten",
-   "en": "the fruit"
-  },
-  {
-   "id": "the-vegetables",
-   "es": "las verduras",
-   "da": "grøntsagerne",
-   "en": "the vegetables"
-  },
-  {
-   "id": "the-eggs",
-   "es": "los huevos",
-   "da": "æggene",
-   "en": "the eggs"
-  },
-  {
-   "id": "the-bag",
-   "es": "la bolsa",
-   "da": "posen",
-   "en": "the bag"
-  },
-  {
-   "id": "the-checkout",
-   "es": "la caja",
-   "da": "kassen",
-   "en": "the checkout"
-  },
-  {
-   "id": "the-offer",
-   "es": "la oferta",
-   "da": "tilbuddet",
-   "en": "the offer"
-  },
-  {
-   "id": "the-meat",
-   "es": "la carne",
-   "da": "kødet",
-   "en": "the meat"
-  },
-  {
-   "id": "the-fish",
-   "es": "el pescado",
-   "da": "fisken",
-   "en": "the fish"
+ "levels": {
+  "A2": {
+   "words": [
+    {
+     "id": "the-bread",
+     "es": "el pan",
+     "da": "brødet",
+     "en": "the bread"
+    },
+    {
+     "id": "the-cheese",
+     "es": "el queso",
+     "da": "osten",
+     "en": "the cheese"
+    },
+    {
+     "id": "the-fruit",
+     "es": "la fruta",
+     "da": "frugten",
+     "en": "the fruit"
+    },
+    {
+     "id": "the-vegetables",
+     "es": "las verduras",
+     "da": "grøntsagerne",
+     "en": "the vegetables"
+    },
+    {
+     "id": "the-eggs",
+     "es": "los huevos",
+     "da": "æggene",
+     "en": "the eggs"
+    },
+    {
+     "id": "the-bag",
+     "es": "la bolsa",
+     "da": "posen",
+     "en": "the bag"
+    },
+    {
+     "id": "the-checkout",
+     "es": "la caja",
+     "da": "kassen",
+     "en": "the checkout"
+    },
+    {
+     "id": "the-offer",
+     "es": "la oferta",
+     "da": "tilbuddet",
+     "en": "the offer"
+    },
+    {
+     "id": "the-meat",
+     "es": "la carne",
+     "da": "kødet",
+     "en": "the meat"
+    },
+    {
+     "id": "the-fish",
+     "es": "el pescado",
+     "da": "fisken",
+     "en": "the fish"
+    }
+   ],
+   "sentences": [
+    {
+     "es": "¿Necesitas una bolsa?",
+     "da": "Skal du have en pose?",
+     "en": "Do you need a bag?"
+    },
+    {
+     "es": "El queso está de oferta.",
+     "da": "Osten er på tilbud.",
+     "en": "The cheese is on offer."
+    },
+    {
+     "es": "Compro pan y huevos.",
+     "da": "Jeg køber brød og æg.",
+     "en": "I'm buying bread and eggs."
+    }
+   ]
   }
- ],
- "sentences": [
-  {
-   "es": "¿Necesitas una bolsa?",
-   "da": "Skal du have en pose?",
-   "en": "Do you need a bag?"
-  },
-  {
-   "es": "El queso está de oferta.",
-   "da": "Osten er på tilbud.",
-   "en": "The cheese is on offer."
-  },
-  {
-   "es": "Compro pan y huevos.",
-   "da": "Jeg køber brød og æg.",
-   "en": "I'm buying bread and eggs."
-  }
- ]
+ }
 }
