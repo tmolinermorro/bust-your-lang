@@ -41,6 +41,7 @@ const CS = {
     sum_l: '¡Lección completada!', sum_r: '¡Repaso terminado!', sum_l_s: 'Estas palabras pasan al repaso y volverán mañana.', sum_r_s: 'Las que acertaste suben de nivel y tardarán más en volver.',
     acc: 'aciertos a la primera', time: 'de práctica', new_n: 'palabras nuevas', rev_n: 'palabras repasadas', to_course: 'Volver al curso',
     test_t: 'Prueba de nivel', test_res: 'Resultado de la prueba', test_res_s: 'Las lecciones de los niveles inferiores quedan hechas y sus palabras pasan al repaso.', passed: 'Superado', todo: 'Por hacer',
+    sound: 'Sonido', on: 'Activado', off: 'Desactivado', mute: 'Silenciar', unmute: 'Activar el sonido', sound_on: 'Sonido', sound_off: 'Silencio',
     s_goal: 'Objetivo diario', s_pair: 'Idioma', s_topics: 'Temas elegidos', s_test: 'Repetir la prueba de nivel', s_reset: 'Borrar mi progreso del curso', s_reset_q: '¿Seguro? Se borran el plan, la racha y todas las palabras del curso en este navegador.', yes: 'Sí, borrar', cancel: 'Cancelar', close: 'Hecho',
     when_today: 'Para repasar hoy', when_tom: 'Vuelve mañana', when_n: n => `Vuelve en ${n} días`, lvl_n: n => `Nivel ${n}`,
     no_voice: 'Este dispositivo no tiene voz para este idioma: el audio sonará con otra voz o no sonará.', lesson_n: n => `${n} ejercicios`
@@ -81,6 +82,7 @@ const CS = {
     sum_l: 'Lesson complete!', sum_r: 'Review finished!', sum_l_s: 'These words go into your review and come back tomorrow.', sum_r_s: 'The ones you got right move up and come back later.',
     acc: 'right first time', time: 'practised', new_n: 'new words', rev_n: 'words reviewed', to_course: 'Back to the course',
     test_t: 'Placement test', test_res: 'Test result', test_res_s: 'Lessons below your level are marked as done and their words go into your review.', passed: 'Passed', todo: 'To do',
+    sound: 'Sound', on: 'On', off: 'Off', mute: 'Mute', unmute: 'Turn sound on', sound_on: 'Sound', sound_off: 'Muted',
     s_goal: 'Daily goal', s_pair: 'Language', s_topics: 'Chosen topics', s_test: 'Take the placement test again', s_reset: 'Delete my course progress', s_reset_q: 'Sure? This deletes the plan, the streak and every course word in this browser.', yes: 'Yes, delete', cancel: 'Cancel', close: 'Done',
     when_today: 'Due today', when_tom: 'Back tomorrow', when_n: n => `Back in ${n} days`, lvl_n: n => `Level ${n}`,
     no_voice: 'This device has no voice for this language, so audio may use another voice or stay silent.', lesson_n: n => `${n} exercises`
@@ -121,6 +123,7 @@ const CS = {
     sum_l: 'Lektionen er klaret!', sum_r: 'Repetitionen er færdig!', sum_l_s: 'Ordene kommer med i repetitionen og dukker op igen i morgen.', sum_r_s: 'Dem, du svarede rigtigt på, rykker op og kommer senere igen.',
     acc: 'rigtige i første forsøg', time: 'øvet', new_n: 'nye ord', rev_n: 'repeterede ord', to_course: 'Tilbage til kurset',
     test_t: 'Niveautest', test_res: 'Resultat af testen', test_res_s: 'Lektionerne under dit niveau er markeret som klaret, og deres ord kommer med i repetitionen.', passed: 'Klaret', todo: 'Mangler',
+    sound: 'Lyd', on: 'Til', off: 'Fra', mute: 'Slå lyden fra', unmute: 'Slå lyden til', sound_on: 'Lyd', sound_off: 'Lydløs',
     s_goal: 'Dagligt mål', s_pair: 'Sprog', s_topics: 'Valgte emner', s_test: 'Tag niveautesten igen', s_reset: 'Slet mine fremskridt i kurset', s_reset_q: 'Er du sikker? Planen, din stime og alle kursets ord i denne browser bliver slettet.', yes: 'Ja, slet', cancel: 'Annuller', close: 'Færdig',
     when_today: 'Skal repeteres i dag', when_tom: 'Kommer igen i morgen', when_n: n => `Kommer igen om ${n} dage`, lvl_n: n => `Niveau ${n}`,
     no_voice: 'Denne enhed har ingen stemme til sproget, så lyden bruger måske en anden stemme eller er tavs.', lesson_n: n => `${n} øvelser`
@@ -172,7 +175,9 @@ let voices = [];
 const loadVoices = () => safe(() => { voices = speechSynthesis.getVoices(); });
 if ('speechSynthesis' in window) { loadVoices(); safe(() => speechSynthesis.addEventListener('voiceschanged', loadVoices)); }
 const hasVoice = () => !voices.length || voices.some(v => v.lang.toLowerCase().startsWith(TO));
+const soundOn = () => C.sound !== false;
 function say(text) {
+  if (!soundOn()) return;
   safe(() => {
     if (!('speechSynthesis' in window)) return;
     speechSynthesis.cancel();
@@ -182,6 +187,8 @@ function say(text) {
     speechSynthesis.speak(u);
   });
 }
+const MUTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const muteBtn = () => `<button class="chip c-mute" data-c="mute" aria-pressed="${!soundOn()}" aria-label="${esc(c(soundOn() ? 'mute' : 'unmute'))}">${soundOn() ? SPK : MUTE}<span>${esc(c(soundOn() ? 'sound_on' : 'sound_off'))}</span></button>`;
 const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 const spk = (text, cls = '') => `<button type="button" class="c-spk ${cls}" data-c="say" data-txt="${esc(text)}" aria-label="${esc(c('listen'))}">${SPK}</button>`;
 
@@ -189,17 +196,20 @@ const spk = (text, cls = '') => `<button type="button" class="c-spk ${cls}" data
 
 function paint(html) {
   applyTheme();
+  document.body.classList.toggle('c-muted', !soundOn());
   root.innerHTML = html;
   root.querySelectorAll('[data-pct]').forEach(n => { n.style.width = n.dataset.pct + '%'; }); // CSSOM, allowed by the CSP
   window.scrollTo(0, 0);
 }
 const closeModal = () => { const o = document.querySelector('.c-ov'); if (o) o.remove(); };
 function modal(html) {
+  const old = document.querySelector('.c-md'), top = old ? old.scrollTop : null; // a re-render keeps its scroll position
   closeModal();
   const o = document.createElement('div'); o.className = 'c-ov'; o.dataset.c = 'ovbg';
   o.innerHTML = `<div class="c-md" role="dialog" aria-modal="true">${html}</div>`;
   document.body.append(o);
-  const b = o.querySelector('.primary'); if (b) b.focus();
+  const b = o.querySelector('.primary'); if (b) b.focus({ preventScroll: true });
+  if (top !== null) o.querySelector('.c-md').scrollTop = top;
 }
 
 /* ---------- onboarding ---------- */
@@ -295,7 +305,7 @@ async function courseHome() {
       ${due ? `<button class="primary" data-c="review">${esc(c('review', due))}</button>` : ''}
       ${nl ? `<button class="${due ? 'card' : 'primary'}" data-c="lesson" data-v="${nl.id}">${due ? `<strong>${esc(c('go'))}: ${esc(ttl(nl.topic))} · ${nl.code}</strong>` : esc(c('go') + ': ' + ttl(nl.topic) + ' · ' + nl.code)}</button>` : ''}
     </div>
-    ${hasVoice() ? '' : `<p class="c-note">${esc(c('no_voice'))}</p>`}
+    ${!soundOn() || hasVoice() ? '' : `<p class="c-note">${esc(c('no_voice'))}</p>`}
     ${below.length ? `<details class="c-more"><summary>${esc(c('earlier'))} (${below.map(i => CODES[i]).join(', ')})</summary>${below.map(section).join('')}</details>` : ''}
     ${CODES.map((_, i) => i).filter(i => i >= cur).map(section).join('')}
     ${more.length ? `<details class="c-more"><summary>${esc(c('g_more'))} (${more.length})</summary><div class="list">${more.map(m => `<div class="c-addrow"><span><strong>${esc(m.title[L])}</strong><small>${esc((m.levels || []).join(', '))}${previews[m.id] ? ' · ' + Object.values(previews[m.id].levels)[0].words.slice(0, 3).map(w => w[TO]).join(', ') : ''}</small></span><button data-c="addtopic" data-v="${m.id}">+ ${esc(c('add'))}</button></div>`).join('')}</div></details>` : ''}
@@ -373,6 +383,7 @@ const opt = (i, text) => `<button class="c-opt" data-c="opt" data-i="${i}"><kbd>
 
 function renderStep() {
   L = F;
+  if (!soundOn() && cur.t === 'write') cur = { ...cur, t: spellable(cur.word[TO]) ? 'spell' : 'choice' };
   const s = cur, wd = s.word, pct = sess.count / (sess.count + Q.length + 1) * 100;
   let body = '', fb = fbIdle(c('pick_one')), init = null;
   const cap = k => `<small>${esc(k)}</small>`;
@@ -416,7 +427,7 @@ function renderStep() {
       body = `<div class="q">${cap(c('dlg_t'))}<p>${esc(c('dlg_s'))}</p></div><div class="c-chat" id="cchat"></div><div class="list" id="copts"></div>`;
       fb = fbIdle(c('dlg_wait')); init = dlgNext; break;
   }
-  paint(`<div class="toolbar"><button class="back" data-c="quit">× ${esc(c('back'))}</button>${sess.mode === 'test' ? `<span class="chip">${esc(c('test_t'))}</span>` : ''}</div><div class="bar"><i data-pct="${pct}"></i></div><div class="c-body">${body}</div>${fb}`);
+  paint(`<div class="toolbar"><button class="back" data-c="quit">× ${esc(c('back'))}</button><span class="c-tools">${sess.mode === 'test' ? `<span class="chip">${esc(c('test_t'))}</span>` : ''}${muteBtn()}</span></div><div class="bar"><i data-pct="${pct}"></i></div><div class="c-body">${body}</div>${fb}`);
   if (init) init();
 }
 
@@ -548,6 +559,7 @@ function openSettings(confirmReset) {
   const co = CO(), opts = CI.topics.filter(m => m.group !== 'core');
   modal(`<h2>${esc(c('settings'))}</h2>
     <p class="c-lab">${esc(c('s_goal'))}</p><div class="c-row">${GOALS.map(g => `<button class="${C.ob.goal === g ? 'sel' : ''}" data-c="setgoal" data-v="${g}">${g} min</button>`).join('')}</div>
+    <p class="c-lab">${esc(c('sound'))}</p><div class="c-row"><button class="${soundOn() ? 'sel' : ''}" data-c="setsound" data-v="1" aria-pressed="${soundOn()}">${esc(c('on'))}</button><button class="${soundOn() ? '' : 'sel'}" data-c="setsound" data-v="0" aria-pressed="${!soundOn()}">${esc(c('off'))}</button></div>
     <p class="c-lab">${esc(c('s_level'))}</p><div class="c-row">${CODES.map((x, i) => `<button class="${(co.level || 0) === i ? 'sel' : ''}" data-c="setlevel" data-v="${i}">${x}</button>`).join('')}</div>
     <p class="c-lab">${esc(c('s_pair'))}</p><div class="c-row">${INDEX.pairs.map(p => `<button class="${p.id === C.pair ? 'sel' : ''}" data-c="setpair" data-v="${esc(p.id)}">${esc(p.label)}</button>`).join('')}</div>
     <p class="c-lab">${esc(c('s_topics'))}</p><div class="c-grid">${opts.map(m => `<button class="c-tog${co.chosen.includes(m.id) ? ' sel' : ''}" data-c="settog" data-v="${m.id}" aria-pressed="${co.chosen.includes(m.id)}">${esc(m.title[L])}</button>`).join('')}</div>
@@ -597,6 +609,14 @@ document.addEventListener('click', e => {
     case 'closeonly': return closeModal();
     case 'settings': return openSettings();
     case 'setgoal': C.ob.goal = +v; csave(); return openSettings();
+    case 'setsound': C.sound = v === '1'; csave(); if (!soundOn()) safe(() => speechSynthesis.cancel()); document.body.classList.toggle('c-muted', !soundOn()); return openSettings();
+    case 'mute': {
+      C.sound = !soundOn(); csave();
+      if (!soundOn()) safe(() => speechSynthesis.cancel());
+      document.body.classList.toggle('c-muted', !soundOn());
+      if (!soundOn() && cur && cur.t === 'write' && !answered) return renderStep();
+      b.outerHTML = muteBtn(); return;
+    }
     case 'setlevel': CO().level = +v; csave(); return openSettings();
     case 'setpair': setPair(v); if (!CO().chosen.length) CO().chosen = (CI.presets[C.ob.why] || []).slice(); csave(); return courseHome().then(() => openSettings());
     case 'settog': { const ch = CO().chosen, i = ch.indexOf(v); if (i < 0) ch.push(v); else ch.splice(i, 1); csave(); return openSettings(); }

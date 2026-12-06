@@ -96,6 +96,11 @@
 .c-wr{display:flex;align-items:center;gap:8px;flex:none}
 .c-link{text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .c-link:hover{border-color:var(--acc)}
+.c-tools{display:flex;gap:8px;align-items:center}
+.c-mute{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px}
+.c-mute svg{width:16px;height:16px}
+.c-mute[aria-pressed=true]{color:var(--mut)}
+.c-muted .c-spk,.c-muted [data-c="say"]:not(.c-mute){display:none}
 /* modal */
 .c-ov{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:16px;background:rgba(20,10,14,.55)}
 .c-md{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:18px;padding:18px;width:100%;max-width:500px;max-height:90vh;overflow:auto}
