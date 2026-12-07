@@ -1,104 +1,197 @@
 {
-  "title": {
-    "es": "Género y concordancia",
-    "en": "Gender and agreement",
-    "da": "Køn og kongruens"
-  },
-  "theory": {
-    "da": [
-      "Alle navneord er hankøn eller hunkøn. Bestemt kendeord: el / la (flertal los / las). Ubestemt: un / una (flertal unos / unas).",
-      "Ord på -o er som regel hankøn og ord på -a hunkøn, men der er undtagelser: el día, la mano.",
-      "Tillægsord retter sig efter navneordet i køn og tal: un gato pequeño, una casa pequeña, unos gatos pequeños."
-    ],
-    "en": [
-      "Every noun is masculine or feminine. Definite article: el / la (plural los / las). Indefinite: un / una (plural unos / unas).",
-      "Words ending in -o are usually masculine and those in -a feminine, with exceptions: el día, la mano.",
-      "Adjectives agree with the noun in gender and number: un gato pequeño, una casa pequeña, unos gatos pequeños."
-    ]
-  },
-  "exercises": [
-    {
-      "type": "fill",
-      "sentence": "___ casa es grande.",
-      "answer": [
-        "La"
-      ],
-      "tr": {
-        "da": "Huset er stort.",
-        "en": "The house is big."
-      },
-      "options": [
-        "La",
-        "El"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "___ libro es nuevo.",
-      "answer": [
-        "El"
-      ],
-      "tr": {
-        "da": "Bogen er ny.",
-        "en": "The book is new."
-      },
-      "options": [
-        "El",
-        "La"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Tengo ___ perro negro.",
-      "answer": [
-        "un"
-      ],
-      "tr": {
-        "da": "Jeg har en sort hund.",
-        "en": "I have a black dog."
-      },
-      "options": [
-        "un",
-        "una"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Ella es muy ___. (alto)",
-      "answer": [
-        "alta"
-      ],
-      "tr": {
-        "da": "Hun er meget høj.",
-        "en": "She is very tall."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "Los gatos son ___. (pequeño)",
-      "answer": [
-        "pequeños"
-      ],
-      "tr": {
-        "da": "Kattene er små.",
-        "en": "The cats are small."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "___ manos están frías.",
-      "answer": [
-        "Las"
-      ],
-      "tr": {
-        "da": "Hænderne er kolde.",
-        "en": "The hands are cold."
-      },
-      "options": [
-        "Las",
-        "Los",
-        "La"
-      ]
-    }
+ "title": {
+  "es": "Género y concordancia",
+  "en": "Gender and agreement",
+  "da": "Køn og kongruens"
+ },
+ "theory": {
+  "da": [
+   "Alle navneord er hankøn eller hunkøn. Bestemt kendeord: el / la (flertal los / las). Ubestemt: un / una (flertal unos / unas).",
+   "Ord på -o er som regel hankøn og ord på -a hunkøn, men der er undtagelser: el día, la mano.",
+   "Tillægsord retter sig efter navneordet i køn og tal: un gato pequeño, una casa pequeña, unos gatos pequeños.",
+   "Nogle ord bryder reglen: el problema, el día, la mano. Hunkønsord, der begynder med betonet a-, får «el» i ental: el agua (men las aguas)."
+  ],
+  "en": [
+   "Every noun is masculine or feminine. Definite article: el / la (plural los / las). Indefinite: un / una (plural unos / unas).",
+   "Words ending in -o are usually masculine and those in -a feminine, with exceptions: el día, la mano.",
+   "Adjectives agree with the noun in gender and number: un gato pequeño, una casa pequeña, unos gatos pequeños.",
+   "Some words break the rule: el problema, el día, la mano. Feminine nouns that start with a stressed a- take «el» in the singular: el agua (but las aguas)."
   ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "___ casa es grande.",
+   "answer": [
+    "La"
+   ],
+   "tr": {
+    "da": "Huset er stort.",
+    "en": "The house is big."
+   },
+   "options": [
+    "La",
+    "El"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "___ libro es nuevo.",
+   "answer": [
+    "El"
+   ],
+   "tr": {
+    "da": "Bogen er ny.",
+    "en": "The book is new."
+   },
+   "options": [
+    "El",
+    "La"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Tengo ___ perro negro.",
+   "answer": [
+    "un"
+   ],
+   "tr": {
+    "da": "Jeg har en sort hund.",
+    "en": "I have a black dog."
+   },
+   "options": [
+    "un",
+    "una"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Ella es muy ___. (alto)",
+   "answer": [
+    "alta"
+   ],
+   "tr": {
+    "da": "Hun er meget høj.",
+    "en": "She is very tall."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Los gatos son ___. (pequeño)",
+   "answer": [
+    "pequeños"
+   ],
+   "tr": {
+    "da": "Kattene er små.",
+    "en": "The cats are small."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ manos están frías.",
+   "answer": [
+    "Las"
+   ],
+   "tr": {
+    "da": "Hænderne er kolde.",
+    "en": "The hands are cold."
+   },
+   "options": [
+    "Las",
+    "Los",
+    "La"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "___ agua está fría.",
+   "answer": [
+    "El"
+   ],
+   "options": [
+    "El",
+    "La"
+   ],
+   "tr": {
+    "da": "Vandet er koldt.",
+    "en": "The water is cold."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ problema es difícil.",
+   "answer": [
+    "El"
+   ],
+   "options": [
+    "El",
+    "La"
+   ],
+   "tr": {
+    "da": "Problemet er svært.",
+    "en": "The problem is difficult."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Tengo ___ moto nueva.",
+   "answer": [
+    "una"
+   ],
+   "options": [
+    "una",
+    "un"
+   ],
+   "tr": {
+    "da": "Jeg har en ny motorcykel.",
+    "en": "I have a new motorbike."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ ciudades son bonitas.",
+   "answer": [
+    "Las"
+   ],
+   "options": [
+    "Las",
+    "Los"
+   ],
+   "tr": {
+    "da": "Byerne er smukke.",
+    "en": "The cities are beautiful."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Las chicas son muy ___. (simpático)",
+   "answer": [
+    "simpáticas"
+   ],
+   "options": [
+    "simpáticas",
+    "simpáticos",
+    "simpática"
+   ],
+   "tr": {
+    "da": "Pigerne er meget søde.",
+    "en": "The girls are very nice."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Es ___ día precioso.",
+   "answer": [
+    "un"
+   ],
+   "options": [
+    "un",
+    "una"
+   ],
+   "tr": {
+    "da": "Det er en dejlig dag.",
+    "en": "It's a lovely day."
+   }
+  }
+ ]
 }

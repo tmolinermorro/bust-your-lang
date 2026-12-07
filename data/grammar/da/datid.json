@@ -1,97 +1,209 @@
 {
-  "title": {
-    "es": "Pasado",
-    "en": "Past tense",
-    "da": "Datid"
-  },
-  "theory": {
-    "es": [
-      "El pasado también es igual para todas las personas. Los verbos regulares añaden -ede (at bo → boede) o -te (at spise → spiste).",
-      "Muchos verbos muy comunes son irregulares y hay que aprenderlos: være → var, have → havde, gå → gik, komme → kom, se → så.",
-      "Marcadores útiles: i går (ayer), sidste år (el año pasado), for en uge siden (hace una semana)."
-    ],
-    "en": [
-      "The past tense is also the same for every person. Regular verbs add -ede (at bo → boede) or -te (at spise → spiste).",
-      "Many very common verbs are irregular and must be learned: være → var, have → havde, gå → gik, komme → kom, se → så.",
-      "Useful time words: i går (yesterday), sidste år (last year), for en uge siden (a week ago)."
-    ]
-  },
-  "exercises": [
-    {
-      "type": "fill",
-      "sentence": "I går ___ jeg i biografen. (at være)",
-      "answer": [
-        "var"
-      ],
-      "tr": {
-        "es": "Ayer estuve en el cine.",
-        "en": "Yesterday I was at the cinema."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "Vi ___ i Aarhus sidste år. (at bo)",
-      "answer": [
-        "boede"
-      ],
-      "tr": {
-        "es": "El año pasado vivimos en Aarhus.",
-        "en": "Last year we lived in Aarhus."
-      },
-      "options": [
-        "boede",
-        "bor",
-        "boet"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Hun ___ en kage i går. (at spise)",
-      "answer": [
-        "spiste"
-      ],
-      "tr": {
-        "es": "Ayer se comió un pastel.",
-        "en": "She ate a cake yesterday."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "De ___ en stor hund. (at have)",
-      "answer": [
-        "havde"
-      ],
-      "tr": {
-        "es": "Tenían un perro grande.",
-        "en": "They had a big dog."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "Jeg ___ til skole i går. (at gå)",
-      "answer": [
-        "gik"
-      ],
-      "tr": {
-        "es": "Ayer fui a la escuela.",
-        "en": "I went to school yesterday."
-      },
-      "options": [
-        "gik",
-        "gade",
-        "gået"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Han ___ sent hjem. (at komme)",
-      "answer": [
-        "kom"
-      ],
-      "tr": {
-        "es": "Llegó tarde a casa.",
-        "en": "He came home late."
-      }
-    }
+ "title": {
+  "es": "Pasado",
+  "en": "Past tense",
+  "da": "Datid"
+ },
+ "theory": {
+  "es": [
+   "El pasado también es igual para todas las personas. Los verbos regulares añaden -ede (at bo → boede) o -te (at spise → spiste).",
+   "Muchos verbos muy comunes son irregulares y hay que aprenderlos: være → var, have → havde, gå → gik, komme → kom, se → så.",
+   "Marcadores útiles: i går (ayer), sidste år (el año pasado), for en uge siden (hace una semana)."
+  ],
+  "en": [
+   "The past tense is also the same for every person. Regular verbs add -ede (at bo → boede) or -te (at spise → spiste).",
+   "Many very common verbs are irregular and must be learned: være → var, have → havde, gå → gik, komme → kom, se → så.",
+   "Useful time words: i går (yesterday), sidste år (last year), for en uge siden (a week ago)."
   ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "I går ___ jeg i biografen. (at være)",
+   "answer": [
+    "var"
+   ],
+   "tr": {
+    "es": "Ayer estuve en el cine.",
+    "en": "Yesterday I was at the cinema."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Vi ___ i Aarhus sidste år. (at bo)",
+   "answer": [
+    "boede"
+   ],
+   "tr": {
+    "es": "El año pasado vivimos en Aarhus.",
+    "en": "Last year we lived in Aarhus."
+   },
+   "options": [
+    "boede",
+    "bor",
+    "boet"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Hun ___ en kage i går. (at spise)",
+   "answer": [
+    "spiste"
+   ],
+   "tr": {
+    "es": "Ayer se comió un pastel.",
+    "en": "She ate a cake yesterday."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "De ___ en stor hund. (at have)",
+   "answer": [
+    "havde"
+   ],
+   "tr": {
+    "es": "Tenían un perro grande.",
+    "en": "They had a big dog."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg ___ til skole i går. (at gå)",
+   "answer": [
+    "gik"
+   ],
+   "tr": {
+    "es": "Ayer fui a la escuela.",
+    "en": "I went to school yesterday."
+   },
+   "options": [
+    "gik",
+    "gade",
+    "gået"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Han ___ sent hjem. (at komme)",
+   "answer": [
+    "kom"
+   ],
+   "tr": {
+    "es": "Llegó tarde a casa.",
+    "en": "He came home late."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Vi ___ en film i går. (at se)",
+   "answer": [
+    "så"
+   ],
+   "options": [
+    "så",
+    "ser",
+    "set"
+   ],
+   "tr": {
+    "es": "Ayer vimos una película.",
+    "en": "We watched a film yesterday."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Hun ___ hele dagen i går. (at arbejde)",
+   "answer": [
+    "arbejdede"
+   ],
+   "options": [
+    "arbejdede",
+    "arbejder",
+    "arbejdet"
+   ],
+   "tr": {
+    "es": "Ayer trabajó todo el día.",
+    "en": "She worked all day yesterday."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg ___ en bog sidste uge. (at købe)",
+   "answer": [
+    "købte"
+   ],
+   "options": [
+    "købte",
+    "køber",
+    "købt"
+   ],
+   "tr": {
+    "es": "Compré un libro la semana pasada.",
+    "en": "I bought a book last week."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "De ___ ikke noget. (at sige)",
+   "answer": [
+    "sagde"
+   ],
+   "options": [
+    "sagde",
+    "siger",
+    "sagt"
+   ],
+   "tr": {
+    "es": "No dijeron nada.",
+    "en": "They didn't say anything."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Han ___ godt i nat. (at sove)",
+   "answer": [
+    "sov"
+   ],
+   "options": [
+    "sov",
+    "sover",
+    "sovet"
+   ],
+   "tr": {
+    "es": "Durmió bien anoche.",
+    "en": "He slept well last night."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Vi ___ til Spanien sidste sommer. (at rejse)",
+   "answer": [
+    "rejste"
+   ],
+   "options": [
+    "rejste",
+    "rejser",
+    "rejst"
+   ],
+   "tr": {
+    "es": "Viajamos a España el verano pasado.",
+    "en": "We travelled to Spain last summer."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "I går ___ jeg et brev til min mor. (at skrive)",
+   "answer": [
+    "skrev"
+   ],
+   "options": [
+    "skrev",
+    "skriver",
+    "skrevet"
+   ],
+   "tr": {
+    "es": "Ayer escribí una carta a mi madre.",
+    "en": "Yesterday I wrote a letter to my mother."
+   }
+  }
+ ]
 }

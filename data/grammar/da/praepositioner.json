@@ -1,123 +1,242 @@
 {
-  "title": {
-    "es": "Preposiciones",
-    "en": "Prepositions",
-    "da": "Præpositioner"
-  },
-  "theory": {
-    "es": [
-      "Las más usadas: i (en, dentro de), på (sobre, en), til (a, hacia), fra (de, desde), med (con) y for (para, por).",
-      "Los países y ciudades suelen ir con i: i Danmark, i Holstebro. Para ir a un sitio se usa til: til Aarhus.",
-      "El uso no siempre coincide con el español, así que aprende cada expresión entera: på arbejde (en el trabajo), med tog (en tren)."
-    ],
-    "en": [
-      "The most used: i (in), på (on, at), til (to), fra (from), med (with) and for (for).",
-      "Countries and cities usually take i: i Danmark, i Holstebro. To go somewhere use til: til Aarhus.",
-      "Usage does not always match English, so learn whole expressions: på arbejde (at work), med tog (by train)."
-    ]
-  },
-  "exercises": [
-    {
-      "type": "fill",
-      "sentence": "Jeg bor ___ Holstebro.",
-      "answer": [
-        "i"
-      ],
-      "tr": {
-        "es": "Vivo en Holstebro.",
-        "en": "I live in Holstebro."
-      },
-      "options": [
-        "i",
-        "på",
-        "til",
-        "fra"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Bogen ligger ___ bordet.",
-      "answer": [
-        "på"
-      ],
-      "tr": {
-        "es": "El libro está sobre la mesa.",
-        "en": "The book is on the table."
-      },
-      "options": [
-        "i",
-        "på",
-        "til",
-        "med"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Vi skal ___ Aarhus i morgen.",
-      "answer": [
-        "til"
-      ],
-      "tr": {
-        "es": "Mañana vamos a Aarhus.",
-        "en": "We are going to Aarhus tomorrow."
-      },
-      "options": [
-        "til",
-        "fra",
-        "med",
-        "af"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Jeg flyver ___ København til Aarhus.",
-      "answer": [
-        "fra"
-      ],
-      "tr": {
-        "es": "Vuelo de Copenhague a Aarhus.",
-        "en": "I fly from Copenhagen to Aarhus."
-      },
-      "options": [
-        "fra",
-        "med",
-        "af",
-        "på"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Jeg rejser ___ tog.",
-      "answer": [
-        "med"
-      ],
-      "tr": {
-        "es": "Viajo en tren.",
-        "en": "I travel by train."
-      },
-      "options": [
-        "med",
-        "af",
-        "fra",
-        "i"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Tak ___ hjælpen.",
-      "answer": [
-        "for"
-      ],
-      "tr": {
-        "es": "Gracias por la ayuda.",
-        "en": "Thanks for the help."
-      },
-      "options": [
-        "for",
-        "af",
-        "med",
-        "til"
-      ]
-    }
+ "title": {
+  "es": "Preposiciones",
+  "en": "Prepositions",
+  "da": "Præpositioner"
+ },
+ "theory": {
+  "es": [
+   "Las más usadas: i (en, dentro de), på (sobre, en), til (a, hacia), fra (de, desde), med (con) y for (para, por).",
+   "Los países y ciudades suelen ir con i: i Danmark, i Holstebro. Para ir a un sitio se usa til: til Aarhus.",
+   "El uso no siempre coincide con el español, así que aprende cada expresión entera: på arbejde (en el trabajo), med tog (en tren)."
+  ],
+  "en": [
+   "The most used: i (in), på (on, at), til (to), fra (from), med (with) and for (for).",
+   "Countries and cities usually take i: i Danmark, i Holstebro. To go somewhere use til: til Aarhus.",
+   "Usage does not always match English, so learn whole expressions: på arbejde (at work), med tog (by train)."
   ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "Jeg bor ___ Holstebro.",
+   "answer": [
+    "i"
+   ],
+   "tr": {
+    "es": "Vivo en Holstebro.",
+    "en": "I live in Holstebro."
+   },
+   "options": [
+    "i",
+    "på",
+    "til",
+    "fra"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Bogen ligger ___ bordet.",
+   "answer": [
+    "på"
+   ],
+   "tr": {
+    "es": "El libro está sobre la mesa.",
+    "en": "The book is on the table."
+   },
+   "options": [
+    "i",
+    "på",
+    "til",
+    "med"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Vi skal ___ Aarhus i morgen.",
+   "answer": [
+    "til"
+   ],
+   "tr": {
+    "es": "Mañana vamos a Aarhus.",
+    "en": "We are going to Aarhus tomorrow."
+   },
+   "options": [
+    "til",
+    "fra",
+    "med",
+    "af"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg flyver ___ København til Aarhus.",
+   "answer": [
+    "fra"
+   ],
+   "tr": {
+    "es": "Vuelo de Copenhague a Aarhus.",
+    "en": "I fly from Copenhagen to Aarhus."
+   },
+   "options": [
+    "fra",
+    "med",
+    "af",
+    "på"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg rejser ___ tog.",
+   "answer": [
+    "med"
+   ],
+   "tr": {
+    "es": "Viajo en tren.",
+    "en": "I travel by train."
+   },
+   "options": [
+    "med",
+    "af",
+    "fra",
+    "i"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Tak ___ hjælpen.",
+   "answer": [
+    "for"
+   ],
+   "tr": {
+    "es": "Gracias por la ayuda.",
+    "en": "Thanks for the help."
+   },
+   "options": [
+    "for",
+    "af",
+    "med",
+    "til"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Vi mødes ___ mandag.",
+   "answer": [
+    "på"
+   ],
+   "options": [
+    "på",
+    "i",
+    "om",
+    "ved"
+   ],
+   "tr": {
+    "es": "Nos vemos el lunes.",
+    "en": "We're meeting on Monday."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg har boet her ___ tre år.",
+   "answer": [
+    "i"
+   ],
+   "options": [
+    "i",
+    "på",
+    "for",
+    "om"
+   ],
+   "tr": {
+    "es": "Llevo tres años viviendo aquí.",
+    "en": "I've lived here for three years."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Toget kører ___ fem minutter.",
+   "answer": [
+    "om"
+   ],
+   "options": [
+    "om",
+    "til",
+    "på",
+    "efter"
+   ],
+   "tr": {
+    "es": "El tren sale dentro de cinco minutos.",
+    "en": "The train leaves in five minutes."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Han arbejder ___ et hospital.",
+   "answer": [
+    "på"
+   ],
+   "options": [
+    "på",
+    "i",
+    "til",
+    "af"
+   ],
+   "tr": {
+    "es": "Trabaja en un hospital.",
+    "en": "He works at a hospital."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg venter ___ bussen.",
+   "answer": [
+    "på"
+   ],
+   "options": [
+    "på",
+    "for",
+    "til",
+    "efter"
+   ],
+   "tr": {
+    "es": "Espero el autobús.",
+    "en": "I'm waiting for the bus."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Hun er god ___ matematik.",
+   "answer": [
+    "til"
+   ],
+   "options": [
+    "til",
+    "for",
+    "på",
+    "med"
+   ],
+   "tr": {
+    "es": "Se le dan bien las matemáticas.",
+    "en": "She is good at maths."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg er interesseret ___ musik.",
+   "answer": [
+    "i"
+   ],
+   "options": [
+    "i",
+    "på",
+    "for",
+    "til"
+   ],
+   "tr": {
+    "es": "Me interesa la música.",
+    "en": "I'm interested in music."
+   }
+  }
+ ]
 }

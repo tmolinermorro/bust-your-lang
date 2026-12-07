@@ -1,123 +1,225 @@
 {
-  "title": {
-    "es": "Preposiciones",
-    "en": "Prepositions",
-    "da": "Præpositioner"
-  },
-  "theory": {
-    "da": [
-      "A = til (retning): voy a Madrid. En = i / på: vivo en Dinamarca. De = fra / af: soy de España.",
-      "Por = på grund af, gennem: gracias por tu ayuda. Para = for at, til: un cuchillo para cortar el pan.",
-      "Con = med: café con leche. “A” kommer også foran personer som direkte objekt: veo a Ana."
-    ],
-    "en": [
-      "A = to (direction): voy a Madrid. En = in / on: vivo en Dinamarca. De = from / of: soy de España.",
-      "Por = because of, through: gracias por tu ayuda. Para = in order to, for: un cuchillo para cortar el pan.",
-      "Con = with: café con leche. “A” also goes before people as a direct object: veo a Ana."
-    ]
-  },
-  "exercises": [
-    {
-      "type": "fill",
-      "sentence": "Voy ___ Madrid mañana.",
-      "answer": [
-        "a"
-      ],
-      "tr": {
-        "da": "Jeg tager til Madrid i morgen.",
-        "en": "I am going to Madrid tomorrow."
-      },
-      "options": [
-        "a",
-        "en",
-        "de",
-        "con"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Vivo ___ Dinamarca.",
-      "answer": [
-        "en"
-      ],
-      "tr": {
-        "da": "Jeg bor i Danmark.",
-        "en": "I live in Denmark."
-      },
-      "options": [
-        "en",
-        "a",
-        "de",
-        "para"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Soy ___ España.",
-      "answer": [
-        "de"
-      ],
-      "tr": {
-        "da": "Jeg er fra Spanien.",
-        "en": "I am from Spain."
-      },
-      "options": [
-        "de",
-        "en",
-        "a",
-        "con"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Gracias ___ tu ayuda.",
-      "answer": [
-        "por"
-      ],
-      "tr": {
-        "da": "Tak for din hjælp.",
-        "en": "Thanks for your help."
-      },
-      "options": [
-        "por",
-        "para",
-        "a",
-        "en"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Necesito un cuchillo ___ cortar el pan.",
-      "answer": [
-        "para"
-      ],
-      "tr": {
-        "da": "Jeg har brug for en kniv til at skære brødet.",
-        "en": "I need a knife to cut the bread."
-      },
-      "options": [
-        "para",
-        "por",
-        "de",
-        "con"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Un café ___ leche, por favor.",
-      "answer": [
-        "con"
-      ],
-      "tr": {
-        "da": "En kaffe med mælk, tak.",
-        "en": "A coffee with milk, please."
-      },
-      "options": [
-        "con",
-        "sin",
-        "por",
-        "para"
-      ]
-    }
+ "title": {
+  "es": "Preposiciones",
+  "en": "Prepositions",
+  "da": "Præpositioner"
+ },
+ "theory": {
+  "da": [
+   "A = til (retning): voy a Madrid. En = i / på: vivo en Dinamarca. De = fra / af: soy de España.",
+   "Por = på grund af, gennem: gracias por tu ayuda. Para = for at, til: un cuchillo para cortar el pan.",
+   "Con = med: café con leche. “A” kommer også foran personer som direkte objekt: veo a Ana."
+  ],
+  "en": [
+   "A = to (direction): voy a Madrid. En = in / on: vivo en Dinamarca. De = from / of: soy de España.",
+   "Por = because of, through: gracias por tu ayuda. Para = in order to, for: un cuchillo para cortar el pan.",
+   "Con = with: café con leche. “A” also goes before people as a direct object: veo a Ana."
   ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "Voy ___ Madrid mañana.",
+   "answer": [
+    "a"
+   ],
+   "tr": {
+    "da": "Jeg tager til Madrid i morgen.",
+    "en": "I am going to Madrid tomorrow."
+   },
+   "options": [
+    "a",
+    "en",
+    "de",
+    "con"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Vivo ___ Dinamarca.",
+   "answer": [
+    "en"
+   ],
+   "tr": {
+    "da": "Jeg bor i Danmark.",
+    "en": "I live in Denmark."
+   },
+   "options": [
+    "en",
+    "a",
+    "de",
+    "para"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Soy ___ España.",
+   "answer": [
+    "de"
+   ],
+   "tr": {
+    "da": "Jeg er fra Spanien.",
+    "en": "I am from Spain."
+   },
+   "options": [
+    "de",
+    "en",
+    "a",
+    "con"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Gracias ___ tu ayuda.",
+   "answer": [
+    "por"
+   ],
+   "tr": {
+    "da": "Tak for din hjælp.",
+    "en": "Thanks for your help."
+   },
+   "options": [
+    "por",
+    "para",
+    "a",
+    "en"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Necesito un cuchillo ___ cortar el pan.",
+   "answer": [
+    "para"
+   ],
+   "tr": {
+    "da": "Jeg har brug for en kniv til at skære brødet.",
+    "en": "I need a knife to cut the bread."
+   },
+   "options": [
+    "para",
+    "por",
+    "de",
+    "con"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Un café ___ leche, por favor.",
+   "answer": [
+    "con"
+   ],
+   "tr": {
+    "da": "En kaffe med mælk, tak.",
+    "en": "A coffee with milk, please."
+   },
+   "options": [
+    "con",
+    "sin",
+    "por",
+    "para"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "El tren sale ___ las ocho.",
+   "answer": [
+    "a"
+   ],
+   "options": [
+    "a",
+    "en",
+    "de",
+    "con"
+   ],
+   "tr": {
+    "da": "Toget kører klokken otte.",
+    "en": "The train leaves at eight."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Paseamos ___ el parque.",
+   "answer": [
+    "por"
+   ],
+   "options": [
+    "por",
+    "para",
+    "a",
+    "de"
+   ],
+   "tr": {
+    "da": "Vi går en tur i parken.",
+    "en": "We walk through the park."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Este regalo es ___ ti.",
+   "answer": [
+    "para"
+   ],
+   "options": [
+    "para",
+    "por",
+    "a",
+    "con"
+   ],
+   "tr": {
+    "da": "Den her gave er til dig.",
+    "en": "This present is for you."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Voy al trabajo ___ bicicleta.",
+   "answer": [
+    "en"
+   ],
+   "options": [
+    "en",
+    "con",
+    "por",
+    "a"
+   ],
+   "tr": {
+    "da": "Jeg cykler på arbejde.",
+    "en": "I go to work by bike."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Voy a la playa ___ mis amigos.",
+   "answer": [
+    "con"
+   ],
+   "options": [
+    "con",
+    "a",
+    "en",
+    "desde"
+   ],
+   "tr": {
+    "da": "Jeg tager til stranden med mine venner.",
+    "en": "I'm going to the beach with my friends."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Trabajo ___ lunes a viernes.",
+   "answer": [
+    "de"
+   ],
+   "options": [
+    "de",
+    "en",
+    "por",
+    "para"
+   ],
+   "tr": {
+    "da": "Jeg arbejder fra mandag til fredag.",
+    "en": "I work from Monday to Friday."
+   }
+  }
+ ]
 }

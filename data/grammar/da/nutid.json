@@ -1,97 +1,210 @@
 {
-  "title": {
-    "es": "Presente",
-    "en": "Present tense",
-    "da": "Nutid"
-  },
-  "theory": {
-    "es": [
-      "En danés el verbo no cambia según la persona: jeg, du, han, vi, I y de usan la misma forma.",
-      "La mayoría de los verbos añaden -er al infinitivo sin “at”: at spise → jeg spiser. Si el infinitivo ya acaba en -e, solo se añade -r: at bo → bor.",
-      "Muy frecuentes e irregulares: at være → er, at have → har, at kunne → kan, at ville → vil."
-    ],
-    "en": [
-      "In Danish the verb does not change with the person: jeg, du, han, vi, I and de all use the same form.",
-      "Most verbs add -er to the infinitive without “at”: at spise → jeg spiser. If the infinitive already ends in -e, just add -r: at bo → bor.",
-      "Very common irregular ones: at være → er, at have → har, at kunne → kan, at ville → vil."
-    ]
-  },
-  "exercises": [
-    {
-      "type": "fill",
-      "sentence": "Jeg ___ kaffe hver morgen. (at drikke)",
-      "answer": [
-        "drikker"
-      ],
-      "tr": {
-        "es": "Bebo café cada mañana.",
-        "en": "I drink coffee every morning."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "Vi ___ i Holstebro. (at bo)",
-      "answer": [
-        "bor"
-      ],
-      "tr": {
-        "es": "Vivimos en Holstebro.",
-        "en": "We live in Holstebro."
-      },
-      "options": [
-        "bor",
-        "boer",
-        "boede"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Hun ___ meget glad i dag. (at være)",
-      "answer": [
-        "er"
-      ],
-      "tr": {
-        "es": "Hoy ella está muy contenta.",
-        "en": "She is very happy today."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "De ___ en stor hund. (at have)",
-      "answer": [
-        "har"
-      ],
-      "tr": {
-        "es": "Ellos tienen un perro grande.",
-        "en": "They have a big dog."
-      }
-    },
-    {
-      "type": "fill",
-      "sentence": "Du ___ meget hurtigt. (at løbe)",
-      "answer": [
-        "løber"
-      ],
-      "tr": {
-        "es": "Corres muy rápido.",
-        "en": "You run very fast."
-      },
-      "options": [
-        "løber",
-        "løb",
-        "løbr"
-      ]
-    },
-    {
-      "type": "fill",
-      "sentence": "Jeg ___ godt tale dansk. (at kunne)",
-      "answer": [
-        "kan"
-      ],
-      "tr": {
-        "es": "Sé hablar danés.",
-        "en": "I can speak Danish."
-      }
-    }
+ "title": {
+  "es": "Presente",
+  "en": "Present tense",
+  "da": "Nutid"
+ },
+ "theory": {
+  "es": [
+   "En danés el verbo no cambia según la persona: jeg, du, han, vi, I y de usan la misma forma.",
+   "La mayoría de los verbos añaden -er al infinitivo sin “at”: at spise → jeg spiser. Si el infinitivo ya acaba en -e, solo se añade -r: at bo → bor.",
+   "Muy frecuentes e irregulares: at være → er, at have → har, at kunne → kan, at ville → vil."
+  ],
+  "en": [
+   "In Danish the verb does not change with the person: jeg, du, han, vi, I and de all use the same form.",
+   "Most verbs add -er to the infinitive without “at”: at spise → jeg spiser. If the infinitive already ends in -e, just add -r: at bo → bor.",
+   "Very common irregular ones: at være → er, at have → har, at kunne → kan, at ville → vil."
   ]
+ },
+ "exercises": [
+  {
+   "type": "fill",
+   "sentence": "Jeg ___ kaffe hver morgen. (at drikke)",
+   "answer": [
+    "drikker"
+   ],
+   "tr": {
+    "es": "Bebo café cada mañana.",
+    "en": "I drink coffee every morning."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Vi ___ i Holstebro. (at bo)",
+   "answer": [
+    "bor"
+   ],
+   "tr": {
+    "es": "Vivimos en Holstebro.",
+    "en": "We live in Holstebro."
+   },
+   "options": [
+    "bor",
+    "boer",
+    "boede"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Hun ___ meget glad i dag. (at være)",
+   "answer": [
+    "er"
+   ],
+   "tr": {
+    "es": "Hoy ella está muy contenta.",
+    "en": "She is very happy today."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "De ___ en stor hund. (at have)",
+   "answer": [
+    "har"
+   ],
+   "tr": {
+    "es": "Ellos tienen un perro grande.",
+    "en": "They have a big dog."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Du ___ meget hurtigt. (at løbe)",
+   "answer": [
+    "løber"
+   ],
+   "tr": {
+    "es": "Corres muy rápido.",
+    "en": "You run very fast."
+   },
+   "options": [
+    "løber",
+    "løb",
+    "løbr"
+   ]
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg ___ godt tale dansk. (at kunne)",
+   "answer": [
+    "kan"
+   ],
+   "tr": {
+    "es": "Sé hablar danés.",
+    "en": "I can speak Danish."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Han ___ i en bank. (at arbejde)",
+   "answer": [
+    "arbejder"
+   ],
+   "options": [
+    "arbejder",
+    "arbejde",
+    "arbejdede"
+   ],
+   "tr": {
+    "es": "Trabaja en un banco.",
+    "en": "He works in a bank."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Vi ___ fjernsyn om aftenen. (at se)",
+   "answer": [
+    "ser"
+   ],
+   "options": [
+    "ser",
+    "seer",
+    "så"
+   ],
+   "tr": {
+    "es": "Vemos la televisión por la noche.",
+    "en": "We watch TV in the evening."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Hvad ___ du? (at hedde)",
+   "answer": [
+    "hedder"
+   ],
+   "options": [
+    "hedder",
+    "hed",
+    "hede"
+   ],
+   "tr": {
+    "es": "¿Cómo te llamas?",
+    "en": "What's your name?"
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Børnene ___ i skole. (at gå)",
+   "answer": [
+    "går"
+   ],
+   "options": [
+    "går",
+    "gik",
+    "gå"
+   ],
+   "tr": {
+    "es": "Los niños van al colegio.",
+    "en": "The children go to school."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Hun ___ to sprog. (at tale)",
+   "answer": [
+    "taler"
+   ],
+   "options": [
+    "taler",
+    "tale",
+    "talte"
+   ],
+   "tr": {
+    "es": "Habla dos idiomas.",
+    "en": "She speaks two languages."
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "___ du dansk? (at forstå)",
+   "answer": [
+    "Forstår",
+    "forstår"
+   ],
+   "options": [
+    "Forstår",
+    "Forstå",
+    "Forstod"
+   ],
+   "tr": {
+    "es": "¿Entiendes danés?",
+    "en": "Do you understand Danish?"
+   }
+  },
+  {
+   "type": "fill",
+   "sentence": "Jeg ___ ofte mine forældre. (at besøge)",
+   "answer": [
+    "besøger"
+   ],
+   "options": [
+    "besøger",
+    "besøge",
+    "besøgte"
+   ],
+   "tr": {
+    "es": "Visito a menudo a mis padres.",
+    "en": "I often visit my parents."
+   }
+  }
+ ]
 }
