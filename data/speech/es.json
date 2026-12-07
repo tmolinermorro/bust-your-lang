@@ -1,0 +1,329 @@
+{
+ "sounds": [
+  {
+   "id": "vocales",
+   "title": {
+    "da": "De fem rene vokaler",
+    "en": "The five pure vowels"
+   },
+   "ipa": "[a] [e] [i] [o] [u]",
+   "how": {
+    "da": [
+     "Spansk har kun fem vokaler: a, e, i, o, u. De er korte og klare og glider aldrig over i en anden vokal.",
+     "Også trykløse vokaler udtales fuldt ud: «casa» er «ka-sa», ikke «ka-se». Det svage danske e i «gade» findes ikke på spansk.",
+     "o og u er altid runde, og e er aldrig så åben som dansk æ."
+    ],
+    "en": [
+     "Spanish has only five vowels: a, e, i, o, u. They are short and clear and never glide into another vowel: «no» is never «now» or «noh-oo».",
+     "Unstressed vowels keep their full sound: «casa» is «ka-sa», never «ka-suh». The weak English «uh» does not exist.",
+     "Keep your jaw and lips still from the start to the end of each vowel."
+    ]
+   },
+   "words": [
+    "casa",
+    "mesa",
+    "piso",
+    "todo",
+    "luna",
+    "pelota"
+   ],
+   "sentence": {
+    "t": "Ana come una pera.",
+    "tr": {
+     "da": "Ana spiser en pære.",
+     "en": "Ana is eating a pear."
+    }
+   },
+   "pairs": [
+    [
+     "peso",
+     "piso"
+    ],
+    [
+     "mesa",
+     "misa"
+    ],
+    [
+     "pala",
+     "pela"
+    ]
+   ]
+  },
+  {
+   "id": "r-rr",
+   "title": {
+    "da": "r og rr",
+    "en": "r and rr"
+   },
+   "ipa": "[ɾ] [r]",
+   "how": {
+    "da": [
+     "Spansk r laves med tungespidsen, aldrig i halsen som den danske r.",
+     "Et enkelt r mellem vokaler (pero, caro) er ét hurtigt slag med tungespidsen bag overtænderne, næsten som et meget hurtigt d.",
+     "rr, og r i starten af et ord eller efter n, l og s (rosa, Enrique), ruller: tungespidsen vibrerer flere gange. Øv dig fra «tr» og «dr» (tres, padre) og forlæng lyden. «pero» betyder «men», «perro» betyder «hund»."
+    ],
+    "en": [
+     "Spanish r is made with the tip of the tongue, never in the throat.",
+     "A single r between vowels (pero, caro) is one quick tap of the tongue tip behind the upper teeth, like the «tt» of American English «butter».",
+     "rr, and r at the start of a word or after n, l and s (rosa, Enrique), is trilled: the tongue tip vibrates several times. Practise from «tr» and «dr» (tres, padre) and stretch the sound. «pero» means «but» and «perro» means «dog»."
+    ]
+   },
+   "words": [
+    "pero",
+    "perro",
+    "rosa",
+    "tres",
+    "caro",
+    "carro"
+   ],
+   "sentence": {
+    "t": "El perro de Rosa corre rápido.",
+    "tr": {
+     "da": "Rosas hund løber hurtigt.",
+     "en": "Rosa's dog runs fast."
+    }
+   },
+   "pairs": [
+    [
+     "pero",
+     "perro"
+    ],
+    [
+     "caro",
+     "carro"
+    ],
+    [
+     "coro",
+     "corro"
+    ]
+   ]
+  },
+  {
+   "id": "jota",
+   "title": {
+    "da": "j og g foran e og i",
+    "en": "j, and g before e or i"
+   },
+   "ipa": "[x]",
+   "how": {
+    "da": [
+     "j (jamón) og g foran e og i (gente, girar) er en hæs lyd bagerst i munden: luften gnider mod den bløde gane, som i tysk «Bach».",
+     "Lyden findes ikke på dansk. Begynd med et dansk h og løft tungeryggen mod ganen, så luften skraber lidt.",
+     "I store dele af Spanien er den kraftig; i Latinamerika og på De Kanariske Øer er den ofte blødere, næsten som et h. Begge dele er korrekte."
+    ],
+    "en": [
+     "j (jamón) and g before e and i (gente, girar) are a rough sound at the back of the mouth: air rubs against the soft palate, as in Scottish «loch» or German «Bach».",
+     "Start from an English h and raise the back of your tongue until the air scrapes a little.",
+     "It is strong in much of Spain and softer, almost an h, in Latin America and the Canary Islands. Both are correct."
+    ]
+   },
+   "words": [
+    "jamón",
+    "gente",
+    "ajo",
+    "hijo",
+    "jefe"
+   ],
+   "sentence": {
+    "t": "Juan juega en el jardín.",
+    "tr": {
+     "da": "Juan leger i haven.",
+     "en": "Juan is playing in the garden."
+    }
+   },
+   "pairs": [
+    [
+     "gota",
+     "jota"
+    ],
+    [
+     "higo",
+     "hijo"
+    ]
+   ]
+  },
+  {
+   "id": "zeta",
+   "title": {
+    "da": "z og c foran e og i",
+    "en": "z, and c before e or i"
+   },
+   "ipa": "[θ] / [s]",
+   "how": {
+    "da": [
+     "I det meste af Spanien siges z og c foran e og i (zapato, cine) med tungespidsen mellem tænderne, som engelsk «th» i «think», bare lidt kraftigere.",
+     "I Latinamerika, på De Kanariske Øer og i dele af Sydspanien siger man s i stedet (seseo). Begge udtaler er korrekte; vælg én og hold dig til den.",
+     "Med th-udtalen er «casa» (hus) og «caza» (jagt) to forskellige ord."
+    ],
+    "en": [
+     "In most of Spain, z and c before e and i (zapato, cine) are said with the tongue tip between the teeth, like English «th» in «think», only a little stronger.",
+     "In Latin America, the Canary Islands and parts of southern Spain people say s instead (seseo). Both are correct; pick one and stick to it.",
+     "With the th sound, «casa» (house) and «caza» (hunting) are different words."
+    ]
+   },
+   "words": [
+    "zapato",
+    "cine",
+    "cerveza",
+    "gracias",
+    "azul"
+   ],
+   "sentence": {
+    "t": "Gracias por la cena.",
+    "tr": {
+     "da": "Tak for maden.",
+     "en": "Thanks for dinner."
+    }
+   },
+   "pairs": [
+    [
+     "casa",
+     "caza"
+    ],
+    [
+     "coser",
+     "cocer"
+    ],
+    [
+     "sien",
+     "cien"
+    ]
+   ]
+  },
+  {
+   "id": "bdg",
+   "title": {
+    "da": "b, v, d og g mellem vokaler",
+    "en": "b, v, d and g between vowels"
+   },
+   "ipa": "[β] [ð] [ɣ]",
+   "how": {
+    "da": [
+     "b og v er den samme lyd på spansk: «vaca» og «baca» lyder ens. Lav et b; bid ikke i underlæben som ved dansk v.",
+     "Mellem vokaler bliver b, d og g bløde: læberne og tungen lukker ikke helt. I «cada» og «nada» rører tungespidsen let overtænderne, tæt på engelsk «the». Det er ikke det danske bløde d, hvor tungen ligger lavt.",
+     "I starten af en sætning og efter m og n er de hårde: «bueno», «un vino», «donde»."
+    ],
+    "en": [
+     "b and v are the same sound in Spanish: «vaca» and «baca» sound alike. Make a b; never bite your lower lip as for English v.",
+     "Between vowels, b, d and g soften: the lips or tongue do not close completely. In «cada» and «nada» the d is close to the «th» of English «the».",
+     "At the start of a phrase and after m or n they are hard: «bueno», «un vino», «donde»."
+    ]
+   },
+   "words": [
+    "vino",
+    "bebé",
+    "cada",
+    "nada",
+    "lago",
+    "agua"
+   ],
+   "sentence": {
+    "t": "Todo el día bebo agua.",
+    "tr": {
+     "da": "Jeg drikker vand hele dagen.",
+     "en": "I drink water all day."
+    }
+   },
+   "pairs": []
+  },
+  {
+   "id": "palatales",
+   "title": {
+    "da": "ñ, ll, y og ch",
+    "en": "ñ, ll, y and ch"
+   },
+   "ipa": "[ɲ] [ʝ] [tʃ]",
+   "how": {
+    "da": [
+     "ñ er n og j på én gang: tryk midten af tungen mod ganen, som «nj» i «Sonja», men som én lyd: «niño», «España».",
+     "ll og y lyder i dag ens de fleste steder, som et kraftigt dansk j: «calle», «yo». I Argentina og Uruguay lyder de ofte som «sj».",
+     "ch er som engelsk «ch» i «church», aldrig som dansk «sj»: «mucho», «chico»."
+    ],
+    "en": [
+     "ñ is n and y at the same time: press the middle of your tongue against the roof of your mouth, like «ny» in «canyon»: «niño», «España».",
+     "ll and y sound the same in most places today, like a strong English y: «calle», «yo». In Argentina and Uruguay they often sound like «sh».",
+     "ch is like English «ch» in «church»: «mucho», «chico»."
+    ]
+   },
+   "words": [
+    "niño",
+    "España",
+    "mañana",
+    "calle",
+    "yo",
+    "mucho"
+   ],
+   "sentence": {
+    "t": "Mañana llueve mucho.",
+    "tr": {
+     "da": "I morgen regner det meget.",
+     "en": "It will rain a lot tomorrow."
+    }
+   },
+   "pairs": [
+    [
+     "cana",
+     "caña"
+    ],
+    [
+     "pena",
+     "peña"
+    ]
+   ]
+  },
+  {
+   "id": "acento",
+   "title": {
+    "da": "Trykket",
+    "en": "Word stress"
+   },
+   "ipa": "",
+   "how": {
+    "da": [
+     "Hvert spansk ord har én stavelse med tryk, og trykket kan ændre betydningen: «papa» (kartoffel) og «papá» (far), «hablo» (jeg taler) og «habló» (han talte).",
+     "Ender ordet på vokal, n eller s, ligger trykket på næstsidste stavelse (casa, hablan); ellers på sidste (hablar, ciudad). Accenttegnet viser undtagelserne: café, árbol, música.",
+     "Spansk har en jævn rytme, hvor stavelserne er omtrent lige lange. Undgå at sluge de trykløse stavelser."
+    ],
+    "en": [
+     "Every Spanish word has one stressed syllable, and stress can change the meaning: «papa» (potato) and «papá» (dad), «hablo» (I speak) and «habló» (he spoke).",
+     "Words ending in a vowel, n or s are stressed on the second-to-last syllable (casa, hablan); others on the last (hablar, ciudad). The written accent marks the exceptions: café, árbol, música.",
+     "Spanish has an even rhythm, with syllables of roughly equal length. Do not swallow the unstressed ones."
+    ]
+   },
+   "words": [
+    "café",
+    "árbol",
+    "música",
+    "teléfono",
+    "ciudad"
+   ],
+   "sentence": {
+    "t": "Mi papá habló por teléfono.",
+    "tr": {
+     "da": "Min far talte i telefon.",
+     "en": "My dad spoke on the phone."
+    }
+   },
+   "pairs": [
+    [
+     "papa",
+     "papá"
+    ],
+    [
+     "hablo",
+     "habló"
+    ],
+    [
+     "esta",
+     "está"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Instituto Cervantes, Plan Curricular: pronunciación A1–A2",
+   "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm"
+  }
+ ]
+}

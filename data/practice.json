@@ -1,6 +1,20 @@
 {
  "categories": [
   {
+   "id": "pron",
+   "kind": "pron",
+   "title": {
+    "es": "Pronunciación",
+    "en": "Pronunciation",
+    "da": "Udtale"
+   },
+   "desc": {
+    "es": "Sonidos difíciles: cómo se hacen, escuchar parejas de palabras y decirlas en voz alta.",
+    "en": "Difficult sounds: how to make them, telling word pairs apart by ear, and saying them out loud.",
+    "da": "Svære lyde: hvordan man laver dem, at høre forskel på ordpar og at sige dem højt."
+   }
+  },
+  {
    "id": "verbs",
    "title": {
     "es": "Conjugaciones verbales",

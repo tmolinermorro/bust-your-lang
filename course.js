@@ -50,6 +50,12 @@ const CS = {
     none_here: x => `No te quedan lecciones nuevas de ${x} con tus temas. Añade temas en «Más temas», repasa niveles anteriores o practica con la conversación con IA.`,
     music: 'Bonus de música', music_d: 'Listas de canciones en el idioma que estás aprendiendo.',
     pr_s: 'Elige un tema. Cada ronda son unos doce ejercicios de tipos distintos.', theory: 'Teoría', pr_done: '¡Ronda terminada!', pr_done_s: 'La práctica libre no cambia tu repaso, pero el tiempo cuenta para tu objetivo.', again: 'Otra ronda', n_ex: 'ejercicios', words_lvl: x => `Hasta ${x}`,
+    q_speak: 'Dilo en voz alta', mic: 'Pulsa el micrófono y habla', listening: 'Te escucho…', heard: x => `He entendido: «${x}»`, not_heard: 'No te he oído bien. Prueba otra vez.',
+    speak_ok: 'Se te entiende perfectamente', speak_try: 'Casi. Repítelo o sigue adelante.', skip: 'Saltar', skip_speak: 'Ahora no puedo hablar',
+    speak_note: 'El reconocimiento de voz lo hace tu navegador; en Chrome, el audio pasa por los servidores de Google.', mic_denied: 'Sin acceso al micrófono. Permítelo en el navegador o salta el ejercicio.',
+    rec: 'Pulsa el micrófono, graba y compárate', recording: 'Grabando… pulsa otra vez para parar', rec_note: 'Tu navegador no reconoce voz: grábate, escúchate y compara con el modelo. La grabación no sale de tu dispositivo.',
+    play_me: 'Escúchate', self_q: '¿Se parece al modelo?', self_ok: 'Me ha salido bien', self_again: 'Lo repito',
+    q_hear: '¿Qué palabra oyes?', how: 'Pronunciación', s_speak: 'Ejercicios de habla', pron: 'Pronunciación', pron_d: 'Sonidos difíciles: cómo se hacen, escuchar parejas de palabras y decirlas en voz alta.',
     no_voice: 'Este dispositivo no tiene voz para este idioma: el audio sonará con otra voz o no sonará.', lesson_n: n => `${n} ejercicios`
   },
   en: {
@@ -97,6 +103,12 @@ const CS = {
     none_here: x => `No new ${x} lessons left in your topics. Add topics under "More topics", review earlier levels or practise with the AI conversation.`,
     music: 'Music bonus', music_d: 'Playlists in the language you are learning.',
     pr_s: 'Pick a topic. Each round has about twelve exercises of different kinds.', theory: 'Theory', pr_done: 'Round complete!', pr_done_s: "Free practice doesn't change your review, but the time counts towards your goal.", again: 'Another round', n_ex: 'exercises', words_lvl: x => `Up to ${x}`,
+    q_speak: 'Say it out loud', mic: 'Tap the microphone and speak', listening: 'Listening…', heard: x => `I heard: «${x}»`, not_heard: "I didn't catch that. Try again.",
+    speak_ok: 'Perfectly clear', speak_try: 'Nearly. Say it again or move on.', skip: 'Skip', skip_speak: "I can't speak right now",
+    speak_note: 'Your browser does the speech recognition; in Chrome the audio goes through Google servers.', mic_denied: 'No microphone access. Allow it in your browser or skip the exercise.',
+    rec: 'Tap the microphone, record yourself and compare', recording: 'Recording… tap again to stop', rec_note: "Your browser can't recognise speech: record yourself, listen and compare with the model. The recording stays on your device.",
+    play_me: 'Play my recording', self_q: 'Does it sound like the model?', self_ok: 'I got it right', self_again: 'Try again',
+    q_hear: 'Which word do you hear?', how: 'Pronunciation', s_speak: 'Speaking exercises', pron: 'Pronunciation', pron_d: 'Difficult sounds: how to make them, telling word pairs apart by ear, and saying them out loud.',
     no_voice: 'This device has no voice for this language, so audio may use another voice or stay silent.', lesson_n: n => `${n} exercises`
   },
   da: {
@@ -144,6 +156,12 @@ const CS = {
     none_here: x => `Der er ikke flere nye ${x}-lektioner i dine emner. Tilføj emner under «Flere emner», repeter tidligere niveauer, eller øv dig med samtalen med AI.`,
     music: 'Musikbonus', music_d: 'Playlister på det sprog, du lærer.',
     pr_s: 'Vælg et emne. Hver runde har omkring tolv øvelser af forskellig slags.', theory: 'Teori', pr_done: 'Runden er klaret!', pr_done_s: 'Fri træning ændrer ikke din repetition, men tiden tæller med i dit mål.', again: 'En runde til', n_ex: 'øvelser', words_lvl: x => `Op til ${x}`,
+    q_speak: 'Sig det højt', mic: 'Tryk på mikrofonen og tal', listening: 'Jeg lytter…', heard: x => `Jeg hørte: «${x}»`, not_heard: 'Jeg hørte det ikke. Prøv igen.',
+    speak_ok: 'Helt tydeligt', speak_try: 'Næsten. Sig det igen, eller gå videre.', skip: 'Spring over', skip_speak: 'Jeg kan ikke tale lige nu',
+    speak_note: 'Din browser står for talegenkendelsen; i Chrome går lyden gennem Googles servere.', mic_denied: 'Ingen adgang til mikrofonen. Giv adgang i browseren, eller spring øvelsen over.',
+    rec: 'Tryk på mikrofonen, optag dig selv og sammenlign', recording: 'Optager… tryk igen for at stoppe', rec_note: 'Din browser kan ikke genkende tale: optag dig selv, lyt og sammenlign med forbilledet. Optagelsen bliver på din enhed.',
+    play_me: 'Hør dig selv', self_q: 'Lyder det som forbilledet?', self_ok: 'Det gik godt', self_again: 'Prøv igen',
+    q_hear: 'Hvilket ord hører du?', how: 'Udtale', s_speak: 'Taleøvelser', pron: 'Udtale', pron_d: 'Svære lyde: hvordan man laver dem, at høre forskel på ordpar og at sige dem højt.',
     no_voice: 'Denne enhed har ingen stemme til sproget, så lyden bruger måske en anden stemme eller er tavs.', lesson_n: n => `${n} øvelser`
   }
 };
@@ -205,6 +223,69 @@ function say(text) {
     speechSynthesis.speak(u);
   });
 }
+/* ---------- speaking: speech recognition, or recording and self-check ---------- */
+const SREC = window.SpeechRecognition || window.webkitSpeechRecognition;
+const canRec = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+const speakOn = () => C.speak !== false && !(sess && sess.noSpeak) && (!!SREC || canRec());
+let srec = null, mrec = null;
+function stopMic() {
+  safe(() => { if (srec) srec.abort(); }); srec = null;
+  safe(() => { if (mrec && mrec.state !== 'inactive') mrec.stop(); });
+}
+const pnorm = t => fold(t).replace(/[-–—()]/g, ' ').replace(/\s+/g, ' ').trim();
+function heardOk(target, alts) {
+  const a = pnorm(target);
+  return alts.some(h => { const b = pnorm(h); return b === a || (a.length > 5 && lev(a, b) / a.length <= .2); });
+}
+const MIC = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+function micGo() {
+  if (answered || !cur || cur.t !== 'speak') return;
+  const out = document.getElementById('cheard'), btn = document.getElementById('cmic');
+  if (!out || !btn) return;
+  if (!SREC) return recordGo(out, btn);
+  if (srec) return stopMic();
+  safe(() => speechSynthesis.cancel());
+  const r = new SREC(), my = tok; let got = false;
+  srec = r; r.lang = VOICE[TO]; r.interimResults = false; r.maxAlternatives = 5; r.continuous = false;
+  btn.classList.add('on'); out.textContent = c('listening');
+  r.onresult = e => { got = true; if (my !== tok) return; spoke([...e.results[0]].map(x => x.transcript)); };
+  r.onerror = e => { if (my !== tok) return; out.textContent = /not-allowed|service-not-allowed|audio-capture/.test(e.error) ? c('mic_denied') : c('not_heard'); };
+  r.onend = () => { if (srec === r) srec = null; btn.classList.remove('on'); if (!got && my === tok && out.textContent === c('listening')) out.textContent = c('not_heard'); };
+  try { r.start(); } catch { srec = null; btn.classList.remove('on'); out.textContent = c('not_heard'); }
+}
+function spoke(alts) {
+  const out = document.getElementById('cheard'); st.tries = (st.tries || 0) + 1;
+  if (out) out.textContent = c('heard', alts[0] || '…');
+  if (heardOk(cur.text, alts)) return grade(true, cur.text, c('heard', alts[0]));
+  const h = document.querySelector('#cfb .c-hint'); if (h) h.textContent = c('speak_try');
+  const nb = document.querySelector('#cfb [data-c="next"]'); if (nb) nb.textContent = c('cont');
+}
+async function recordGo(out, btn) {
+  if (mrec && mrec.state === 'recording') return mrec.stop();
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { out.textContent = c('mic_denied'); return; }
+  const my = tok, chunks = [], m = new MediaRecorder(stream);
+  mrec = m; safe(() => speechSynthesis.cancel());
+  m.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+  m.onstop = () => {
+    stream.getTracks().forEach(t => t.stop()); btn.classList.remove('on'); if (mrec === m) mrec = null;
+    if (my !== tok || !chunks.length) return;
+    if (st.url) URL.revokeObjectURL(st.url);
+    st.url = URL.createObjectURL(new Blob(chunks, { type: m.mimeType || 'audio/webm' }));
+    out.textContent = c('self_q');
+    const box = document.getElementById('crec');
+    if (box) box.innerHTML = `<div class="c-row"><button class="chip" data-c="playme">${esc(c('play_me'))}</button>${spk(cur.text)}</div>
+      <div class="c-self"><button class="primary" data-c="selfok">${esc(c('self_ok'))}</button><button class="card" data-c="mic"><strong>${esc(c('self_again'))}</strong></button></div>`;
+  };
+  m.start(); btn.classList.add('on'); out.textContent = c('recording');
+  setTimeout(() => { if (m.state === 'recording' && my === tok) m.stop(); }, 8000);
+}
+// Speaking steps for a lesson: one sentence and one word, both in the target language.
+function speakSteps(W, S) {
+  const s = S.find(x => nwords(x[TO]) <= 9), w = W.find(x => nwords(x[TO]) <= 3 && x[TO].length > 3);
+  return [s && { t: 'speak', text: s[TO], tr: s[F] }, w && { t: 'speak', text: core(w[TO], TO), tr: w[F] }].filter(Boolean);
+}
+
 const MUTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 const muteBtn = () => `<button class="chip c-mute" data-c="mute" aria-pressed="${!soundOn()}" aria-label="${esc(c(soundOn() ? 'mute' : 'unmute'))}">${soundOn() ? SPK : MUTE}<span>${esc(c(soundOn() ? 'sound_on' : 'sound_off'))}</span></button>`;
 const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -360,6 +441,7 @@ function buildLesson(id, d) {
   steps.push({ t: 'match', ws: W.slice(5, 10) });
   some(W.map((_, i) => i).filter(i => nwords(W[i][TO]) <= 3), 2).forEach(i => steps.push({ t: 'write', ...w(i) }));
   S.slice(0, 2).forEach(s => steps.push({ t: 'order', sent: s, spool: S }));
+  steps.push(...speakSteps(W, S));
   if (S.length >= 3) steps.push({ t: 'sent', sent: S[2], spool: S });
   if (d.dialog) steps.push({ t: 'dialog', dialog: d.dialog });
   return steps;
@@ -413,7 +495,7 @@ function testNext() {
   if (nx >= 0 && nx < CODES.length && !sess.res[nx]) { sess.lvl = nx; testBlock(); return true; }
   return false;
 }
-function nextStep() { tok++; if (!Q.length) { if (sess.mode === 'test' && testNext()) return; return finish(); } cur = Q.shift(); answered = false; st = {}; renderStep(); }
+function nextStep() { tok++; stopMic(); if (!Q.length) { if (sess.mode === 'test' && testNext()) return; return finish(); } cur = Q.shift(); answered = false; st = {}; renderStep(); }
 
 const fbIdle = h => `<div class="c-fb" id="cfb"><span class="c-hint">${esc(h || '')}</span></div>`;
 const fbNext = (label, h) => `<div class="c-fb" id="cfb"><span class="c-hint">${esc(h || '')}</span><button class="primary" data-c="next">${esc(label)}</button></div>`;
@@ -424,6 +506,7 @@ const opt = (i, text) => `<button class="c-opt" data-c="opt" data-i="${i}"><kbd>
 function renderStep() {
   L = F;
   if (!soundOn() && cur.t === 'write') cur = { ...cur, t: spellable(cur.word[TO]) ? 'spell' : 'choice' };
+  if ((cur.t === 'speak' && !speakOn()) || (cur.t === 'hear' && (!soundOn() || !('speechSynthesis' in window)))) { sess.count++; return nextStep(); }
   const s = cur, wd = s.word, pct = sess.count / (sess.count + Q.length + 1) * 100;
   let body = '', fb = fbIdle(c('pick_one')), init = null;
   const cap = k => `<small>${esc(k)}</small>`;
@@ -460,6 +543,22 @@ function renderStep() {
     case 'sent':
       st.opts = mix(s.spool);
       body = `<div class="q">${cap(c('q_sent'))}<p>${esc(s.sent[F])}</p></div><div class="list">${st.opts.map((o, i) => opt(i, o[TO])).join('')}</div>`; break;
+    case 'speak':
+      body = `<div class="q c-present">${cap(c('q_speak'))}<p>${esc(s.text)} ${spk(s.text)}</p>${s.tr ? `<span class="hint">${esc(s.tr)}</span>` : ''}</div>
+        <div class="c-micbox"><button type="button" class="c-mic" id="cmic" data-c="mic" aria-label="${esc(c('mic'))}">${MIC}</button>
+        <p class="c-heard" id="cheard" aria-live="polite">${esc(SREC ? c('mic') : c('rec'))}</p>${SREC ? '' : '<div id="crec"></div>'}
+        <small class="c-mnote">${esc(SREC ? c('speak_note') : c('rec_note'))}</small></div>
+        <p class="c-nospeak"><button class="back" data-c="nospeak">${esc(c('skip_speak'))}</button></p>`;
+      fb = fbNext(c('skip')); init = () => say(s.text); break;
+    case 'hear':
+      st.opts = mix([0, 1]); st.right = s.pick;
+      body = `<div class="q">${cap(c('q_hear'))}<p>${spk(s.pair[s.pick], 'c-big')}</p></div><div class="list">${st.opts.map((o, i) => opt(i, s.pair[o])).join('')}</div>`;
+      init = () => say(s.pair[s.pick]); break;
+    case 'snote': {
+      const n = s.note;
+      body = `<div class="theory c-snd"><small>${esc(c('how'))}</small><h2>${esc(n.title)}${n.ipa ? ` <span class="c-ipa">${esc(n.ipa)}</span>` : ''}</h2>${n.lines.map(x => `<p>${esc(x)}</p>`).join('')}
+        <div class="c-ex">${n.words.map(w => `<span>${esc(w)} ${spk(w)}</span>`).join('')}</div></div>`;
+      fb = fbNext(c('gotit')); break; }
     case 'tip':
       body = `<div class="theory"><small>${esc(c('tip'))}</small><p>${esc(s.text)}</p></div>`; fb = fbNext(c('gotit')); break;
     case 'x': {
@@ -491,10 +590,10 @@ function renderStep() {
 
 function grade(ok, sol, note) {
   answered = true; lastOk = ok; const s = cur;
-  if (s.t !== 'match' && s.t !== 'dialog' && !s.retry) { sess.graded++; if (ok) sess.firstOk++; }
+  if (s.t !== 'match' && s.t !== 'dialog' && s.t !== 'speak' && !s.retry) { sess.graded++; if (ok) sess.firstOk++; }
   if (sess.mode === 'review' && !s.retry) srsUpdate(s.key, ok);
   if (sess.mode === 'test') { const r = sess.res[s.lvl] ||= { ok: 0, n: 0 }; r.n++; if (ok) r.ok++; if (r.n - r.ok >= 2) Q = []; }
-  else if (!ok) Q.push({ ...s, retry: true });
+  else if (!ok && s.t !== 'speak') Q.push({ ...s, retry: true });
   root.querySelectorAll('.c-body button:not([data-c="say"]),.c-body input').forEach(b => { b.disabled = true; });
   const tail = sess.mode === 'review' ? c('bad_r') : sess.mode === 'test' ? c('bad_t') : c('bad_l');
   setFb(ok ? `<div class="c-fb ok" id="cfb" role="status"><span class="c-msg"><strong>${esc(pickR(c('praise')))}</strong>${note ? `<small>${esc(note)}</small>` : ''}</span><button class="primary" data-c="cont">${esc(c('cont'))}</button></div>`
@@ -627,7 +726,7 @@ async function practiceHome() {
   const li = CO().level || 0;
   const cats = PR.categories.filter(k => k.kind || (k.sources[TO] || []).length);
   paint(`<button class="back" data-c="home">← ${esc(c('back'))}</button><h1>${esc(c('practice'))}</h1><p class="sub">${esc(c('pr_s'))}</p>
-    <div class="list">${cats.map(k => `<button class="card" data-c="prcat" data-v="${esc(k.id)}"><strong>${esc(k.title[L] || k.title.en)}</strong><small>${esc(k.desc[L] || k.desc.en)}${k.kind ? ' · ' + esc(c('words_lvl', CODES[li])) : ''}</small></button>`).join('')}</div>`);
+    <div class="list">${cats.map(k => `<button class="card" data-c="prcat" data-v="${esc(k.id)}"><strong>${esc(k.title[L] || k.title.en)}</strong><small>${esc(k.desc[L] || k.desc.en)}${k.kind && k.kind !== 'pron' ? ' · ' + esc(c('words_lvl', CODES[li])) : ''}</small></button>`).join('')}</div>`);
 }
 const fillGap = ex => ex.sentence.replace('___', ex.answer[0]).replace(/\s*\([^)]*\)\s*$/, '').trim();
 async function grammarItems(cat) {
@@ -664,6 +763,23 @@ function grammarSteps(items) {
     return { ...base, kind: 'choose', cap: c('q_sent'), sub: tr, opts: [full, ...some([...new Set(fulls.filter(f => f !== full))], 3)], sol: full, sayAfter: full };
   });
 }
+let SPD = {};
+// A pronunciation round: three sounds, each with its note, a listening pair and two things to say.
+async function pronSteps() {
+  SPD[TO] ||= await getJSON('data/speech/' + TO + '.json');
+  const all = SPD[TO].sounds.filter(x => !x.only || x.only === F && x.how[F]);
+  const steps = [];
+  some(all, 3).forEach(x => {
+    const note = { title: x.title[F] || x.title.en, ipa: x.ipa, lines: x.how[F] || x.how.en, words: x.words };
+    const th = { title: note.title, lines: note.lines };
+    steps.push({ t: 'snote', note, theory: th });
+    if (x.pairs.length) { const pr = pickR(x.pairs); steps.push({ t: 'hear', pair: pr, pick: Math.random() < .5 ? 0 : 1, sol: '', theory: th }); }
+    some(x.words, 1).forEach(w => steps.push({ t: 'speak', text: w, theory: th }));
+    steps.push({ t: 'speak', text: x.sentence.t, tr: x.sentence.tr[F], theory: th });
+  });
+  steps.forEach(st => { if (st.t === 'hear') st.sol = st.pair[st.pick]; });
+  return steps;
+}
 async function levelContent() {
   // Words and sentences from every topic up to the learner's level.
   const li = CO().level || 0, W = [], S = [];
@@ -676,7 +792,8 @@ async function startPractice(id) {
   try { PR ||= await getJSON('data/practice.json'); } catch { return courseHome(); }
   const cat = PR.categories.find(k => k.id === id); if (!cat) return practiceHome();
   let steps = [];
-  if (cat.kind === 'vocab') {
+  if (cat.kind === 'pron') steps = await pronSteps();
+  else if (cat.kind === 'vocab') {
     const { W } = await levelContent(), ws = some(W, 10), off = Math.floor(Math.random() * 4);
     steps = ws.map((word, i) => {
       const kinds = ['choice', 'pick']; if (spellable(word[TO])) kinds.push('spell'); if (nwords(word[TO]) <= 3) kinds.push('write');
@@ -699,6 +816,7 @@ function openSettings(confirmReset) {
   modal(`<h2>${esc(c('settings'))}</h2>
     <p class="c-lab">${esc(c('s_goal'))}</p><div class="c-row">${GOALS.map(g => `<button class="${C.ob.goal === g ? 'sel' : ''}" data-c="setgoal" data-v="${g}">${g} min</button>`).join('')}</div>
     <p class="c-lab">${esc(c('sound'))}</p><div class="c-row"><button class="${soundOn() ? 'sel' : ''}" data-c="setsound" data-v="1" aria-pressed="${soundOn()}">${esc(c('on'))}</button><button class="${soundOn() ? '' : 'sel'}" data-c="setsound" data-v="0" aria-pressed="${!soundOn()}">${esc(c('off'))}</button></div>
+    <p class="c-lab">${esc(c('s_speak'))}</p><div class="c-row"><button class="${C.speak !== false ? 'sel' : ''}" data-c="setspeak" data-v="1" aria-pressed="${C.speak !== false}">${esc(c('on'))}</button><button class="${C.speak !== false ? '' : 'sel'}" data-c="setspeak" data-v="0" aria-pressed="${C.speak === false}">${esc(c('off'))}</button></div>
     <p class="c-lab">${esc(c('s_level'))}</p><div class="c-row">${CODES.map((x, i) => `<button class="${(co.level || 0) === i ? 'sel' : ''}" data-c="setlevel" data-v="${i}">${x}</button>`).join('')}</div>
     <p class="c-lab">${esc(c('s_pair'))}</p><div class="c-row">${INDEX.pairs.map(p => `<button class="${p.id === C.pair ? 'sel' : ''}" data-c="setpair" data-v="${esc(p.id)}">${esc(p.label)}</button>`).join('')}</div>
     <p class="c-lab">${esc(c('s_topics'))}</p><div class="c-grid">${opts.map(m => `<button class="c-tog${co.chosen.includes(m.id) ? ' sel' : ''}${naAt(m, co.level || 0) ? ' c-na' : ''}" data-c="settog" data-v="${m.id}" aria-pressed="${co.chosen.includes(m.id)}">${esc(m.title[L])}<small>${esc(availAt(m, co.level || 0))}</small></button>`).join('')}</div>
@@ -733,6 +851,11 @@ document.addEventListener('click', e => {
     case 'home': return courseHome();
     case 'practice': return practiceHome();
     case 'prcat': return startPractice(v);
+    case 'mic': return micGo();
+    case 'playme': { if (st.url) safe(() => { const a = new Audio(st.url); a.play().catch(() => { }); }); return; }
+    case 'selfok': if (!answered && cur && cur.t === 'speak') return grade(true, cur.text); return;
+    case 'nospeak': stopMic(); sess.noSpeak = true; Q = Q.filter(x => x.t !== 'speak'); sess.count++; return nextStep();
+    case 'setspeak': C.speak = v === '1'; csave(); return openSettings();
     case 'music': return bonus(PAIR);
     case 'theory': { const th = cur && cur.theory; if (!th) return; return modal(`<h2>${esc(th.title)}</h2>${th.lines.map(x => `<p>${esc(x)}</p>`).join('')}<p><button class="primary" data-c="closeonly">${esc(c('gotit'))}</button></p>`); }
     case 'addtopic': CO().chosen.push(v); csave(); return courseHome();
@@ -747,7 +870,7 @@ document.addEventListener('click', e => {
     case 'next': sess.count++; return nextStep();
     case 'cont': if (lastOk || sess.mode === 'test') sess.count++; return nextStep();
     case 'quit': return modal(`<h2>${esc(c('quit_t'))}</h2><p>${esc(c({ lesson: 'quit_l', test: 'quit_x', practice: 'quit_p' }[sess.mode] || 'quit_r'))}</p><div class="c-row"><button data-c="quit2">${esc(c('quit_y'))}</button><button class="primary" data-c="closeonly">${esc(c('keep'))}</button></div>`);
-    case 'quit2': addTime(Math.min(1800, Math.round((Date.now() - sess.start) / 1000))); csave(); sess = null; tok++; safe(() => speechSynthesis.cancel()); return courseHome();
+    case 'quit2': stopMic(); addTime(Math.min(1800, Math.round((Date.now() - sess.start) / 1000))); csave(); sess = null; tok++; safe(() => speechSynthesis.cancel()); return courseHome();
     case 'closeonly': return closeModal();
     case 'settings': return openSettings();
     case 'setgoal': C.ob.goal = +v; csave(); return openSettings();
@@ -756,7 +879,7 @@ document.addEventListener('click', e => {
       C.sound = !soundOn(); csave();
       if (!soundOn()) safe(() => speechSynthesis.cancel());
       document.body.classList.toggle('c-muted', !soundOn());
-      if (!soundOn() && cur && cur.t === 'write' && !answered) return renderStep();
+      if (!soundOn() && cur && (cur.t === 'write' || cur.t === 'hear') && !answered) return renderStep();
       b.outerHTML = muteBtn(); return;
     }
     case 'setlevel': CO().level = +v; csave(); return openSettings();

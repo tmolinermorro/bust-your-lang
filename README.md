@@ -39,6 +39,14 @@ Each target language has a review sheet on claude.ai (BYL gennemgang dansk, BYL 
 
 A1–B2 vocabulary and grammar follow the Plan Curricular del Instituto Cervantes (Niveles de referencia, inventarios A1–B2); Danish and English follow the same concepts and still need native review. C1–C2 rely on the AI conversation; the placement test has C1–C2 items so that advanced learners are placed correctly.
 
+### Speaking and pronunciation
+
+- Every lesson ends with two "Say it out loud" steps: a lesson sentence and a word. Free practice has a **Pronunciation** category: each round takes three difficult sounds, each with a note on how to make it, a "which word do you hear?" pair, a word and a sentence to say.
+- Speech recognition is the browser's own (Web Speech API, `SpeechRecognition`): Chrome and Edge send the audio to their speech servers, Safari uses the system's. Where the browser has none (Firefox), the learner records themselves (`MediaRecorder`), listens back and compares with the model; that recording never leaves the device. The CSP allows `media-src 'self' blob:` for that playback.
+- Speaking steps do not count towards accuracy and are never marked wrong. "I can't speak right now" skips them for the session, and Settings > Speaking exercises turns them off. "Which word do you hear?" steps are skipped when sound is off.
+- Sound notes are in `data/speech/<target>.json`: `{ "id", "title": {lang}, "ipa", "how": {lang: [lines]}, "words": [...], "sentence": {"t", "tr": {lang}}, "pairs": [[a, b]], "only"?: "es" }`. `how` needs both interface languages that learn that target; `only` limits a note to learners with that interface language (for example "s + consonant" for Spanish speakers of English). Sources: lex.dk (Danish pronunciation and stød), the Plan Curricular del Instituto Cervantes (pronunciation A1–A2) and British Council TeachingEnglish (phonemic chart, minimal pairs).
+- The app reads aloud with the device's voices. If a device has no voice for the target language, the course home says so; install one in the system's speech settings (Windows: Time & language > Speech; macOS and iOS: Accessibility > Spoken Content; Android: Text-to-speech output) and restart the browser.
+
 ## Free practice
 
 From the course home: pick a category in `data/practice.json` and get a round of about twelve exercises. The kind of each exercise is chosen for you, mixed through the round:

@@ -1,0 +1,400 @@
+{
+ "sounds": [
+  {
+   "id": "th",
+   "title": {
+    "es": "Los sonidos de «th»",
+    "da": "«th»-lydene"
+   },
+   "ipa": "[θ] [ð]",
+   "how": {
+    "es": [
+     "Saca un poco la punta de la lengua entre los dientes y sopla. Sin voz es /θ/, como la z de «zapato» en España: «think», «three», «thank you».",
+     "Con voz, haciendo vibrar la garganta, es /ð/, parecida a la d suave de «nada»: «this», «mother», «weather».",
+     "Si dices t o d en su lugar, cambias la palabra: «three» (tres) y «tree» (árbol), «thin» y «tin», «they» y «day»."
+    ],
+    "da": [
+     "Stik tungespidsen en smule frem mellem tænderne og pust. Ustemt er det /θ/: «think», «three», «thank you».",
+     "Stemt, med stemmen på, er det /ð/: «this», «mother», «weather». Det er ikke det danske bløde d: tungen skal frem mellem tænderne.",
+     "Siger du t, d, f eller s i stedet, skifter ordet: «three» og «tree», «thin» og «tin», «they» og «day»."
+    ]
+   },
+   "words": [
+    "think",
+    "three",
+    "thank you",
+    "this",
+    "mother",
+    "weather"
+   ],
+   "sentence": {
+    "t": "I think they are there.",
+    "tr": {
+     "es": "Creo que están allí.",
+     "da": "Jeg tror, de er der."
+    }
+   },
+   "pairs": [
+    [
+     "three",
+     "tree"
+    ],
+    [
+     "thin",
+     "tin"
+    ],
+    [
+     "they",
+     "day"
+    ]
+   ]
+  },
+  {
+   "id": "ship-sheep",
+   "title": {
+    "es": "Vocales cortas y largas",
+    "da": "Korte og lange vokaler"
+   },
+   "ipa": "[ɪ] [iː]",
+   "how": {
+    "es": [
+     "El inglés distingue vocales cortas y relajadas de vocales largas y tensas. /iː/ (sheep, eat) es una i larga, con los labios estirados como al sonreír.",
+     "/ɪ/ (ship, it) es más corta y más abierta, entre la i y la e españolas, con la boca relajada.",
+     "Si las confundes, cambias la palabra: «ship» (barco) y «sheep» (oveja), «live» y «leave», «sit» y «seat»."
+    ],
+    "da": [
+     "Engelsk skelner mellem korte, afslappede og lange, spændte vokaler. /iː/ (sheep, eat) er et langt i med strakte læber.",
+     "/ɪ/ (ship, it) er kortere og mere åben, tæt på i'et i dansk «fisk».",
+     "Forveksler du dem, skifter ordet: «ship» og «sheep», «live» og «leave», «sit» og «seat»."
+    ]
+   },
+   "words": [
+    "ship",
+    "sheep",
+    "it",
+    "eat",
+    "sit",
+    "seat"
+   ],
+   "sentence": {
+    "t": "Please sit in this seat.",
+    "tr": {
+     "es": "Siéntate en este asiento, por favor.",
+     "da": "Sæt dig på denne plads."
+    }
+   },
+   "pairs": [
+    [
+     "ship",
+     "sheep"
+    ],
+    [
+     "live",
+     "leave"
+    ],
+    [
+     "sit",
+     "seat"
+    ]
+   ]
+  },
+  {
+   "id": "schwa",
+   "title": {
+    "es": "La vocal débil (schwa)",
+    "da": "Den svage vokal (schwa)"
+   },
+   "ipa": "[ə]",
+   "how": {
+    "es": [
+     "En inglés, las sílabas sin acento se reducen a una vocal débil y neutra, /ə/, como una e muy floja dicha sin mover la boca.",
+     "Por eso «banana» suena «b'naa-n'», «doctor» suena «dóc-t'r» y «about» suena «'baut».",
+     "Las palabras pequeñas también se debilitan en la frase: «a», «the», «to», «for», «of». Decirlas con todas sus vocales suena poco natural."
+    ],
+    "da": [
+     "På engelsk bliver trykløse stavelser til en svag, neutral vokal, /ə/, ligesom det tryksvage danske e i «gade».",
+     "«banana», «doctor» og «about» har alle denne lyd i de trykløse stavelser.",
+     "Små ord bliver også svage i sætningen: «a», «the», «to», «for», «of»."
+    ]
+   },
+   "words": [
+    "about",
+    "banana",
+    "doctor",
+    "problem",
+    "today"
+   ],
+   "sentence": {
+    "t": "I want a cup of tea.",
+    "tr": {
+     "es": "Quiero una taza de té.",
+     "da": "Jeg vil gerne have en kop te."
+    }
+   },
+   "pairs": []
+  },
+  {
+   "id": "v-w",
+   "title": {
+    "es": "v, w y b",
+    "da": "v og w"
+   },
+   "ipa": "[v] [w]",
+   "how": {
+    "es": [
+     "La v inglesa se hace con los dientes de arriba sobre el labio de abajo, y con voz: «very», «video». No es una b.",
+     "La w es como una u muy rápida con los labios redondeados: «water», «wine», «we».",
+     "Pares que cambian el significado: «vest» y «best», «very» y «berry», «vote» y «boat», «vet» y «wet»."
+    ],
+    "da": [
+     "Engelsk v laves med overtænderne mod underlæben, ligesom dansk v: «very», «video».",
+     "w laves kun med læberne, som et hurtigt u med runde læber, uden at tænderne rører læben: «water», «wine», «we».",
+     "Danskere bytter ofte om på dem. Pas på par som «vet» og «wet», «vest» og «west», «vine» og «wine»."
+    ]
+   },
+   "words": [
+    "very",
+    "video",
+    "water",
+    "wine",
+    "we"
+   ],
+   "sentence": {
+    "t": "We very rarely drink wine.",
+    "tr": {
+     "es": "Casi nunca bebemos vino.",
+     "da": "Vi drikker meget sjældent vin."
+    }
+   },
+   "pairs": [
+    [
+     "vet",
+     "wet"
+    ],
+    [
+     "vest",
+     "best"
+    ],
+    [
+     "vine",
+     "wine"
+    ]
+   ]
+  },
+  {
+   "id": "h",
+   "title": {
+    "es": "La h inglesa",
+    "da": "Engelsk h"
+   },
+   "ipa": "[h]",
+   "how": {
+    "es": [
+     "La h inglesa es solo aire, como un suspiro o como empañar un cristal: «house», «hello», «happy». No es la j española: no raspa.",
+     "No te la comas: «hat» (sombrero) y «at», «heat» y «eat», «hair» y «air» son palabras distintas.",
+     "Unas pocas palabras tienen la h muda: «hour», «honest»."
+    ],
+    "da": [
+     "Engelsk h er som dansk h: bare luft. «house», «hello», «happy».",
+     "Den må ikke falde væk: «hat» og «at», «heat» og «eat», «hair» og «air» er forskellige ord.",
+     "Nogle få ord har stumt h: «hour», «honest»."
+    ]
+   },
+   "words": [
+    "house",
+    "hello",
+    "happy",
+    "hour",
+    "honest"
+   ],
+   "sentence": {
+    "t": "He has a happy horse.",
+    "tr": {
+     "es": "Tiene un caballo feliz.",
+     "da": "Han har en glad hest."
+    }
+   },
+   "pairs": [
+    [
+     "hat",
+     "at"
+    ],
+    [
+     "heat",
+     "eat"
+    ],
+    [
+     "hair",
+     "air"
+    ]
+   ]
+  },
+  {
+   "id": "sh-ch",
+   "title": {
+    "es": "sh, ch y s",
+    "da": "sh, ch, s og z"
+   },
+   "ipa": "[ʃ] [tʃ] [s] [z]",
+   "how": {
+    "es": [
+     "sh /ʃ/ es el sonido de pedir silencio, «shhh», con los labios algo redondeados: «she», «shop», «shoe». No existe en español.",
+     "ch /tʃ/ es como la ch española: «chip», «cheap», «watch».",
+     "Pares que cambian el significado: «ship» y «chip», «she» y «sea», «sheep» y «cheap»."
+    ],
+    "da": [
+     "sh /ʃ/ er som dansk «sj» i «sjov»: «she», «shop», «shoe». ch /tʃ/ har et lille t foran: «chip», «cheap», «watch».",
+     "z og s mellem vokaler og i slutningen af ord er ofte stemte på engelsk: «zoo», «easy», «his». «zoo» og «Sue» er forskellige ord.",
+     "Pas på par som «ship» og «chip», «she» og «sea», «sheep» og «cheap»."
+    ]
+   },
+   "words": [
+    "she",
+    "shop",
+    "shoe",
+    "chip",
+    "cheap",
+    "watch"
+   ],
+   "sentence": {
+    "t": "She sells cheap shoes.",
+    "tr": {
+     "es": "Ella vende zapatos baratos.",
+     "da": "Hun sælger billige sko."
+    }
+   },
+   "pairs": [
+    [
+     "ship",
+     "chip"
+    ],
+    [
+     "she",
+     "sea"
+    ],
+    [
+     "sheep",
+     "cheap"
+    ]
+   ]
+  },
+  {
+   "id": "ed",
+   "title": {
+    "es": "La terminación -ed",
+    "da": "Endelsen -ed"
+   },
+   "ipa": "[t] [d] [ɪd]",
+   "how": {
+    "es": [
+     "La -ed del pasado casi nunca añade una sílaba. Después de p, k, f, s, sh y ch suena /t/: «worked» suena «workt», «liked» suena «laikt».",
+     "Después de los demás sonidos suena /d/: «played», «lived».",
+     "Solo después de t o d se oye una sílaba más, /ɪd/: «wanted», «needed»."
+    ],
+    "da": [
+     "-ed i datid giver sjældent en ekstra stavelse. Efter p, k, f, s, sh og ch lyder den /t/: «worked», «liked».",
+     "Efter andre lyde lyder den /d/: «played», «lived».",
+     "Kun efter t og d kommer der en ekstra stavelse, /ɪd/: «wanted», «needed»."
+    ]
+   },
+   "words": [
+    "worked",
+    "liked",
+    "played",
+    "lived",
+    "wanted",
+    "needed"
+   ],
+   "sentence": {
+    "t": "I walked home and cooked dinner.",
+    "tr": {
+     "es": "Volví a casa andando e hice la cena.",
+     "da": "Jeg gik hjem og lavede aftensmad."
+    }
+   },
+   "pairs": []
+  },
+  {
+   "id": "esp",
+   "title": {
+    "es": "«s» + consonante, sin «e» delante"
+   },
+   "ipa": "",
+   "how": {
+    "es": [
+     "Muchas palabras inglesas empiezan por s + consonante: «school», «Spain», «street», «speak». No añadas una e delante: es «spik», no «espik».",
+     "Truco: alarga la s como una serpiente, «sss-pain», y pasa directamente a la consonante.",
+     "Lo mismo dentro de la frase: «a small school», sin e."
+    ]
+   },
+   "words": [
+    "school",
+    "Spain",
+    "street",
+    "speak",
+    "student",
+    "small"
+   ],
+   "sentence": {
+    "t": "Students speak Spanish at school.",
+    "tr": {
+     "es": "Los estudiantes hablan español en el colegio."
+    }
+   },
+   "pairs": [],
+   "only": "es"
+  },
+  {
+   "id": "final",
+   "title": {
+    "da": "Stemte konsonanter i slutningen af ord"
+   },
+   "ipa": "",
+   "how": {
+    "da": [
+     "På engelsk er b, d, g, v og z i slutningen af et ord stemte, og vokalen foran er lidt længere: «bed», «dog», «have», «his».",
+     "Siger du dem ustemt, lyder de som andre ord: «bed» og «bet», «dog» og «dock», «leave» og «leaf».",
+     "Hold stemmen på helt til slut, men uden at tilføje en vokal efter."
+    ]
+   },
+   "words": [
+    "bed",
+    "dog",
+    "have",
+    "his",
+    "leave"
+   ],
+   "sentence": {
+    "t": "The dog is in bed.",
+    "tr": {
+     "da": "Hunden ligger i sengen."
+    }
+   },
+   "pairs": [
+    [
+     "bed",
+     "bet"
+    ],
+    [
+     "dog",
+     "dock"
+    ],
+    [
+     "leave",
+     "leaf"
+    ]
+   ],
+   "only": "da"
+  }
+ ],
+ "sources": [
+  {
+   "title": "British Council, TeachingEnglish: phonemic chart",
+   "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/teaching-tools/phonemic-chart-english-teachers"
+  },
+  {
+   "title": "British Council, TeachingEnglish Africa: minimal pairs",
+   "url": "https://africa.teachingenglish.org.uk/classroom/pronunciation/find-your-partner"
+  }
+ ]
+}

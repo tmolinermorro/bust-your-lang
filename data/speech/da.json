@@ -1,0 +1,301 @@
+{
+ "sounds": [
+  {
+   "id": "blodt-d",
+   "title": {
+    "es": "La d suave (blødt d)",
+    "en": "Soft d (blødt d)"
+   },
+   "ipa": "[ð]",
+   "how": {
+    "es": [
+     "Después de vocal, la d danesa casi nunca es una d dura: es la d suave de «mad», «rød» y «gade».",
+     "Deja la lengua baja y relajada, con la punta detrás de los dientes de abajo, y deja pasar el aire sin rozar. No es la «th» inglesa de «the»: la lengua no sale entre los dientes.",
+     "Un buen punto de partida es la d relajada de «nada», pero con la lengua aún más baja. A muchos extranjeros les suena casi como una l suave."
+    ],
+    "en": [
+     "After a vowel, Danish d is rarely a hard d: it is the soft d of «mad», «rød» and «gade».",
+     "Keep the tongue low and relaxed, with the tip just behind the lower front teeth, and let the air through without friction. It is not the English «th» of «the»: the tongue does not come between the teeth.",
+     "Many learners hear it almost as an l. A soft, dark l, like the l at the end of English «full», is a good starting point."
+    ]
+   },
+   "words": [
+    "mad",
+    "rød",
+    "gade",
+    "glad",
+    "hedder"
+   ],
+   "sentence": {
+    "t": "Maden er god.",
+    "tr": {
+     "es": "La comida está buena.",
+     "en": "The food is good."
+    }
+   },
+   "pairs": []
+  },
+  {
+   "id": "stumme",
+   "title": {
+    "es": "Letras mudas",
+    "en": "Silent letters"
+   },
+   "ipa": "",
+   "how": {
+    "es": [
+     "Muchas letras no se pronuncian. La d después de n, l o r suele ser muda: «mand», «vand», «kold», «bord».",
+     "La h de «hv» y «hj» no suena: «hvad» suena «vad», «hvor» como «vor» y «hjem» como «jem».",
+     "En palabras muy frecuentes la g también desaparece: «pige» suena «pi-e» y «sige», «si-e»."
+    ],
+    "en": [
+     "Many letters are not pronounced. d after n, l or r is usually silent: «mand», «vand», «kold», «bord».",
+     "The h in «hv» and «hj» is silent: «hvad» sounds like «vad», «hvor» like «vor» and «hjem» like «yem».",
+     "In very common words g disappears too: «pige» sounds like «pee-e» and «sige» like «see-e»."
+    ]
+   },
+   "words": [
+    "mand",
+    "vand",
+    "kold",
+    "hvad",
+    "hjem",
+    "pige"
+   ],
+   "sentence": {
+    "t": "Hvad hedder pigen?",
+    "tr": {
+     "es": "¿Cómo se llama la chica?",
+     "en": "What's the girl's name?"
+    }
+   },
+   "pairs": []
+  },
+  {
+   "id": "r",
+   "title": {
+    "es": "La r danesa",
+    "en": "Danish r"
+   },
+   "ipa": "[ʁ]",
+   "how": {
+    "es": [
+     "La r danesa se hace en la garganta, con la parte de atrás de la lengua cerca de la campanilla, y sin vibrar. No es la r española.",
+     "Para encontrarla, di una j española muy suave, casi sin roce, y añade voz: «rød», «ret».",
+     "Después de vocal casi desaparece y se vuelve vocal: «mor», «her», y la terminación «-er» de «lærer» suena parecida a una a breve y apagada."
+    ],
+    "en": [
+     "Danish r is made in the throat, with the back of the tongue near the uvula, and it is never rolled.",
+     "To find it, say «ga» and relax the back of the tongue so that the air passes with almost no friction, like a very soft gargle: «rød», «ret».",
+     "After a vowel it almost disappears into a vowel: «mor», «her», and the «-er» ending of «lærer» sounds close to a short, dull «a»."
+    ]
+   },
+   "words": [
+    "rød",
+    "ret",
+    "tre",
+    "ryg",
+    "mor",
+    "lærer"
+   ],
+   "sentence": {
+    "t": "Min mor drikker rødvin.",
+    "tr": {
+     "es": "Mi madre bebe vino tinto.",
+     "en": "My mother drinks red wine."
+    }
+   },
+   "pairs": []
+  },
+  {
+   "id": "vokaler",
+   "title": {
+    "es": "Las vocales y, ø, æ, å",
+    "en": "The vowels y, ø, æ, å"
+   },
+   "ipa": "[y] [ø] [ɛ] [ɔ]",
+   "how": {
+    "es": [
+     "El danés tiene muchas más vocales que el español, y cambiar una cambia la palabra.",
+     "y: di una i y, sin mover la lengua, redondea los labios como para silbar («by», «ny»). ø: di una e y redondea los labios («sø», «øl»).",
+     "æ: una e más abierta que la española («æble», «læse»). å: como una o con los labios bien redondeados («gå», «blå»)."
+    ],
+    "en": [
+     "Danish has many more vowels than English spelling suggests, and swapping one changes the word.",
+     "y: say «ee» and, without moving your tongue, round your lips as if to whistle («by», «ny»). ø: say the «e» of «bed» and round your lips («sø», «øl»).",
+     "æ: an open «e», like the e in «bed» but held longer («æble», «læse»). å: like the vowel in British «law» («gå», «blå»)."
+    ]
+   },
+   "words": [
+    "by",
+    "ny",
+    "sø",
+    "øl",
+    "æble",
+    "gå",
+    "blå"
+   ],
+   "sentence": {
+    "t": "Vi går en tur ved søen.",
+    "tr": {
+     "es": "Damos un paseo junto al lago.",
+     "en": "We go for a walk by the lake."
+    }
+   },
+   "pairs": [
+    [
+     "bi",
+     "by"
+    ],
+    [
+     "læse",
+     "løse"
+    ],
+    [
+     "se",
+     "sø"
+    ]
+   ]
+  },
+  {
+   "id": "stod",
+   "title": {
+    "es": "El stød",
+    "en": "Stød"
+   },
+   "ipa": "[ˀ]",
+   "how": {
+    "es": [
+     "El stød es un pequeño crujido de la voz dentro de la sílaba, como si la voz se cortara un instante. No es un sonido aparte: es una forma de decir la vocal o la consonante.",
+     "Distingue palabras: «hun» (ella) no lo tiene y «hund» (perro) sí; lo mismo «man» y «mand», «ven» y «vend».",
+     "No lo fuerces: si al final de «hund» la voz te sale un poco ronca, ya lo tienes. En el sur de Dinamarca muchos daneses no lo usan, así que se te entenderá igual."
+    ],
+    "en": [
+     "Stød is a short creak or catch in the voice inside the syllable, as if the voice broke for a moment. It is not a separate sound but a way of saying the vowel or consonant.",
+     "It tells words apart: «hun» (she) has none and «hund» (dog) has it; the same goes for «man» and «mand», «ven» and «vend».",
+     "Do not force it: if your voice turns slightly creaky at the end of «hund», you have it. Many Danes in the south do not use it, so you will be understood either way."
+    ]
+   },
+   "words": [
+    "hund",
+    "mand",
+    "hus",
+    "vin"
+   ],
+   "sentence": {
+    "t": "Hun har en stor hund.",
+    "tr": {
+     "es": "Ella tiene un perro grande.",
+     "en": "She has a big dog."
+    }
+   },
+   "pairs": [
+    [
+     "hun",
+     "hund"
+    ],
+    [
+     "man",
+     "mand"
+    ],
+    [
+     "ven",
+     "vend"
+    ]
+   ]
+  },
+  {
+   "id": "svage",
+   "title": {
+    "es": "Palabras cortas que se acortan",
+    "en": "Short words that shrink"
+   },
+   "ipa": "",
+   "how": {
+    "es": [
+     "Las palabras más frecuentes casi nunca suenan como se escriben: «jeg» suena «jai», «mig» y «dig» suenan «mai» y «dai», y «og» suena «o» (como å).",
+     "«det» suena «de», y la -e final sin acento es muy débil, una vocal neutra: «pige», «gade».",
+     "Si las dices tal como se escriben se te entiende, pero sonarás forzado. Escucha y copia el ritmo."
+    ],
+    "en": [
+     "The most common words rarely sound as they are spelt: «jeg» sounds like «yai», «mig» and «dig» like «mai» and «dai», and «og» like «o» (as in å).",
+     "«det» sounds like «de», and an unstressed final -e is very weak, a neutral vowel: «pige», «gade».",
+     "Said as spelt they are understood, but you will sound stiff. Listen and copy the rhythm."
+    ]
+   },
+   "words": [
+    "jeg",
+    "mig",
+    "dig",
+    "og",
+    "det"
+   ],
+   "sentence": {
+    "t": "Jeg kan godt lide dig.",
+    "tr": {
+     "es": "Me caes bien.",
+     "en": "I like you."
+    }
+   },
+   "pairs": []
+  },
+  {
+   "id": "ptk",
+   "title": {
+    "es": "p, t, k frente a b, d, g",
+    "en": "p, t, k versus b, d, g"
+   },
+   "ipa": "[pʰ] [tˢ] [kʰ]",
+   "how": {
+    "es": [
+     "Al principio de palabra, p, t y k llevan un soplo de aire, y la t además una pequeña s: «tak» suena casi «tsak».",
+     "b, d y g al principio de palabra no vibran: suenan casi como la p, t y k españolas. Así que «bil» y «pil» se distinguen sobre todo por el soplo de la p.",
+     "Truco: pon la mano delante de la boca. Con «pil» notarás el aire; con «bil», casi nada."
+    ],
+    "en": [
+     "At the start of a word, p, t and k come with a puff of air, and t also has a little s: «tak» sounds almost like «tsak».",
+     "b, d and g at the start of a word are not voiced: they sound close to the p, t, k of English «spin», «stop», «skin». So «bil» and «pil» differ mainly by the puff of air on p.",
+     "Tip: hold your hand in front of your mouth. You feel the air on «pil» and hardly any on «bil»."
+    ]
+   },
+   "words": [
+    "tak",
+    "tog",
+    "kaffe",
+    "bil",
+    "dag"
+   ],
+   "sentence": {
+    "t": "Tak for kaffe.",
+    "tr": {
+     "es": "Gracias por el café.",
+     "en": "Thanks for the coffee."
+    }
+   },
+   "pairs": [
+    [
+     "pil",
+     "bil"
+    ],
+    [
+     "pære",
+     "bære"
+    ],
+    [
+     "tag",
+     "dag"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Den Store Danske (lex.dk): dansk – udtale",
+   "url": "https://lex.dk/dansk_-_udtale"
+  },
+  {
+   "title": "Den Store Danske (lex.dk): stød",
+   "url": "https://lex.dk/st%C3%B8d_-_sprogvidenskabeligt_begreb"
+  }
+ ]
+}
